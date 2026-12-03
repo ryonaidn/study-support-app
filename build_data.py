@@ -335,6 +335,12 @@ for u in UNIVERSITIES:
 w(os.path.join(DATA, "universities.json"), unis_out)
 print("universities:", len(unis_out))
 
+# ---------- 一般入試日程（正本は brother 側 exam-schedules.json） ----------
+_sch = os.path.join(SRC, "exam-schedules.json")
+if os.path.exists(_sch):
+    shutil.copy(_sch, os.path.join(DATA, "exam-schedules.json"))
+    print("exam-schedules copied")
+
 # ---------- 印刷PDF・画像 ----------
 os.makedirs(os.path.join(OUT, "print"), exist_ok=True)
 for f in glob.glob(os.path.join(SRC, "print-pdfs/*.pdf")):

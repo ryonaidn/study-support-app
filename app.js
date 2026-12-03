@@ -14,16 +14,47 @@ function gotoTab(name) {
 $$("#tabs button").forEach((b) => b.addEventListener("click", () => gotoTab(b.dataset.tab)));
 $$("[data-goto]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); gotoTab(a.dataset.goto); }));
 
-/* ---------- カウントダウン ---------- */
+/* ---------- カウントダウン（大学選択式） ---------- */
 function daysTo(y, m, d) {
   const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const t = new Date(y, m - 1, d); return Math.round((t - today) / 86400000);
 }
-function cdText(el, days) {
-  el.textContent = days > 0 ? "あと " + days + " 日" : days === 0 ? "今日が試験日！" : "試験終了";
+function daysToStr(s) { const p = s.split("-").map(Number); return daysTo(p[0], p[1], p[2]); }
+function fmtDate(s) { if (!s) return ""; const p = s.split("-").map(Number); return p[1] + "/" + p[2]; }
+let schedulesData = null;
+function roundKey(r) {
+  // 次に来る「出願締切」または「試験日」までの日数を返す。終わった日程は null
+  if (r.appEnd && daysToStr(r.appEnd) >= 0) return { days: daysToStr(r.appEnd), label: "出願締切まで" };
+  const up = (r.exams || []).filter((e) => daysToStr(e) >= 0);
+  if (up.length) return { days: daysToStr(up[0]), label: "試験日まで" };
+  return null;
 }
-cdText($("#cd-oit"), daysTo(2027, 1, 28));
-cdText($("#cd-kindai"), daysTo(2027, 1, 30));
+function drawCountdowns() {
+  const host = $("#countdowns");
+  if (!host || !schedulesData) return;
+  const cards = [];
+  schedulesData.universities.forEach((u) => {
+    if (!uniOn(u.name)) return;
+    u.rounds.forEach((r) => { const k = roundKey(r); if (k) cards.push({ uni: u.name, round: r, key: k }); });
+  });
+  cards.sort((a, b) => a.key.days - b.key.days);
+  if (!cards.length) {
+    host.innerHTML = `<p class="muted">表示できる日程がありません。「🎓 大学を選ぶ」で大学をチェックしてください。</p>`;
+    return;
+  }
+  host.innerHTML = cards.map((c) => {
+    const r = c.round;
+    const app = r.appStart ? `出願 ${fmtDate(r.appStart)}〜${fmtDate(r.appEnd)}` : "出願期間は公式サイトで確認";
+    const ex = `試験 ${(r.exams || []).map(fmtDate).join("・")}`;
+    const res = r.result ? ` ／ 発表 ${fmtDate(r.result)}` : "";
+    const main = c.key.days > 0 ? `あと ${c.key.days} 日` : "今日！";
+    return `<div class="cd"><div class="cd-name">${esc(c.uni)} ${esc(r.name)}</div><div class="cd-days">${c.key.label} ${main}</div><div class="cd-sub">${app} ／ ${ex}${res}</div></div>`;
+  }).join("");
+}
+loadJson("data/exam-schedules.json").then((d) => { schedulesData = d; drawCountdowns(); }).catch(() => {
+  const host = $("#countdowns");
+  if (host) host.innerHTML = `<p class="muted">日程データを読み込めませんでした。</p>`;
+});
 
 /* ---------- 大学チェックボックス ---------- */
 const ALL_UNIS = ["近畿大学", "大阪工業大学", "摂南大学", "龍谷大学", "神戸学院大学",
@@ -61,6 +92,7 @@ function refreshUniDependent() {
   if (enhIndex) { rebuildUniSelect("#enh-uni"); fillEnhSets(); }
   if (refIndex) drawTrendList();
   if (unisData) drawUnis();
+  if (schedulesData) drawCountdowns();
 }
 function rebuildUniSelect(sel) {
   const el = $(sel);

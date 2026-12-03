@@ -32,7 +32,7 @@
   <div class="uni-bar" id="uni-bar">
     <span class="uni-bar-title">🎓 大学を選ぶ</span>
     <span id="uni-checks"></span>
-    <span class="muted">選んだ大学の内容だけが、チェッカー・解説・傾向・学習に表示されます。</span>
+    <span class="muted">選んだ大学の内容だけが、カウントダウン・チェッカー・解説・傾向・学習に表示されます。</span>
   </div>
 
   <main>
@@ -40,10 +40,8 @@
     <section class="pane" id="pane-home">
       <div class="card accent-top">
         <h2>🎯 一般入試が本番</h2>
-        <div class="countdowns">
-          <div class="cd"><div class="cd-name">大工大 前期A（1/28・29）</div><div class="cd-days" id="cd-oit">…</div></div>
-          <div class="cd"><div class="cd-name">近大 前期A（1/30・31）</div><div class="cd-days" id="cd-kindai">…</div></div>
-        </div>
+        <div class="countdowns" id="countdowns"><p class="muted">日程を読み込み中…</p></div>
+        <p class="muted">上の「🎓 大学を選ぶ」でチェックした大学の一般入試日程だけを表示しています（締切・試験日が近い順）。日程は各大学の公式発表に基づきます。</p>
         <p class="muted">公募は終了。一般入試に向けて、数学と英語を重点的に進めよう。</p>
       </div>
       <div class="card">
@@ -241,7 +239,7 @@
   <footer class="site">
     <p><a class="app-link" href="https://muse.ai/s/shou-yan-mian-qiang-sapoto-jin-da-da-xjo6ytuxchxx3h/7JMlKk-O6ajJCZHeX6oYSN_2-d3DAm2Tn8CIya78Z5M">📱 Muse版アプリ（正本）はこちら</a></p>
     <p>受験勉強サポート Web版（GitHub Pages）</p>
-    <p class="ver">バージョン v1.4</p>
+    <p class="ver">バージョン v1.5</p>
   </footer>
 </div>
 <script src="app.js"></script>

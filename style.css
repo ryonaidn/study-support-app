@@ -27,6 +27,7 @@ nav.tabs button.on{background:var(--accent);border-color:var(--accent);color:#ff
 .cd{flex:1;min-width:200px;background:#fff8ec;border:2px dashed var(--accent);border-radius:14px;padding:10px 14px;text-align:center}
 .cd-name{font-weight:700}
 .cd-days{font-size:1.5rem;font-weight:700;color:var(--math)}
+.cd-sub{font-size:.85rem;color:var(--muted);margin-top:4px}
 .btn-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .big-btn{background:var(--accent);color:#fff;border:none;border-radius:999px;
   padding:8px 20px;font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer}
