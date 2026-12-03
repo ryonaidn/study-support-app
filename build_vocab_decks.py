@@ -61,7 +61,12 @@ P_MEAN = re.compile(r"(" + ENP + r")\s*は「([^」]{1,24})」(?:という)?意�
 P_QUOTE = re.compile(r"「(" + JP + r"[^」]{0,24})」")
 
 STOP_EN = {"i", "a", "an", "the", "it", "he", "she", "we", "they", "you", "this", "that",
-           "is", "are", "was", "were", "be", "do", "does", "did", "have", "has", "had"}
+           "is", "are", "was", "were", "be", "do", "does", "did", "have", "has", "had",
+           "me", "my", "but", "if", "how", "why", "when", "what", "who", "which", "all",
+           "one", "two", "too", "yet", "now", "no", "as", "its", "own", "few", "to",
+           "up", "in", "on", "at", "by", "of", "for", "from", "with", "about", "so",
+           "very", "just", "also", "than", "then", "there", "here", "not",
+           "ing", "ed", "er", "est", "ly", "ies", "in-"}
 BAD_PREFIX = ("the ", "a ", "an ", "to ", "as ", "when ", "if ", "how ", "while ",
               "since ", "after ", "before ", "because ", "in ", "on ", "at ", "of ", "for ")
 POS_ONLY = {"形容詞", "名詞", "動詞", "副詞", "助詞", "接続詞", "代名詞", "前置詞"}
@@ -85,6 +90,8 @@ def ok_en(s):
         return False
     if re.fullmatch(r"[IVX]+", s):
         return False
+    if s.isupper():
+        return False  # 略語・ラベル（PDF / NOT など）
     if any(low.startswith(p) for p in BAD_PREFIX):
         return False
     if len(s) <= 1:
@@ -95,7 +102,7 @@ def ok_ja(s, en):
     if not s:
         return False
     s = s.strip()
-    if len(s) > 30:
+    if len(s) > 30 or len(s) < 2:
         return False
     if not re.search(JP, s):
         return False
