@@ -72,6 +72,39 @@ for f in sorted(glob.glob(os.path.join(SRC, "answer-keys/oit-*.json"))):
     w(os.path.join(DATA, "keys", sid + ".json"),
       {"answers": d.get("answers", []), "notes": d.get("notes")})
 
+# 新3大学（摂南・龍谷・神戸学院：1ファイル1セット形式、大工大と同型）
+NEW_UNI = {"setsunan": "摂南大学", "ryukoku": "龍谷大学", "kobegakuin": "神戸学院大学"}
+for prefix, default_uni in NEW_UNI.items():
+    for f in sorted(glob.glob(os.path.join(SRC, "answer-keys/%s-*.json" % prefix))):
+        base = os.path.basename(f)[:-5]
+        rest = base[len(prefix) + 1:]  # 例: 2025-ippan-zenki-day1-english
+        d = json.load(open(f))
+        sid = next_id()
+        # pointsKey候補：接頭辞＋（ippan- を除いた）残り
+        short_rest = rest.replace("-ippan-", "-")
+        if prefix == "setsunan":
+            cand = "s" + short_rest
+        elif prefix == "ryukoku":
+            cand = "ryu" + rest
+        else:
+            cand = "kgu" + short_rest
+        pkey = cand if cand in points else None
+        # examDate：龍谷はファイル名の YYYYMMDD を変換（解説マッチング用）
+        exam_date = None
+        if prefix == "ryukoku":
+            md = re.search(r"(\d{4})(\d{2})(\d{2})", base)
+            if md:
+                exam_date = "%s-%s-%s" % (md.group(1), md.group(2), md.group(3))
+        catalog.append({
+            "id": sid, "uni": d.get("university") or default_uni,
+            "examType": d.get("examType"), "year": d.get("year"),
+            "subject": d.get("subject"), "examDate": exam_date,
+            "count": len(d.get("answers", [])), "pointsKey": pkey,
+            "selfMade": "自作" in (d.get("answerKeySource") or ""),
+        })
+        w(os.path.join(DATA, "keys", sid + ".json"),
+          {"answers": d.get("answers", []), "notes": d.get("notes")})
+
 w(os.path.join(DATA, "catalog.json"), catalog)
 w(os.path.join(DATA, "points.json"), points)
 n_points = sum(1 for c in catalog if c["pointsKey"])
@@ -176,10 +209,13 @@ for f in sorted(glob.glob(os.path.join(SRC, "reference/*.json"))):
     fid = os.path.basename(f)[:-5]
     shutil.copy(f, os.path.join(DATA, "ref", fid + ".json"))
     d = json.load(open(f))
+    REF_UNI = [("kindai", "近畿大学"), ("oit", "大阪工業大学"), ("setsunan", "摂南大学"),
+               ("ryukoku", "龍谷大学"), ("kobegakuin", "神戸学院大学")]
+    ref_uni = next((u for k, u in REF_UNI if k in fid), None)
     refs.append({"id": fid, "title": d.get("title"),
                  "sections": len(d.get("sections", [])),
                  "items": sum(len(s.get("items", [])) for s in d.get("sections", [])),
-                 "freq": "freq" in fid})
+                 "freq": "freq" in fid, "uni": ref_uni})
 w(os.path.join(DATA, "ref-index.json"), refs)
 print("refs:", len(refs))
 
@@ -198,6 +234,43 @@ for f in sorted(glob.glob(os.path.join(SRC, "eng-enhanced/*.json"))):
 enh_index.sort(key=lambda e: (e["uni"] or "", e["examDate"] or ""))
 w(os.path.join(DATA, "enh-index.json"), enh_index)
 print("enhanced:", len(enh_index), "sets,", sum(e["count"] for e in enh_index), "items")
+
+# ---------- 大学まとめ ----------
+def uni_counts(uni):
+    return {
+        "checker": sum(1 for c in catalog if c["uni"] == uni),
+        "expl": sum(1 for e in expl_index if e["uni"] == uni),
+    }
+
+UNIVERSITIES = [
+    {"name": "近畿大学", "faculty": "薬学部 薬学科（志望の中心）",
+     "subjects": "英語＋数学（①/②）＋理科1科目選択。全問マーク式。"},
+    {"name": "大阪工業大学", "faculty": "工学部 応用化学科",
+     "subjects": "英語必須＋数学・国語・理科から2教科選択。"},
+    {"name": "摂南大学", "faculty": "薬学部 薬学科／理工学部",
+     "subjects": "一般（薬）＝英語＋数学②（数IIIなし）＋化学/生物から1。2026年度から全科目オールマーク。"},
+    {"name": "神戸学院大学", "faculty": "薬学部 薬学科",
+     "subjects": "一般（薬）＝英語＋化学（固定）＋数学（I・II・Aのみ）。各150点。"},
+    {"name": "龍谷大学", "faculty": "先端理工学部 応用化学課程（2027年4月に理工学部へ名称変更予定）",
+     "subjects": "英語＋数学＋理科（物理/化学から1）。英語・理科はマーク式、数学のみ記述式。"},
+    {"name": "甲南大学", "faculty": "理工学部 物質化学科／フロンティアサイエンス学部 生命化学科",
+     "subjects": "英語＋数学＋理科（物理/化学/生物から1）。数学・理科は記述含む。",
+     "statusNote": "未収録（数学・理科は記述式のためチェッカー対象外。英語は今後の課題）"},
+    {"name": "京都産業大学", "faculty": "該当なし", "subjects": "―",
+     "statusNote": "該当なし（薬学部・応用化学系学科なし）"},
+    {"name": "追手門学院大学", "faculty": "該当なし", "subjects": "―",
+     "statusNote": "該当なし（薬学部・化学系学科なし）"},
+    {"name": "桃山学院大学", "faculty": "該当なし", "subjects": "―",
+     "statusNote": "該当なし（薬学部・化学系学科なし）"},
+]
+unis_out = []
+for u in UNIVERSITIES:
+    row = dict(u)
+    if "statusNote" not in row:
+        row.update(uni_counts(u["name"]))
+    unis_out.append(row)
+w(os.path.join(DATA, "universities.json"), unis_out)
+print("universities:", len(unis_out))
 
 # ---------- 印刷PDF・画像 ----------
 os.makedirs(os.path.join(OUT, "print"), exist_ok=True)

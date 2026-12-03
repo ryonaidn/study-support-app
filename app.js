@@ -25,10 +25,46 @@ function cdText(el, days) {
 cdText($("#cd-oit"), daysTo(2027, 1, 28));
 cdText($("#cd-kindai"), daysTo(2027, 1, 30));
 
+/* ---------- 大学チェックボックス ---------- */
+const ALL_UNIS = ["近畿大学", "大阪工業大学", "摂南大学", "龍谷大学", "神戸学院大学"];
+let uniChecks = ALL_UNIS.slice();
+try {
+  const saved = JSON.parse(localStorage.getItem("ghUniChecks.v1") || "null");
+  if (Array.isArray(saved)) uniChecks = saved.filter((u) => ALL_UNIS.includes(u));
+} catch (e) {}
+const uniOn = (u) => uniChecks.includes(u);
+function saveUniChecks() { try { localStorage.setItem("ghUniChecks.v1", JSON.stringify(uniChecks)); } catch (e) {} }
+function initUniChecks() {
+  const host = $("#uni-checks");
+  if (!host) return;
+  host.innerHTML = ALL_UNIS.map((u) =>
+    `<label class="uni-check"><input type="checkbox" data-uni="${esc(u)}"${uniOn(u) ? " checked" : ""}> ${esc(u)}</label>`).join("");
+  $$("input[data-uni]", host).forEach((cb) => cb.addEventListener("change", () => {
+    uniChecks = $$("input[data-uni]", host).filter((x) => x.checked).map((x) => x.dataset.uni);
+    saveUniChecks();
+    refreshUniDependent();
+  }));
+}
+function refreshUniDependent() {
+  if (drillsIndex) drawStudyList();
+  if (catalog) { rebuildUniSelect("#ck-uni"); fillYears(); }
+  if (explIndex) { rebuildUniSelect("#ex-uni"); fillExplSubjects(); }
+  if (enhIndex) { rebuildUniSelect("#enh-uni"); fillEnhSets(); }
+  if (refIndex) drawTrendList();
+  if (unisData) drawUnis();
+}
+function rebuildUniSelect(sel) {
+  const el = $(sel);
+  if (!el) return;
+  const prev = el.value;
+  const opts = ALL_UNIS.filter(uniOn);
+  el.innerHTML = opts.map((u) => `<option>${esc(u)}</option>`).join("");
+  if (opts.includes(prev)) el.value = prev;
+}
+const NO_UNI_MSG = `<p class="muted">大学が選ばれていません。上の「大学を選ぶ」でチェックを入れてください。</p>`;
+
 /* ---------- 学習ドリル ---------- */
 let drillsIndex = null;
-let uniFilter = "両方";
-try { uniFilter = localStorage.getItem("ghUniFilter.v1") || "両方"; } catch (e) {}
 function drillRecord() { try { return JSON.parse(localStorage.getItem("ghDrillRecord.v1") || "{}"); } catch (e) { return {}; } }
 function saveDrillRecord(id, correct, total) {
   const r = drillRecord(); const now = new Date();
@@ -37,7 +73,7 @@ function saveDrillRecord(id, correct, total) {
 }
 function drawStudyList() {
   const recs = drillRecord();
-  const visible = drillsIndex.filter((d) => uniFilter === "両方" || d.uni === "両方" || d.uni === uniFilter);
+  const visible = drillsIndex.filter((d) => d.uni === "両方" || uniOn(d.uni));
   const groups = {};
   visible.forEach((d) => { (groups[d.group] = groups[d.group] || []).push(d); });
   const host = $("#study-list");
@@ -49,20 +85,11 @@ function drawStudyList() {
       return `<button class="card-link ${SUBJ_CLASS[d.subject] || ""}" data-drill="${d.id}">
          <div class="t">${esc(d.title)}</div><div class="m">${esc(d.subject)} ・ ${d.count}問</div>${recHtml}
        </button>`;
-    }).join("") + "</div>").join("") || `<p class="muted">この大学のドリルはありません。</p>`;
+    }).join("") + "</div>").join("") || (uniChecks.length ? `<p class="muted">この大学のドリルはありません。</p>` : NO_UNI_MSG);
   $$("[data-drill]", host).forEach((b) => b.addEventListener("click", () => openDrill(b.dataset.drill)));
 }
 async function initStudy() {
   drillsIndex = await loadJson("data/drills-index.json");
-  $$("#uni-filter button").forEach((b) => {
-    b.classList.toggle("on", b.dataset.uni === uniFilter);
-    b.addEventListener("click", () => {
-      uniFilter = b.dataset.uni;
-      try { localStorage.setItem("ghUniFilter.v1", uniFilter); } catch (e) {}
-      $$("#uni-filter button").forEach((x) => x.classList.toggle("on", x === b));
-      drawStudyList();
-    });
-  });
   drawStudyList();
 }
 async function openDrill(id) {
@@ -213,8 +240,7 @@ const norm = (s) => String(s == null ? "" : s).trim().replace(/[０-９Ａ-Ｚ�
 async function initChecker() {
   catalog = await loadJson("data/catalog.json");
   explIndex = await loadJson("data/expl-index.json");
-  const unis = [...new Set(catalog.map((c) => c.uni))];
-  $("#ck-uni").innerHTML = unis.map((u) => `<option>${esc(u)}</option>`).join("");
+  rebuildUniSelect("#ck-uni");
   $("#ck-uni").addEventListener("change", fillYears);
   $("#ck-year").addEventListener("change", fillSubjects);
   $("#ck-subject").addEventListener("change", fillSets);
@@ -222,6 +248,11 @@ async function initChecker() {
 }
 function fillYears() {
   const uni = $("#ck-uni").value;
+  if (!uni) {
+    $("#ck-year").innerHTML = ""; $("#ck-subject").innerHTML = "";
+    $("#ck-sets").innerHTML = NO_UNI_MSG;
+    return;
+  }
   const years = [...new Set(catalog.filter((c) => c.uni === uni).map((c) => c.year))].sort((a, b) => b - a);
   $("#ck-year").innerHTML = years.map((y) => `<option>${y}</option>`).join("");
   fillSubjects();
@@ -317,14 +348,18 @@ function focusPreset(subject) {
 /* ---------- 解説 ---------- */
 async function initExpl() {
   if (!explIndex) explIndex = await loadJson("data/expl-index.json");
-  const unis = [...new Set(explIndex.map((e) => e.uni))];
-  $("#ex-uni").innerHTML = unis.map((u) => `<option>${esc(u)}</option>`).join("");
+  rebuildUniSelect("#ex-uni");
   $("#ex-uni").addEventListener("change", fillExplSubjects);
   $("#ex-subject").addEventListener("change", fillExplSets);
   fillExplSubjects();
 }
 function fillExplSubjects() {
   const uni = $("#ex-uni").value;
+  if (!uni) {
+    $("#ex-subject").innerHTML = "";
+    $("#ex-sets").innerHTML = NO_UNI_MSG;
+    return;
+  }
   const subs = [...new Set(explIndex.filter((e) => e.uni === uni).map((e) => e.subject))];
   $("#ex-subject").innerHTML = subs.map((s) => `<option>${esc(s)}</option>`).join("");
   fillExplSets();
@@ -366,14 +401,40 @@ async function openRef(id, hostSel) {
   renderRefInto(host, data);
   host.scrollIntoView({ behavior: "smooth" });
 }
+function drawTrendList() {
+  const freq = refIndex.filter((r) => r.freq && (!r.uni || uniOn(r.uni)));
+  $("#trend-list").innerHTML = freq.map((r) =>
+    `<button class="card-link" data-ref="${r.id}" data-host="#trend-view"><div class="t">${esc(r.title)}</div><div class="m">${r.items}項目</div></button>`).join("")
+    || NO_UNI_MSG;
+  $$("#trend-list [data-ref]").forEach((b) => b.addEventListener("click", () => openRef(b.dataset.ref, b.dataset.host)));
+}
 async function initRefs() {
   refIndex = await loadJson("data/ref-index.json");
-  const freq = refIndex.filter((r) => r.freq), basic = refIndex.filter((r) => !r.freq);
-  $("#trend-list").innerHTML = freq.map((r) =>
-    `<button class="card-link" data-ref="${r.id}" data-host="#trend-view"><div class="t">${esc(r.title)}</div><div class="m">${r.items}項目</div></button>`).join("");
+  const basic = refIndex.filter((r) => !r.freq);
+  drawTrendList();
   $("#ref-list").innerHTML = basic.map((r) =>
     `<button class="card-link" data-ref="${r.id}" data-host="#ref-view"><div class="t">${esc(r.title)}</div><div class="m">${r.items}項目 ・ ページで見る／PDFはプリント一覧から</div></button>`).join("");
-  $$("[data-ref]").forEach((b) => b.addEventListener("click", () => openRef(b.dataset.ref, b.dataset.host)));
+  $$("#ref-list [data-ref]").forEach((b) => b.addEventListener("click", () => openRef(b.dataset.ref, b.dataset.host)));
+}
+
+/* ---------- 大学まとめ ---------- */
+let unisData = null;
+async function initUnis() {
+  unisData = await loadJson("data/universities.json");
+  drawUnis();
+}
+function drawUnis() {
+  const host = $("#unis-list");
+  if (!host || !unisData) return;
+  host.innerHTML = unisData.map((u) => {
+    const status = u.statusNote ? esc(u.statusNote)
+      : `チェッカー ${u.checker}セット ・ 解説 ${u.expl}セット`;
+    const on = uniOn(u.name);
+    return `<div class="item${on ? " uni-on" : ""}"><span class="term">${esc(u.name)}</span>${on ? `<span class="chip">選択中</span>` : ""}
+      <div>学部・学科：${esc(u.faculty)}</div>
+      <div>一般入試の科目：${esc(u.subjects)}</div>
+      <div>収録状況：${status}</div></div>`;
+  }).join("");
 }
 
 /* ---------- プリント ---------- */
@@ -393,13 +454,13 @@ function initPrint() {
 let enhIndex = null;
 async function initEnh() {
   enhIndex = await loadJson("data/enh-index.json");
-  const unis = [...new Set(enhIndex.map((e) => e.uni))];
-  $("#enh-uni").innerHTML = unis.map((u) => `<option>${esc(u)}</option>`).join("");
+  rebuildUniSelect("#enh-uni");
   $("#enh-uni").addEventListener("change", fillEnhSets);
   fillEnhSets();
 }
 function fillEnhSets() {
   const uni = $("#enh-uni").value;
+  if (!uni) { $("#enh-sets").innerHTML = NO_UNI_MSG; return; }
   const sets = enhIndex.filter((e) => e.uni === uni)
     .sort((a, b) => String(b.examDate || "").localeCompare(String(a.examDate || "")));
   $("#enh-sets").innerHTML = sets.map((s) =>
@@ -488,7 +549,8 @@ function initRest() {
 /* ---------- 起動 ---------- */
 (async () => {
   try {
-    await Promise.all([initStudy(), initChecker(), initExpl(), initRefs(), initEnh()]);
+    initUniChecks();
+    await Promise.all([initStudy(), initChecker(), initExpl(), initRefs(), initEnh(), initUnis()]);
     initPrint(); initRest(); initWakaranai(); initMemo();
   } catch (e) {
     console.error(e);

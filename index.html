@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>受験勉強サポート（近大・大工大）Web版</title>
-<meta name="description" content="近畿大学 薬学部・大阪工業大学 工学部応用化学科を目指す受験勉強サポート。過去問チェッカー・解説・ドリル・参考資料がブラウザで使えます。">
+<title>受験勉強サポート（近大・大工大・摂南・神戸学院・龍谷）Web版</title>
+<meta name="description" content="近畿大学・大阪工業大学・摂南大学・神戸学院大学・龍谷大学の薬学部／工学・理工系（応用化学・化学系）を目指す受験勉強サポート。過去問チェッカー・解説・ドリル・参考資料がブラウザで使えます。">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/dokusuica.png">
 </head>
@@ -13,7 +13,7 @@
   <header class="site">
     <img class="mascot" src="img/dokusuica.png" alt="毒Suica">
     <h1>受験勉強サポート</h1>
-    <p>近畿大学 薬学部 ・ 大阪工業大学 工学部 応用化学科</p>
+    <p>近畿大学 薬学部 ・ 大阪工業大学 工学部 応用化学科 ・ 摂南大学 ・ 神戸学院大学 ・ 龍谷大学</p>
   </header>
 
   <nav class="tabs" id="tabs">
@@ -26,7 +26,14 @@
     <button data-tab="print">プリント</button>
     <button data-tab="rest">休憩</button>
     <button data-tab="buddy">学びの相棒</button>
+    <button data-tab="unis">大学まとめ</button>
   </nav>
+
+  <div class="uni-bar" id="uni-bar">
+    <span class="uni-bar-title">🎓 大学を選ぶ</span>
+    <span id="uni-checks"></span>
+    <span class="muted">選んだ大学の内容だけが、チェッカー・解説・傾向・学習に表示されます。</span>
+  </div>
 
   <main>
     <!-- ホーム -->
@@ -60,9 +67,9 @@
         <ul class="guide">
           <li><b>学習</b>：科目別ドリル（数学・英語・化学・国語）と毎日の問題シート</li>
           <li><b>タイマー・記録</b>：勉強時間を計って記録する</li>
-          <li><b>過去問チェッカー</b>：過去問の答え合わせとスコア確認（395セット）</li>
+          <li><b>過去問チェッカー</b>：過去問の答え合わせとスコア確認（428セット）</li>
           <li><b>傾向と解き方</b>：大学別の頻出まとめ（見るだけシート）</li>
-          <li><b>解説</b>：問題番号ごとの答えと解説（356セット）</li>
+          <li><b>解説</b>：問題番号ごとの答えと解説（381セット）</li>
           <li><b>プリント</b>：印刷用PDFと参考資料（公式集・慣用句集など）</li>
           <li><b>休憩</b>：毒Suicaとひと息</li>
           <li><b>学びの相棒</b>：勉強のコツと応援メッセージ</li>
@@ -79,13 +86,8 @@
         <p><a class="set-btn" href="read/index.html">📖 読み物ページ（まとめ・ドリル一覧）を開く</a></p>
       </div>
       <div class="card">
-        <h2>🎓 大学フィルター</h2>
-        <div class="btn-row" id="uni-filter">
-          <button type="button" data-uni="両方" class="big-btn sub">両方</button>
-          <button type="button" data-uni="近畿大学" class="big-btn sub">近大のみ</button>
-          <button type="button" data-uni="大阪工業大学" class="big-btn sub">大工大のみ</button>
-        </div>
-        <p class="muted">ドリル一覧を大学で絞り込めます（選んだ状態はこの端末に保存）。</p>
+        <h2>🎓 大学で絞り込み</h2>
+        <p class="muted">ドリルの絞り込みは、画面上の「大学を選ぶ」チェックボックスで行います（選んだ状態はこの端末に保存）。</p>
       </div>
       <div id="study-list"></div>
       <div id="study-play" class="hidden"></div>
@@ -208,6 +210,15 @@
         <img class="mascot-big" src="img/doku-reading.png" alt="読書する毒Suica">
       </div>
     </section>
+
+    <!-- 大学まとめ -->
+    <section class="pane hidden" id="pane-unis">
+      <div class="card">
+        <h2>🏫 大学まとめ（薬学部／工学・理工系）</h2>
+        <p class="muted">薬学部、または工学・理工系（応用化学・化学系）の学部がある大学の一覧です。該当学部がない大学も「該当なし」と明記しています。収録状況はこのアプリに収録しているセット数です。</p>
+        <div id="unis-list"></div>
+      </div>
+    </section>
   </main>
 
   <!-- 手書きメモ -->
@@ -230,7 +241,7 @@
   <footer class="site">
     <p><a class="app-link" href="https://muse.ai/s/shou-yan-mian-qiang-sapoto-jin-da-da-xjo6ytuxchxx3h/7JMlKk-O6ajJCZHeX6oYSN_2-d3DAm2Tn8CIya78Z5M">📱 Muse版アプリ（正本）はこちら</a></p>
     <p>受験勉強サポート Web版（GitHub Pages）</p>
-    <p class="ver">バージョン v1.2</p>
+    <p class="ver">バージョン v1.3</p>
   </footer>
 </div>
 <script src="app.js"></script>
