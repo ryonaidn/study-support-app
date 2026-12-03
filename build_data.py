@@ -359,3 +359,7 @@ for name in ["doku-laughing.png", "doku-surprised.png", "doku-crying.png", "doku
         shutil.copy(src, os.path.join(OUT, "img", name))
 print("pdfs:", len(glob.glob(os.path.join(OUT, "print/*.pdf"))))
 print("done")
+
+# ---------- 大学別 単語リスト・暗記カードデッキ ----------
+import runpy
+runpy.run_path(os.path.join(OUT, "build_vocab_decks.py"), run_name="__main__")

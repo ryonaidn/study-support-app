@@ -7,6 +7,8 @@ Muse スペース版と同じデータ（`~/workspace/study-support-brother/`）
 
 - ホーム：一般入試カウントダウン（大学選択式。「🎓 大学を選ぶ」チェックボックスと連動し、チェックした大学の出願締切・試験日を近い順に表示。日程データは data/exam-schedules.json、正本は ~/workspace/study-support-brother/exam-schedules.json）
 - 学習：科目別ドリル49種（クイズ・単語カード・並べ替え・穴埋め・長文・毎日の問題シート）、大学チェックボックス（17大学・全タブ共通で絞り込み、選択は localStorage 保存）、ドリル記録（前回成績を一覧に表示）、わからない記録ノート（科目別・localStorage保存）
+- 大学別 単語テスト（v1.7〜）：大学ごとに収録データ（単語カード・頻出まとめ・過去問の解説）から抽出した英単語リストで4択テスト。近畿大学738語・大阪工業大学1,282語・甲南大学7語はテスト可。解説が構成記録のみの大学は訳つき情報がないため「材料なし」表示（リストは data/vocab-uni.json、生成は build_vocab_decks.py）。結果は大学別に localStorage（ghVocabTest.v1）へ保存し、間違えた単語は単語カード側の「まだ」にも反映
+- 大学別 暗記カード（v1.7〜）：頻出まとめ（全大学・全科目）と公式集・慣用句集などから作ったフリップ式デッキ58種・1,077枚。学習タブの「大学別 暗記カード」「暗記カード（共通）」グループに並び、大学チェックと連動。状態管理は既存の ghCardState.v1 を共用（data/drills/deck-*.json、生成は build_vocab_decks.py）
 - 手書きメモ：全画面キャンバス（ペン太さ3段階・消しゴム・全消し・1つ戻す・保持つき）。学習／チェッカー／解説タブのボタンから開く
 - タイマー・記録：勉強タイマーと記録（localStorage保存）
 - 過去問チェッカー：507セット、タップ入力で答え合わせ、配点があるセットは点数計算（504セット）、スコア履歴、間違えた問題は解説タブでハイライト表示
@@ -19,7 +21,7 @@ Muse スペース版と同じデータ（`~/workspace/study-support-brother/`）
 ## データ再生成
 
 ```bash
-python3 build_data.py   # study-support-brother のデータから data/ を再生成
+python3 build_data.py   # study-support-brother のデータから data/ を再生成（最後に build_vocab_decks.py が自動実行され、vocab-uni.json と deck-* が付く）
 ```
 
 ## 関連

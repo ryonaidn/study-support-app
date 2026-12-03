@@ -1360,3 +1360,157 @@ gotoTab = function (name) {
   $$("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab));
   window.scrollTo(0, 0);
 };
+
+/* ---------- 大学別 単語テスト（覚えているかチェック） ---------- */
+let vtData = null, vtState = null, vtCardMap = null;
+const vtResults = () => lsGet("ghVocabTest.v1", {});
+async function vtLoad() {
+  if (!vtData) { try { vtData = await loadJson("data/vocab-uni.json"); } catch (e) { vtData = { universities: {} }; } }
+  return vtData;
+}
+async function vtCardLookup() {
+  // 単語→収録カードデッキ（deckId）の対応表。テストで間違えた単語をカード側の「まだ」に反映するため
+  if (vtCardMap) return vtCardMap;
+  vtCardMap = {};
+  const metas = (drillsIndex || []).filter((d) => d.mode === "cards");
+  for (const m of metas) {
+    try {
+      const data = await getDrill(m.id);
+      (data.cards || []).forEach((c) => {
+        const k = cardKeyOf(c);
+        if (k) (vtCardMap[k.toLowerCase()] = vtCardMap[k.toLowerCase()] || []).push(m.id);
+      });
+    } catch (e) {}
+  }
+  return vtCardMap;
+}
+async function drawVtHome() {
+  const host = $("#vt-home"); if (!host) return;
+  await vtLoad();
+  const all = vtData.universities || {};
+  const names = Object.keys(all);
+  if (!names.length) { host.innerHTML = `<p class="muted">単語リストを読み込めませんでした。</p>`; return; }
+  const res = vtResults();
+  const prevSel = vtState && vtState.uni;
+  const def = prevSel && names.includes(prevSel) ? prevSel
+    : names.find((u) => uniOn(u) && all[u].testable >= 4) || names.find((u) => all[u].testable >= 4) || names[0];
+  host.innerHTML = `
+    <div class="filters">
+      <label>大学 <select id="vt-uni">${names.map((u) => `<option value="${esc(u)}"${u === def ? " selected" : ""}>${esc(u)}（全${all[u].total}語）</option>`).join("")}</select></label>
+      <button class="big-btn" id="vt-start">テストをはじめる（10問）</button>
+    </div>
+    <div id="vt-uni-info"></div>
+    <div id="vt-summary"></div>`;
+  const drawInfo = () => {
+    const u = $("#vt-uni").value; const e = all[u]; if (!e) return;
+    const info = $("#vt-uni-info"), btn = $("#vt-start");
+    if (e.testable < 4) {
+      info.innerHTML = `<p class="muted">${esc(u)}のリストは${e.total}語（収録データから抽出）。${esc(e.note || "材料が少ないため、テストはまだ作れません。")}</p>`;
+      btn.disabled = true;
+    } else {
+      info.innerHTML = `<p class="muted">${esc(u)}のリストは全${e.total}語（収録データから抽出）。意味を問える単語${e.testable}語から${Math.min(10, e.testable)}問出題します。</p>`;
+      btn.disabled = false;
+    }
+    const r = res[u];
+    const sum = $("#vt-summary");
+    if (r) {
+      const wrongEns = Object.keys(r.wrong || {});
+      sum.innerHTML = `<p class="muted">${esc(u)}の記録：${r.plays}回実施 ・ 前回 ${r.last.score}/${r.last.total}問（${esc(r.last.date)}） ・ ベスト ${r.best}/${r.last.total}問 ・ 覚えていない単語 ${wrongEns.length}語</p>`
+        + (wrongEns.length ? `<div class="btn-row"><button class="big-btn sub" id="vt-wrong-toggle">覚えていない単語を見る</button></div><div id="vt-wrong-list" class="hidden"></div>` : "");
+      const tg = $("#vt-wrong-toggle");
+      if (tg) tg.addEventListener("click", () => {
+        const box = $("#vt-wrong-list");
+        box.classList.toggle("hidden");
+        if (!box.innerHTML) {
+          const byEn = {}; e.words.forEach((x) => byEn[x.en.toLowerCase()] = x);
+          box.innerHTML = wrongEns.sort((a, b) => (r.wrong[b] || 0) - (r.wrong[a] || 0)).slice(0, 40).map((en) => {
+            const wd = byEn[en.toLowerCase()];
+            return `<div class="item"><span class="term">${esc(wd ? wd.en : en)}</span> ${esc(wd ? (wd.ja || "") : "")} <span class="muted">（${r.wrong[en]}回ミス）</span></div>`;
+          }).join("");
+        }
+      });
+    } else {
+      sum.innerHTML = `<p class="muted">${esc(u)}のテスト記録はまだありません。</p>`;
+    }
+  };
+  $("#vt-uni").addEventListener("change", drawInfo);
+  $("#vt-start").addEventListener("click", () => startVocabTest($("#vt-uni").value));
+  drawInfo();
+}
+function startVocabTest(uni) {
+  const e = (vtData.universities || {})[uni];
+  if (!e || e.testable < 4) return;
+  const res = vtResults(); const saved = (res[uni] && res[uni].wrong) || {};
+  const pool = e.words.filter((x) => x.ja);
+  const wrongFirst = pool.filter((x) => saved[x.en.toLowerCase()]);
+  const rest = pool.filter((x) => !saved[x.en.toLowerCase()]);
+  rest.sort(() => Math.random() - 0.5);
+  const qs = wrongFirst.concat(rest).slice(0, Math.min(10, pool.length)).map((wd) => {
+    const others = [];
+    const seen = new Set([wd.ja]);
+    const shuffled = pool.slice().sort(() => Math.random() - 0.5);
+    for (const o of shuffled) { if (others.length >= 3) break; if (!seen.has(o.ja)) { seen.add(o.ja); others.push(o.ja); } }
+    const choices = others.concat([wd.ja]).sort(() => Math.random() - 0.5);
+    return { wd, choices };
+  });
+  vtState = { uni, qs, idx: 0, score: 0, missed: [] };
+  renderVtQ();
+}
+function renderVtQ() {
+  const host = $("#vt-play"); if (!host || !vtState) return;
+  const q = vtState.qs[vtState.idx]; const wd = q.wd;
+  host.innerHTML = `<div class="q"><span class="q-no">${vtState.idx + 1} / ${vtState.qs.length}</span> <span class="src">${esc(vtState.uni)} ・ 出典：${esc(wd.src)}</span>
+    <div class="q-text" style="font-size:1.5rem;font-weight:700">${esc(wd.en)}</div>
+    <div class="btn-row">${speakBtn(wd.en)}</div>
+    <ol class="choices">${q.choices.map((c) => `<li><button data-vt="${esc(c)}">${esc(c)}</button></li>`).join("")}</ol>
+    <div class="feedback" id="vt-fb"></div><div id="vt-after"></div></div>`;
+  $$("[data-vt]", host).forEach((b) => b.addEventListener("click", () => {
+    if (vtState.answered) return; vtState.answered = true;
+    const ok = b.dataset.vt === wd.ja;
+    $$("[data-vt]", host).forEach((x) => { x.disabled = true; if (x.dataset.vt === wd.ja) x.classList.add("on"); });
+    if (ok) vtState.score++; else vtState.missed.push(wd);
+    recordStat(vtState.uni, "英語", "単語テスト", ok);
+    // 結果を保存（間違えた単語は記録し、正解した単語は「覚えていない」から外す）
+    const res = vtResults(); const r = res[vtState.uni] || { plays: 0, best: 0, last: null, wrong: {} };
+    r.wrong = r.wrong || {};
+    if (ok) delete r.wrong[wd.en.toLowerCase()]; else r.wrong[wd.en.toLowerCase()] = (r.wrong[wd.en.toLowerCase()] || 0) + 1;
+    res[vtState.uni] = r; lsSet("ghVocabTest.v1", res);
+    $("#vt-fb").innerHTML = ok ? `<span class="mark-ok">○ 正解！</span>` : `<span class="mark-ng">× 正解は「${esc(wd.ja)}」</span>`;
+    if (wd.ex) $("#vt-fb").innerHTML += `<div class="muted">${esc(wd.ex)}</div>`;
+    const nx = document.createElement("button"); nx.className = "big-btn";
+    nx.textContent = vtState.idx + 1 < vtState.qs.length ? "次の単語 →" : "結果を見る";
+    nx.addEventListener("click", () => { vtState.idx++; vtState.answered = false; if (vtState.idx >= vtState.qs.length) finishVocabTest(); else renderVtQ(); });
+    $("#vt-after").appendChild(nx);
+  }));
+}
+async function finishVocabTest() {
+  const host = $("#vt-play"); if (!host || !vtState) return;
+  const { uni, qs, score, missed } = vtState;
+  const res = vtResults(); const r = res[uni] || { plays: 0, best: 0, last: null, wrong: {} };
+  r.plays = (r.plays || 0) + 1;
+  r.last = { score, total: qs.length, date: todayStr() };
+  r.best = Math.max(r.best || 0, score);
+  res[uni] = r; lsSet("ghVocabTest.v1", res);
+  // 間違えた単語は、収録カードデッキ側でも「まだ」にして復習対象へ混ぜる
+  if (missed.length) {
+    const map = await vtCardLookup();
+    missed.forEach((wd) => { (map[wd.en.toLowerCase()] || []).forEach((deckId) => cardStateSet(deckId, wd.en, "unknown")); });
+    drawReviewHome(); drawAlert();
+  }
+  host.innerHTML = `<div class="score-box"><div class="big">${score} / ${qs.length} 問 正解</div>
+    <p class="muted">${esc(uni)}の単語テスト結果を保存しました。${missed.length ? "間違えた単語は「覚えていない単語」に残し、単語カードの復習対象にも入れました。" : "全問正解！この調子。"}</p>
+    ${missed.length ? `<div>${missed.map((wd) => `<div class="item"><span class="term">${esc(wd.en)}</span> ${esc(wd.ja)}</div>`).join("")}</div>` : ""}
+    <div class="btn-row"><button class="big-btn" id="vt-again">もう一度</button><button class="big-btn sub" id="vt-back">大学を選び直す</button></div></div>`;
+  $("#vt-again").addEventListener("click", () => startVocabTest(uni));
+  $("#vt-back").addEventListener("click", () => { host.innerHTML = ""; drawVtHome(); });
+  vtState = { uni };
+  drawVtHome();
+}
+/* 大学チェック変更時に単語テストの表示も更新 */
+const _origRefreshVt = refreshUniDependent;
+refreshUniDependent = function () { _origRefreshVt(); drawVtHome(); };
+/* 単語テストの初期描画（本体データの読み込みを待つ） */
+const vtWait = setInterval(() => {
+  if (drillsIndex && $("#vt-home")) { clearInterval(vtWait); drawVtHome(); }
+}, 400);
+setTimeout(() => clearInterval(vtWait), 20000);
