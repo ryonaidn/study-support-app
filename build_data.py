@@ -250,10 +250,14 @@ for f in sorted(glob.glob(os.path.join(SRC, "reference/*.json"))):
                ("yamato", "大和大学"), ("kyototachibana", "京都橘大学"),
                ("kyotosentan", "京都先端科学大学")]
     ref_uni = next((u for k, u in REF_UNI if k in fid), None)
+    REF_SUBJ = [("-eng-freq", "英語"), ("-math2-freq", "数学"), ("-math-freq", "数学"),
+                ("-chem-freq", "化学"), ("-phys-freq", "物理"), ("-bio-freq", "生物"),
+                ("-jpn-freq", "国語")]
+    ref_subj = next((s for k, s in REF_SUBJ if fid.endswith(k)), "総合" if "freq" in fid else None)
     refs.append({"id": fid, "title": d.get("title"),
                  "sections": len(d.get("sections", [])),
                  "items": sum(len(s.get("items", [])) for s in d.get("sections", [])),
-                 "freq": "freq" in fid, "uni": ref_uni})
+                 "freq": "freq" in fid, "uni": ref_uni, "subject": ref_subj})
 w(os.path.join(DATA, "ref-index.json"), refs)
 print("refs:", len(refs))
 

@@ -442,11 +442,17 @@ async function openRef(id, hostSel) {
   renderRefInto(host, data);
   host.scrollIntoView({ behavior: "smooth" });
 }
+const TREND_SUBJECTS = ["英語", "数学", "化学", "物理", "生物", "国語", "総合"];
 function drawTrendList() {
   const freq = refIndex.filter((r) => r.freq && (!r.uni || uniOn(r.uni)));
-  $("#trend-list").innerHTML = freq.map((r) =>
-    `<button class="card-link" data-ref="${r.id}" data-host="#trend-view"><div class="t">${esc(r.title)}</div><div class="m">${r.items}項目</div></button>`).join("")
-    || NO_UNI_MSG;
+  if (!freq.length) { $("#trend-list").innerHTML = NO_UNI_MSG; return; }
+  const card = (r) =>
+    `<button class="card-link" data-ref="${r.id}" data-host="#trend-view"><div class="t">${esc(r.title)}</div><div class="m">${r.items}項目</div></button>`;
+  $("#trend-list").innerHTML = TREND_SUBJECTS.map((sub) => {
+    const rs = freq.filter((r) => (r.subject || "総合") === sub);
+    if (!rs.length) return "";
+    return `<h3 class="trend-subj">${esc(sub)}</h3>` + rs.map(card).join("");
+  }).join("");
   $$("#trend-list [data-ref]").forEach((b) => b.addEventListener("click", () => openRef(b.dataset.ref, b.dataset.host)));
 }
 async function initRefs() {
