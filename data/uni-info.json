@@ -1,0 +1,454 @@
+{
+ "近畿大学": {
+  "tuition": {
+   "year": "2025年度",
+   "amount": "初年度納付金 医療薬学科 2,308,500円（入学金250,000円＋授業料2,052,000円＋学生健保共済会費6,500円）／創薬科学科 1,718,500円（入学金250,000円＋授業料1,462,000円＋6,500円）",
+   "source": "https://www.kindai.ac.jp/files/campus-life/tuition-scholarships/tuition/gakuhi_r7.pdf",
+   "note": "公式学費等一覧2025年度（令和7年度）入学生。2027年度額は公式ページで確認できず"
+  },
+  "openCampus": {
+   "url": "https://www.kindai.ac.jp/engineering/admissions/open-campus/",
+   "dates": "2026年3月29日、7月26日、8月22日・23日、9月27日（東大阪キャンパス・全学部対象、公式ページ記載分）",
+   "source": "https://www.kindai.ac.jp/engineering/admissions/open-campus/"
+  }
+ },
+ "大阪工業大学": {
+  "tuition": {
+   "year": "2027年度",
+   "amount": "初年度納付金 1,630,000円（入学金200,000円＋授業料1,310,000円＋教育充実費120,000円）※別途諸経費約14,000円・教材費3,000円",
+   "source": "https://www.oit.ac.jp/admission/outline/tuition.html"
+  },
+  "openCampus": {
+   "url": "https://www.oit.ac.jp/admission/event/open-campus/oc_summer2026.html",
+   "dates": "2026年夏開催（夏のオープンキャンパス2026、3キャンパス開催、公式ページ記載分）",
+   "source": "https://www.oit.ac.jp/admission/event/open-campus/oc_summer2026.html"
+  }
+ },
+ "摂南大学": {
+  "tuition": {
+   "year": "2027年度",
+   "amount": "初年度所要経費 理工学部 1,630,000円（入学金200,000円＋授業料1,310,000円＋教育充実費120,000円相当、入学手続時915,000円＋10月715,000円）／薬学部 2,140,000円（入学金200,000円＋授業料1,820,000円＋教育充実費120,000円相当、入学手続時1,170,000円＋10月970,000円）※別途委託徴収金13,700円",
+   "source": "https://www.setsunan.ac.jp/upload/app_require/content/2027system_fee(2).pdf"
+  },
+  "openCampus": {
+   "url": "https://www.setsunan.ac.jp/admission/oc/",
+   "dates": "寝屋川（理工学部）2026年7月12日、8月8日・9日／枚方（薬学部）2026年6月14日、7月19日 ほか（公式ページ記載分）",
+   "source": "https://www.setsunan.ac.jp/admission/oc/"
+  }
+ },
+ "神戸学院大学": {
+  "tuition": {
+   "year": "2027年度",
+   "amount": "初年度納付金 薬学科 2,147,700円（入学金250,000円＋授業料1,405,000円＋施設設備維持充実費440,000円＋委託徴収金52,700円）",
+   "source": "https://www.kobegakuin.ac.jp/files/information/regulations/gakusoku01.pdf",
+   "note": "学則別表の学費（入学金250,000円・授業料1,405,000円・施設440,000円）に委託徴収金を加えた公式要項ベースの合計と一致"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "name": "一般選抜 前期・中期（第1次）",
+     "deadline": "2027-03-01",
+     "note": "入学手続期間 2027-02-22～03-01厳守、第1次は入学金"
+    },
+    {
+     "name": "一般選抜 前期・中期（第2次）",
+     "deadline": "2027-03-08",
+     "note": "入学手続期間 2027-02-22～03-08厳守、第2次は前期分学費等"
+    }
+   ],
+   "source": "https://admission.kobegakuin.ac.jp/nyushi/ippan/"
+  },
+  "openCampus": {
+   "url": "https://admission.kobegakuin.ac.jp/kobegakuin_cms/wp-content/uploads/20260621program.pdf",
+   "dates": "薬学部（ポートアイランド第1）2026年6月21日、8月8日・9日、9月6日（全学部）ほか（公式プログラム記載分）",
+   "source": "https://admission.kobegakuin.ac.jp/kobegakuin_cms/wp-content/uploads/20260621program.pdf"
+  }
+ },
+ "龍谷大学": {
+  "tuition": {
+   "year": "2026年度",
+   "amount": "初年度納入金 数理・情報科学課程 1,625,600円／数理・情報科学課程以外 1,675,600円（いずれも入学金260,000円含む、授業料は課程により年1,189,000円／1,239,000円）",
+   "source": "https://www.ryukoku.ac.jp/campus_career/expense/pdf/2027/fac_admission2026.pdf"
+  },
+  "openCampus": {
+   "url": "https://www.ryukoku.ac.jp/nc/news/entry-18955.html",
+   "dates": "2026年8月1日・2日・22日・23日（夏のオープンキャンパス、公式ニュース記載分。瀬田キャンパスが先端理工対象）",
+   "source": "https://www.ryukoku.ac.jp/nc/news/entry-18955.html"
+  }
+ },
+ "甲南大学": {
+  "tuition": {
+   "year": "2026年度",
+   "amount": "入学年度学費 理工学部 合計1,820,000円（入学金250,000円＋授業料1,570,000円）／フロンティアサイエンス学部 合計1,996,000円（入学金250,000円＋授業料1,746,000円）※別途諸費・実験実習費あり",
+   "source": "https://ch.konan-u.ac.jp/themes/konan/admission/assets/pdf/2025form/hennyuugaku-youkou.pdf",
+   "note": "公式編入学試験要項掲載の入学年度学費表による。一般入試向け初年度納付金としての公式一覧ページでは金額表を直接確認できなかった点に注意"
+  },
+  "openCampus": {
+   "url": "https://ch.konan-u.ac.jp/event/open-campus/",
+   "dates": "2026年9月13日 ほか（公式OPEN CAMPUS 2026ページ記載分、2026年度は全日程終了と記載）",
+   "source": "https://ch.konan-u.ac.jp/event/open-campus/"
+  }
+ },
+ "京都産業大学": {
+  "tuition": {
+   "year": "2026年度（令和8年度）",
+   "amount": "初年度合計 理学部数理科学科 1,533,500円／理学部物理科学科・宇宙物理・気象学科・情報理工学部・生命科学部産業生命科学科（2027年度より環境生命科学科）1,603,500円／生命科学部先端生命科学科 1,699,500円（いずれも入学金230,000円含む）",
+   "source": "https://www.kyoto-su.ac.jp/support/gakuhi/2026_R8gakubusei_gakuhi/"
+  },
+  "openCampus": {
+   "url": "https://www.kyoto-su.ac.jp/admissions/event/oc/",
+   "dates": "2026年3月28日、6月7日、7月19日、8月1日・2日、9月21日、12月20日（公式ページ記載分）",
+   "source": "https://www.kyoto-su.ac.jp/admissions/event/oc/"
+  }
+ },
+ "追手門学院大学": {
+  "tuition": {
+   "year": "2027年度",
+   "amount": "初年度納付金 理工学部 1,572,000円（入学金160,000円＋授業料1,165,000円＋施設設備充実資金170,000円＋教育充実費30,000円＋諸費47,000円）",
+   "source": "https://nyushi.otemon.ac.jp/guide/fee.html"
+  },
+  "openCampus": {
+   "url": "https://nyushi.otemon.ac.jp/open_campus_2026/",
+   "dates": "2026年7月18日・19日、8月22日・23日（公式ページ記載分）",
+   "source": "https://nyushi.otemon.ac.jp/open_campus_2026/"
+  }
+ },
+ "桃山学院大学": {
+  "tuition": {
+   "year": "2027年度",
+   "amount": "初年度学費 工学部 1,595,000円（入学金230,000円＋授業料1,365,000円）※委託徴収金を含めた1年次合計は1,615,000円",
+   "source": "https://www.andrew.ac.jp/nyushi/pdf/admission/yoko_sogoHei_essay.pdf",
+   "note": "公式2027年度入学試験要項（総合型・小論文型）学費表および公式プレスリリース https://www.andrew.ac.jp/prerelease/pdf/PR20251029.pdf と一致"
+  },
+  "openCampus": {
+   "url": "https://www.andrew.ac.jp/nyushi/news/2026/bo3p960000003bcz.html",
+   "dates": "2026年6月7日、6月21日、7月19日、8月2日、8月23日（和泉・あべの同日開催、公式お知らせ記載分）",
+   "source": "https://www.andrew.ac.jp/nyushi/news/2026/bo3p960000003bcz.html"
+  }
+ },
+ "神戸薬科大学": {
+  "tuition": {
+   "year": "2025年度以降入学生（2027年度募集要項でも同額体系）",
+   "amount": "初年度納付金 2,431,000円（入学金400,000円＋授業料1,500,000円＋施設設備費500,000円＋その他31,000円）",
+   "source": "https://www.kobepharma-u.ac.jp/guide/free_higher_edu_applicationform_2026.pdf"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "name": "一般選抜 A日程 分割第1回",
+     "deadline": "2027-02-19",
+     "note": "入学金400,000円の納入期限。一括納入も同日2027-02-19"
+    },
+    {
+     "name": "一般選抜 A日程 分割第2回",
+     "deadline": "2027-03-11",
+     "note": "授業料前期分750,000円＋施設設備費前期分250,000円。入学手続書類提出期限は2027-03-15"
+    }
+   ],
+   "source": "https://www.kobepharma-u.ac.jp/brochure/pdf/nyushi_yoko2027.pdf"
+  },
+  "openCampus": {
+   "url": "https://www.kobepharma-u.ac.jp/news/008179.html",
+   "dates": "2026年4月19日（春のオープンキャンパス、公式ニュース記載分）ほか夏・秋開催",
+   "source": "https://www.kobepharma-u.ac.jp/news/008179.html"
+  }
+ },
+ "大阪医科薬科大学": {
+  "tuition": {
+   "amount": "初年度納付金 2,200,000円（入学金400,000円＋授業料1,200,000円＋施設・設備費600,000円、諸会費別）",
+   "source": "https://www.ompu.ac.jp/admission/undergraduate/pharm/qt931k0000000uii-att/of2vmg000000pnnt.pdf",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-12",
+     "name": "一般入学試験A（1次・入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-16",
+     "name": "一般入学試験A（2次・前期分学費等）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-11",
+     "name": "一般入学試験B（1次・入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-16",
+     "name": "一般入学試験B（2次・前期分学費等）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-02-25",
+     "name": "大学入学共通テスト利用入学試験（1次・入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-16",
+     "name": "大学入学共通テスト利用入学試験（2次・前期分学費等）",
+     "note": ""
+    }
+   ],
+   "source": "https://www.ompu.ac.jp/admission/undergraduate/pharm/qt931k0000000uii-att/of2vmg000000pnnt.pdf"
+  },
+  "openCampus": {
+   "dates": "2026年6月20日、8月8日、8月9日、10月3日（阿武山キャンパス）",
+   "source": "https://www.ompu.ac.jp/admission/undergraduate/pharm/OpenCampus_p/of2vmg000000bmbk-att/hvetv40000002ls1.pdf",
+   "url": "https://www.ompu.ac.jp/admission/undergraduate/pharm/OpenCampus_p/svepa10000011ven-att/svepa10000011vj3.pdf"
+  }
+ },
+ "京都薬科大学": {
+  "tuition": {
+   "amount": "初年度納付金 2,200,000円（入学金400,000円＋授業料1,800,000円、諸経費65,000円別）",
+   "source": "https://www.kyoto-phu.ac.jp/admission/undergraduate/payment.html",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-22",
+     "name": "一般選抜前期（3教科型）・共通テスト利用前期（入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-18",
+     "name": "一般選抜前期（3教科型）・共通テスト利用前期（前期授業料・書類）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜後期（2教科型）（入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-18",
+     "name": "一般選抜後期（2教科型）（授業料・書類）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-18",
+     "name": "共通テスト利用後期（一括）",
+     "note": ""
+    }
+   ],
+   "source": "https://www.kyoto-phu.ac.jp/admission/undergraduate/exam.html"
+  },
+  "openCampus": {
+   "dates": "2026年6月7日、8月1日、8月2日、10月4日",
+   "source": "https://www.kyoto-phu.ac.jp/admission/event/",
+   "url": "https://www.kyoto-phu.ac.jp/admission/event/"
+  }
+ },
+ "大阪大谷大学": {
+  "tuition": {
+   "amount": "初年度納付金 2,210,000円（入学金400,000円＋授業料1,410,000円＋施設費400,000円、諸会費除く）",
+   "note": "公式の教育情報公表資料（確認申請書）で内訳を確認。諸会費14,000円を含む初年度総額2,224,000円は二次情報のみで、公式ページでは未確認。",
+   "source": "https://www.osaka-ohtani.ac.jp/static/files/2025_kakuninsinseisyo.pdf",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-18",
+     "name": "一般入試（前期）第1次・第2次（手続期間2027-02-09～02-18）",
+     "note": "薬学部特待生は一部手続が2027-02-12まで"
+    }
+   ],
+   "source": "https://www.osaka-ohtani.ac.jp/club-oh/"
+  },
+  "openCampus": {
+   "dates": "2026年6月21日、7月18日、7月19日、8月7日、8月8日、9月6日、10月12日 ほか",
+   "source": "https://www.osaka-ohtani.ac.jp/club-oh/oc/",
+   "url": "https://www.osaka-ohtani.ac.jp/club-oh/oc/"
+  }
+ },
+ "兵庫医科大学": {
+  "tuition": {
+   "amount": "初年度納付金 2,100,000円（入学金200,000円＋授業料1,500,000円＋施設設備費400,000円）",
+   "note": "公式納付金ページでは「2022年度以降入学生」の額として掲載。",
+   "source": "https://www.hyo-med.ac.jp/campus_life/support/payment/",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-19",
+     "name": "一般選抜 前期A日程（第1次・入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜 前期A日程（第2次・学費等）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-02-19",
+     "name": "一般選抜 前期B日程（第1次・入学金）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜 前期B日程（第2次・学費等）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜 中期日程（学力重視型・面接併用型、一括）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-17",
+     "name": "一般選抜 後期日程（一括）",
+     "note": ""
+    }
+   ],
+   "source": "https://www.hyo-med.ac.jp/files/20260724/b9d638c75dd7b3ef8acf62de83eb346b06e210ae.pdf"
+  },
+  "openCampus": {
+   "dates": "2027年3月14日（直近、神戸キャンパス）。2026年は6月20日・21日、8月1日・2日、8月22日・23日に開催",
+   "source": "https://www.hyo-med.ac.jp/admission/event/kobe-opencampus/",
+   "url": "https://www.hyo-med.ac.jp/admission/event/kobe-opencampus/"
+  }
+ },
+ "大阪産業大学": {
+  "tuition": {
+   "amount": "初年度納付金 1,621,400円（前期935,950円＋後期685,450円、入学金250,000円含む）",
+   "note": "公式「令和9年度（2027）学費一覧」のシステム工学欄（1回生・前期/後期）の合計を合算。",
+   "source": "https://www.osaka-sandai.ac.jp/campuslife/wp-content/uploads/sites/14/2026/06/2027年度_学費一覧.pdf",
+   "year": "2027年度"
+  },
+  "openCampus": {
+   "dates": "2026年6月14日、7月12日、8月8日、8月22日 ほか",
+   "source": "https://www.osaka-sandai.ac.jp/news/event/62654/",
+   "url": "https://www.osaka-sandai.ac.jp/builders/opencampus.html"
+  }
+ },
+ "大阪電気通信大学": {
+  "tuition": {
+   "amount": "初年度納付金 1,572,000円（入学金250,000円＋授業料1,282,000円＋諸会費40,000円）",
+   "source": "https://www.osakac.ac.jp/examinee/scholarship/tuition/",
+   "year": "2027年度"
+  },
+  "openCampus": {
+   "dates": "2026年6月7日、7月12日、8月22日、9月6日",
+   "source": "https://www.osakac.ac.jp/admission/opencampus/",
+   "url": "https://www.osakac.ac.jp/admission/opencampus/"
+  }
+ },
+ "京都先端科学大学": {
+  "tuition": {
+   "amount": "工学部 初年度納付金 1,670,554円／バイオ環境学部 初年度納付金 1,577,240円（いずれも入学金260,000円含む）",
+   "note": "公式学費ページは2025年度以降入学者に適用される額として掲載。2027年度入学者向けの個別表は未確認。",
+   "source": "https://www.kuas.ac.jp/about/tuition/fees/tuition-for-2025_entering-in-2025/",
+   "year": "2026年度（2025年度以降入学者）"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-26",
+     "name": "一般入試A日程（1次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般入試A日程（2次・入学手続書類含む）",
+     "note": "B日程・C日程は公式ページで未確認"
+    }
+   ],
+   "source": "https://www.kuas.ac.jp/admissions/system/general/schedule-a/"
+  },
+  "openCampus": {
+   "dates": "2026年6月7日、7月12日、8月1日、8月2日、8月23日、9月27日 ほか（太秦・亀岡同時開催）",
+   "source": "https://kuas.ac.jp/admissions/opencampus",
+   "url": "https://kuas.ac.jp/admissions/opencampus"
+  }
+ },
+ "大和大学": {
+  "tuition": {
+   "amount": "初年度納付金 1,640,000円（入学金200,000円＋授業料1,440,000円、諸経費57,000円別途）",
+   "source": "https://www.yamato-u.ac.jp/entrance/exam/payment/",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-19",
+     "name": "一般選抜前期A（一次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜前期A（二次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜前期B（一次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-25",
+     "name": "一般選抜前期B（二次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-25",
+     "name": "一般選抜後期",
+     "note": ""
+    }
+   ],
+   "source": "https://www.yamato-u.ac.jp/entrance/"
+  },
+  "openCampus": {
+   "dates": "2026年6月21日、7月20日、8月8日、8月9日、9月13日",
+   "note": "開催日は大学発表の年間スケジュールに基づく。",
+   "source": "https://www.yamato-u.ac.jp/entrance/event/oc/",
+   "url": "https://www.yamato-u.ac.jp/entrance/event/oc/"
+  }
+ },
+ "京都橘大学": {
+  "tuition": {
+   "amount": "ロボティクス学科・情報工学科 初年度納付金 1,585,000円／建築デザイン学科 初年度納付金 1,545,000円（いずれも入学金200,000円含む）",
+   "source": "https://www.tachibana-u.ac.jp/admission/expense/",
+   "year": "2027年度"
+  },
+  "enrollDeadline": {
+   "rounds": [
+    {
+     "deadline": "2027-02-13",
+     "name": "一般選抜前期A/B（1次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜前期A/B（2次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-03",
+     "name": "一般選抜前期C・共通テスト併用（1次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-10",
+     "name": "一般選抜前期C・共通テスト併用（2次）",
+     "note": ""
+    },
+    {
+     "deadline": "2027-03-24",
+     "name": "一般選抜後期（一括）",
+     "note": ""
+    }
+   ],
+   "source": "https://www.tachibana-u.ac.jp/admission/information/general/"
+  },
+  "openCampus": {
+   "dates": "2026年12月20日（直近・入試対策講座＆ミニオープンキャンパス）、2027年3月21日（春のオープンキャンパス）。2026年本開催は6月6日・7日、7月18日・19日、8月1日・2日",
+   "source": "https://www.tachibana-u.ac.jp/admission/oc/",
+   "url": "https://www.tachibana-u.ac.jp/admission/oc/"
+  }
+ }
+}

@@ -19,14 +19,14 @@
   <nav class="tabs" id="tabs">
     <button data-tab="home" class="on">ホーム</button>
     <button data-tab="study">学習</button>
-    <button data-tab="timer">タイマー・記録</button>
-    <button data-tab="checker">過去問チェッカー</button>
-    <button data-tab="trend">傾向と解き方</button>
-    <button data-tab="expl">解説</button>
+    <button data-tab="review">復習</button>
+    <button data-tab="checker">過去問</button>
+    <button data-tab="timer">記録</button>
+    <button data-tab="plan">計画</button>
+    <button data-tab="unis">大学</button>
     <button data-tab="print">プリント</button>
     <button data-tab="rest">休憩</button>
-    <button data-tab="buddy">学びの相棒</button>
-    <button data-tab="unis">大学まとめ</button>
+    <button data-tab="search">検索</button>
   </nav>
 
   <div class="uni-bar" id="uni-bar">
@@ -38,12 +38,33 @@
   <main>
     <!-- ホーム -->
     <section class="pane" id="pane-home">
+      <div class="card accent-top" id="morning-card">
+        <h2>🌅 朝のまとめ</h2>
+        <div id="morning-view"></div>
+        <div id="yesterday-view"></div>
+        <div class="btn-row">
+          <button class="big-btn" id="morning-test-start">☀️ 朝イチ確認テスト（約5分）</button>
+          <button class="big-btn sub" id="morning-hide">今日は閉じる</button>
+        </div>
+      </div>
+      <div class="card" id="alert-card">
+        <h2>⏰ 忘却アラート</h2>
+        <div id="alert-view"></div>
+      </div>
+      <div class="card">
+        <h2>⚡ すぐ始める</h2>
+        <div class="btn-row">
+          <button class="big-btn" id="quick5-start">⚡ ワンタップ5問（3〜5分）</button>
+        </div>
+        <div id="resume-area"></div>
+      </div>
       <div class="card accent-top">
         <h2>🎯 一般入試が本番</h2>
         <div class="countdowns" id="countdowns"><p class="muted">日程を読み込み中…</p></div>
         <p class="muted">上の「🎓 大学を選ぶ」でチェックした大学の一般入試日程だけを表示しています（締切・試験日が近い順）。日程は各大学の公式発表に基づきます。</p>
         <p class="muted">公募は終了。一般入試に向けて、数学と英語を重点的に進めよう。</p>
       </div>
+      
       <div class="card">
         <h2>📌 今日やること</h2>
         <ol class="today">
@@ -52,6 +73,7 @@
           <li>基本ドリルを1つ進める（<a href="#" data-goto="study">学習タブ</a>）</li>
         </ol>
       </div>
+      
       <div class="card">
         <h2>🔥 重点対策</h2>
         <div class="btn-row">
@@ -61,16 +83,44 @@
         <p class="muted">数学III・Cは近大の数学②で必要。基本ドリル→標準→応用の順で進めよう。英語は基本を特化。</p>
       </div>
       <div class="card">
+        <h2>🎯 目標宣言</h2>
+        <div id="goal-decl-view"></div>
+        <div class="mycard-form">
+          <input id="goal-uni" placeholder="志望校（例：近畿大学 薬学部）">
+          <input id="goal-word" placeholder="決意の一言">
+          <button class="big-btn" id="goal-save">宣言を保存</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>🏅 バッジ・実績</h2>
+        <div id="badge-view"></div>
+      </div>
+      <div class="card">
+        <h2>⚙ 表示と記録の設定</h2>
+        <div class="btn-row">
+          <button class="big-btn sub" id="ui-dark">🌙 ダークモード</button>
+          <button class="big-btn sub" id="ui-font">文字サイズ：中</button>
+          <button class="big-btn sub" id="ui-hand">✋ 片手モード</button>
+        </div>
+        <div class="btn-row">
+          <button class="big-btn sub" id="backup-export">💾 記録を書き出す（バックアップ）</button>
+          <label class="big-btn sub" style="cursor:pointer">📥 記録を読み込む<input type="file" id="backup-import" accept=".json" class="hidden"></label>
+        </div>
+        <p class="muted">学習記録（この端末のlocalStorage）をファイルに保存・復元できます。ダークモード等の表示設定もこの端末に保存されます。</p>
+        <div id="backup-msg" class="muted"></div>
+      </div>
+      <div class="card">
         <h2>📖 使い方ガイド</h2>
         <ul class="guide">
-          <li><b>学習</b>：科目別ドリル（数学・英語・化学・国語）と毎日の問題シート</li>
-          <li><b>タイマー・記録</b>：勉強時間を計って記録する</li>
-          <li><b>過去問チェッカー</b>：過去問の答え合わせとスコア確認（507セット）</li>
-          <li><b>傾向と解き方</b>：大学別の頻出まとめ（見るだけシート）</li>
-          <li><b>解説</b>：問題番号ごとの答えと解説（465セット）</li>
-          <li><b>プリント</b>：印刷用PDFと参考資料（公式集・慣用句集など）</li>
-          <li><b>休憩</b>：毒Suicaとひと息</li>
-          <li><b>学びの相棒</b>：勉強のコツと応援メッセージ</li>
+          <li><b>学習</b>：科目別ドリル（数学・英語・化学・国語）、単語カード、頻出クイズ、音声・計算ドリル</li>
+          <li><b>復習</b>：間違えた問題の自動再出題（復習キュー）、弱点レーダー、あとで解くブックマーク、マイカード</li>
+          <li><b>過去問</b>：過去問チェッカー（507セット・本番モードつき）と問題ごとの解説（465セット）</li>
+          <li><b>記録</b>：勉強タイマー・ポモドーロ、スコア推移グラフ、週間レポート</li>
+          <li><b>計画</b>：逆算プラン、出願チェックリスト、併願カレンダー、受験料シミュレーター、目標点プランナー</li>
+          <li><b>大学</b>：大学まとめ（合格最低点・学費・OC情報つき）と大学別の頻出まとめ</li>
+          <li><b>プリント</b>：印刷用PDF、参考資料（公式集・慣用句集など）、直前まとめ冊子</li>
+          <li><b>休憩</b>：毒Suicaとひと息、勉強のコツ</li>
+          <li><b>検索</b>：過去問・ドリル・頻出まとめの横断検索</li>
         </ul>
         <p class="muted">勉強の記録は、お兄さんから渡されたフォームのリンクから送ってね。</p>
       </div>
@@ -78,6 +128,60 @@
 
     <!-- 学習 -->
     <section class="pane hidden" id="pane-study">
+      
+      
+      
+      
+      
+      <div class="card">
+        <h2>❓ 頻出まとめクイズ</h2>
+        <p class="muted">頻出まとめの項目を、用語・要点を隠して思い出すクイズ形式で出題します。大学チェックと科目で絞り込めます。</p>
+        <div class="filters">
+          <label>科目 <select id="fq-subject"><option value="">すべての科目</option><option>数学</option><option>英語</option><option>化学</option><option>物理</option><option>生物</option></select></label>
+          <button class="big-btn" id="fq-start">クイズをはじめる</button>
+        </div>
+        <div id="fq-play"></div>
+      </div>
+      <div class="card">
+        <h2>🎧 ディクテーション（聞き取り）</h2>
+        <p class="muted">英語の短文を音声で読み上げます。聞き取った文を入力して、合っているか確かめよう。</p>
+        <div id="dict-view"></div>
+      </div>
+      <div class="card">
+        <h2>🔊 聞き流しモード</h2>
+        <p class="muted">画面を見なくても進む自動再生です。単語・慣用句・頻出項目を順番に読み上げ続けます。</p>
+        <div class="filters">
+          <label>素材 <select id="listen-src">
+            <option value="vocab">単語・熟語カード</option>
+            <option value="idioms">慣用句集</option>
+            <option value="freq">頻出まとめ</option>
+          </select></label>
+        </div>
+        <div class="btn-row">
+          <button class="big-btn" id="listen-play">▶ 再生</button>
+          <button class="big-btn sub" id="listen-stop">⏹ 停止</button>
+        </div>
+        <div id="listen-now" class="muted"></div>
+      </div>
+      <div class="card">
+        <h2>🗣 シャドーイング</h2>
+        <p class="muted">英語長文を文ごとに読み上げます。音声に続いて、声に出して読んでみよう（録音はしません）。</p>
+        <div class="btn-row">
+          <button class="big-btn" id="shadow-start">▶ シャドーイング開始</button>
+          <button class="big-btn sub" id="shadow-stop">⏹ 停止</button>
+        </div>
+        <div id="shadow-view"></div>
+      </div>
+      <div class="card">
+        <h2>🧮 計算ドリル（自動生成）</h2>
+        <p class="muted">数学・化学の計算問題を、数値を変えて自動で作ります。答えは全問検算済みの方式で生成しています。</p>
+        <div class="filters">
+          <label>科目 <select id="calc-subject"><option>数学</option><option>化学</option></select></label>
+          <label>種類 <select id="calc-kind"></select></label>
+          <button class="big-btn" id="calc-make">問題を作る</button>
+        </div>
+        <div id="calc-view"></div>
+      </div>
       <div class="card">
         <h2>📖 読み物形式で一覧する</h2>
         <p class="muted">ドリルとまとめを、答えトグル付きの1ページ形式でまとめた読み物ページもあります（印刷にも対応）。</p>
@@ -97,6 +201,48 @@
       </div>
     </section>
 
+    <!-- 復習 -->
+    <section class="pane hidden" id="pane-review">
+          <div class="card accent-top">
+        <h2>🔁 今日の復習（復習キュー）</h2>
+        <p class="muted">チェッカーとドリルで間違えた問題が、忘れかけた頃（1日後→3日後→7日後→14日後）に自動で出てきます。</p>
+        <div id="review-summary"></div>
+        <div id="mastery-summary"></div>
+        <div class="btn-row"><button class="big-btn" id="review-start">復習をはじめる</button>
+        <button class="big-btn sub" id="bedtime-start">🌙 寝る前5分モード</button></div>
+        <p class="muted">寝る前5分モード：今日間違えた問題と「まだ」のカードだけを集めた短い復習です。</p>
+      </div>
+      <div id="review-play" class="hidden"></div>
+
+            <div class="card">
+        <h2>📡 弱点レーダー（単元別 正答率）</h2>
+        <div class="btn-row">
+          <button class="big-btn sub" id="radar-all">全体</button>
+          <button class="big-btn sub" id="radar-sel">選んだ大学だけ</button>
+        </div>
+        <div id="radar-view"></div>
+        <div id="cause-view"></div>
+      </div>
+
+            <div class="card">
+        <h2>🔖 あとで解く（ブックマーク）</h2>
+        <div id="bookmark-list"></div>
+      </div>
+
+            <div class="card">
+        <h2>🃏 マイカード（自分用の一問一答）</h2>
+        <p class="muted">わからない記録や間違えた問題から、自分のカードを作れます。単語カードと同じ「覚えた／まだ」の仕組みで復習できます。</p>
+        <div id="mycard-list"></div>
+        <div class="mycard-form">
+          <input id="mycard-front" placeholder="表（問い）">
+          <input id="mycard-back" placeholder="裏（答え）">
+          <button class="big-btn" id="mycard-add">カードを追加</button>
+          <button class="big-btn sub" id="mycard-study">マイカードで学習</button>
+        </div>
+      </div>
+
+      </section>
+
     <!-- タイマー -->
     <section class="pane hidden" id="pane-timer">
       <div class="card">
@@ -112,13 +258,81 @@
         <p class="muted">止めると自動で記録に残ります（この端末の中だけ）。</p>
       </div>
       <div class="card">
+        <h2>🍅 ポモドーロタイマー</h2>
+        <p class="muted">25分集中＋5分休憩のサイクルです。集中が終わると勉強記録に自動で残ります。</p>
+        <div class="timer-face" id="pomo-face">25:00</div>
+        <div class="pomo-state" id="pomo-state">集中 25分</div>
+        <div class="btn-row">
+          <button class="big-btn" id="pomo-toggle">スタート</button>
+          <button class="big-btn sub" id="pomo-reset">リセット</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>🔥 連続記録（ストリーク）</h2>
+        <div id="streak-view"></div>
+      </div>
+      <div class="card">
         <h2>🗒 記録</h2>
         <div id="timer-log"></div>
       </div>
+      <div class="card">
+        <h2>📈 スコア推移グラフ</h2>
+        <p class="muted">過去問チェッカーの得点率の推移を、大学ごとに表示します。</p>
+        <div class="filters"><label>大学 <select id="graph-uni"></select></label></div>
+        <div id="graph-view"></div>
+      </div>
+      <div class="card">
+        <h2>📊 今週のレポート</h2>
+        <div id="weekly-view"></div>
+      </div>
     </section>
+
+    <!-- 計画 -->
+    <section class="pane hidden" id="pane-plan">
+          <div class="card">
+        <h2>🗺 逆算プラン（自動生成）</h2>
+        <p class="muted">一番近い試験日から逆算して、弱点レーダーの正答率と科目ローテーションから計画を作ります（開くたびに最新の記録で再計算）。</p>
+        <div id="plan-view"></div>
+      </div>
+
+            <div class="card">
+        <h2>📝 出願チェックリスト</h2>
+        <p class="muted">選んだ大学の出願日程に合わせた準備リストです。チェックはこの端末に保存されます。</p>
+        <div id="app-checklist"></div>
+      </div>
+
+            <div class="card">
+        <h2>🎯 目標点プランナー</h2>
+        <p class="muted">大学ごとに目標の合計点を置くと、配点から科目ごとの必要点の目安を逆算します。目標はこの端末に保存されます。</p>
+        <div id="planner-view"></div>
+      </div>
+
+            <div class="card">
+        <h2>🗓 併願カレンダー</h2>
+        <p class="muted">選んだ大学の <span class="cal-chip start">出願開始</span> <span class="cal-chip due">出願締切</span> <span class="cal-chip exam">試験日</span> <span class="cal-chip result">発表日</span> を表示します。同じ日に複数の大学の試験が重なる日は「重なり」と目立たせています。</p>
+        <div class="btn-row">
+          <button class="big-btn sub" id="cal-prev">← 前の月</button>
+          <span class="cal-title" id="cal-title"></span>
+          <button class="big-btn sub" id="cal-next">次の月 →</button>
+        </div>
+        <div id="calendar-view"></div>
+      </div>
+
+            <div class="card">
+        <h2>💰 受験料シミュレーター</h2>
+        <p class="muted">出願する日程にチェックすると、検定料の合計が出ます。金額は各大学の公式情報で確認したものだけを表示し、確認できない日程は「未確認」としています。</p>
+        <div id="fees-view"></div>
+      </div>
+
+      </section>
 
     <!-- チェッカー -->
     <section class="pane hidden" id="pane-checker">
+      <div class="card">
+        <h2>🎒 試験当日モード</h2>
+        <p class="muted">前日〜当日の持ち物・会場・集合時間のチェックリストです。会場と集合時間は自分の分を入力してね（この端末に保存）。</p>
+        <div id="examday-view"></div>
+      </div>
       <div class="card">
         <h2>✅ 過去問チェッカー</h2>
         <div class="filters">
@@ -178,6 +392,13 @@
       </div>
       <div id="ref-view"></div>
       <div class="card">
+        <h2>📕 直前まとめ冊子</h2>
+        <p class="muted">「大学を選ぶ」でチェックした大学の頻出まとめを束ねて、印刷用の1ページ（冊子ビュー）を作ります。</p>
+        <div class="btn-row"><button class="big-btn" id="booklet-make">冊子ビューを作る</button>
+        <button class="big-btn sub" id="booklet-print">🖨 印刷する</button></div>
+        <div id="booklet-view"></div>
+      </div>
+      <div class="card">
         <h2>📖 読み物ページ（まとめ・ドリル）</h2>
         <p class="muted">参考資料・頻出まとめとドリル一式を、1ページ形式でそのまま読めるページにまとめています。ドリルは「答えを見る」トグル式で、印刷時は答えが開いた状態で出ます。</p>
         <p><a class="set-btn" href="read/index.html">📖 読み物ページ（まとめ・ドリル一覧）を開く</a></p>
@@ -211,10 +432,27 @@
 
     <!-- 大学まとめ -->
     <section class="pane hidden" id="pane-unis">
+      
+      
+      
       <div class="card">
         <h2>🏫 大学まとめ（薬学部／工学・理工系）</h2>
         <p class="muted">薬学部、または工学・理工系（応用化学・化学系）の学部がある大学の一覧です。該当学部がない大学も「該当なし」と明記しています。収録状況はこのアプリに収録しているセット数です。</p>
         <div id="unis-list"></div>
+      </div>
+    </section>
+
+    <!-- 検索 -->
+    <section class="pane hidden" id="pane-search">
+      <div class="card">
+        <h2>🔍 過去問・ドリル横断検索</h2>
+        <p class="muted">検索できるのは、本文データがあるものだけです：過去問の解説文（465セット分）、ドリルの問題文、頻出まとめ・参考資料の項目。過去問の問題文そのものはデータがないため検索対象外です。</p>
+        <div class="search-row">
+          <input id="search-q" placeholder="キーワードや単元（例：ベクトル、仮定法、沈殿）">
+          <button class="big-btn" id="search-btn">検索</button>
+        </div>
+        <div id="search-status" class="muted"></div>
+        <div id="search-results"></div>
       </div>
     </section>
   </main>
@@ -239,9 +477,10 @@
   <footer class="site">
     <p><a class="app-link" href="https://muse.ai/s/shou-yan-mian-qiang-sapoto-jin-da-da-xjo6ytuxchxx3h/7JMlKk-O6ajJCZHeX6oYSN_2-d3DAm2Tn8CIya78Z5M">📱 Muse版アプリ（正本）はこちら</a></p>
     <p>受験勉強サポート Web版（GitHub Pages）</p>
-    <p class="ver">バージョン v1.5</p>
+    <p class="ver">バージョン v1.6</p>
   </footer>
 </div>
 <script src="app.js"></script>
+<script src="features.js"></script>
 </body>
 </html>

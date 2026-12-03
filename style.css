@@ -200,3 +200,30 @@ select.tag-sel{font-size:.85rem;padding:2px 6px}
   body.printing-booklet #booklet-view{display:block!important}
 }
 .trend-subj{grid-column:1/-1;margin:14px 0 0;font-size:1.05rem;border-left:5px solid var(--accent,#f90);padding-left:8px}
+
+/* マークシート（機能35） */
+.marks{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin-top:4px}
+.mark-o{width:26px;height:26px;border-radius:50%;border:2px solid var(--muted);background:#fff;cursor:pointer;font-size:.72rem;font-family:inherit;color:var(--ink);padding:0}
+.mark-o.filled{background:#33302b;color:#fff;border-color:#33302b}
+.ck-cell.flagged{outline:3px solid var(--accent)}
+/* マークシート（機能35） */
+.marks{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin-top:4px}
+.mark-o{width:26px;height:26px;border-radius:50%;border:2px solid var(--muted);background:#fff;cursor:pointer;font-size:.72rem;font-family:inherit;color:var(--ink);padding:0}
+.mark-o.filled{background:#33302b;color:#fff;border-color:#33302b}
+/* ダークモード（機能46） */
+body.dark{--bg:#1d1a16;--card:#2a2620;--ink:#f0e9dc;--muted:#b3a893;--line:#4a4234}
+body.dark .flashcard,body.dark .cd,body.dark .score-box,body.dark .weekly-cell,body.dark .exam-bar,body.dark .resume-btn,body.dark .plan-day{background:#38312a}
+body.dark select,body.dark input,body.dark textarea{background:#2a2620;color:var(--ink)}
+body.dark .passage,body.dark details.ans .ans-body,body.dark .stage-body{background:#2f2a22}
+body.dark .ck-cell,body.dark .set-btn,body.dark .chip-btn,body.dark ol.choices button,body.dark .speak-btn,body.dark .mark-o{background:#2a2620;color:var(--ink)}
+body.dark .mark-o.filled{background:#f0e9dc;color:#1d1a16}
+body.dark .item.uni-on{background:#38312a}
+body.dark .cal td,body.dark .cal th{border-color:#4a4234}
+/* 文字サイズ（機能47） */
+html[data-font="s"]{font-size:14px}
+html[data-font="l"]{font-size:19px}
+/* 片手モード（機能48） */
+body.onehand nav.tabs{position:fixed;left:0;right:0;bottom:0;top:auto;background:var(--bg);padding:8px;z-index:9000;border-top:2px solid var(--line);margin:0}
+body.onehand .wrap{padding-bottom:120px}
+body.onehand .big-btn{padding:14px 22px;font-size:1.05rem}
+body.onehand .btn-row{justify-content:center}
