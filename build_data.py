@@ -227,6 +227,7 @@ add_drill(f"{ED}/vocab-cards-ippan.json", "英単語・熟語カード（一般�
 add_drill(f"{ED}/vocab-cards-extra.json", "英単語・熟語カード（追加）", "英語", "英語ドリル")
 add_drill(f"{SD}/daily-2026-12-02-math-trig-basic.json", "毎日の問題シート 12/2 数学・三角関数", "数学", "毎日の問題シート")
 add_drill(f"{ED}/daily-2026-12-03-eng-phrasal.json", "毎日の問題シート 12/3 英語・句動詞", "英語", "毎日の問題シート")
+add_drill(f"{SD}/daily-2026-12-04-chem-equilibrium.json", "毎日の問題シート 12/4 化学・化学平衡", "化学", "毎日の問題シート")
 # 英語：年度別ドリル（穴埋め・並べ替え・長文）は drills[] 形式
 for f in sorted(glob.glob(f"{ED}/cloze-drills*.json")) + sorted(glob.glob(f"{ED}/order-drills*.json")) + sorted(glob.glob(f"{ED}/reading-drills*.json")):
     stem = os.path.basename(f)[:-5]
