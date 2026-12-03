@@ -26,14 +26,23 @@ cdText($("#cd-oit"), daysTo(2027, 1, 28));
 cdText($("#cd-kindai"), daysTo(2027, 1, 30));
 
 /* ---------- 大学チェックボックス ---------- */
-const ALL_UNIS = ["近畿大学", "大阪工業大学", "摂南大学", "龍谷大学", "神戸学院大学"];
+const ALL_UNIS = ["近畿大学", "大阪工業大学", "摂南大学", "龍谷大学", "神戸学院大学",
+  "甲南大学", "京都産業大学", "追手門学院大学", "桃山学院大学", "神戸薬科大学",
+  "大阪医科薬科大学", "京都薬科大学", "大阪大谷大学", "大阪産業大学", "大和大学",
+  "京都橘大学", "京都先端科学大学"];
+const OLD_UNIS = ["近畿大学", "大阪工業大学", "摂南大学", "龍谷大学", "神戸学院大学"];
 let uniChecks = ALL_UNIS.slice();
 try {
   const saved = JSON.parse(localStorage.getItem("ghUniChecks.v1") || "null");
-  if (Array.isArray(saved)) uniChecks = saved.filter((u) => ALL_UNIS.includes(u));
+  if (Array.isArray(saved)) {
+    // 旧形式（ONリスト）：旧5大学のOFF選択だけ引き継ぎ、新規大学は初期ON
+    uniChecks = ALL_UNIS.filter((u) => !OLD_UNIS.includes(u) || saved.includes(u));
+  } else if (saved && Array.isArray(saved.off)) {
+    uniChecks = ALL_UNIS.filter((u) => !saved.off.includes(u));
+  }
 } catch (e) {}
 const uniOn = (u) => uniChecks.includes(u);
-function saveUniChecks() { try { localStorage.setItem("ghUniChecks.v1", JSON.stringify(uniChecks)); } catch (e) {} }
+function saveUniChecks() { try { localStorage.setItem("ghUniChecks.v1", JSON.stringify({ off: ALL_UNIS.filter((u) => !uniChecks.includes(u)) })); } catch (e) {} }
 function initUniChecks() {
   const host = $("#uni-checks");
   if (!host) return;
