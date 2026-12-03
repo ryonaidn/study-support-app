@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>化学 応用ドリル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<a class="backlink" href="index.html">← 一覧にもどる</a>
+<h1 class="sheet">化学 応用ドリル</h1>
+<p class="sheet-meta">全40問（答え・解説つき）</p>
+<div class="drill-tools"><button type="button" onclick="setAllAns(true)">全部の答えを開く</button><button type="button" onclick="setAllAns(false)">全部閉じる</button></div><script>function setAllAns(o){document.querySelectorAll('details.ans').forEach(function(d){d.open=o;});}window.addEventListener('beforeprint',function(){setAllAns(true);});</script>
+<section class="blk">
+<h2>化学平衡</h2>
+<div class="q">
+<span class="q-no">Q1</span>
+<p class="q-text">1.0 L の容器に N₂ を 1.0 mol、H₂ を 3.0 mol 入れて反応させたところ、平衡に達したとき NH₃ が 0.40 mol 生成していた。N₂ ＋ 3H₂ ⇌ 2NH₃ の平衡定数 K はいくらか（単位は mol/L を基準とする）。</p>
+<ol class="choices"><li>1.4×10⁻²</li><li>3.6×10⁻²</li><li>6.9×10⁻²</li><li>5.8×10⁻¹</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1.4×10⁻²</p><p class="e-text"><strong>解説：</strong>平衡時の濃度は NH₃ 0.40、N₂ 0.80、H₂ 2.40 mol/L。K＝[NH₃]²／([N₂][H₂]³)＝0.16／(0.80×13.824)≒1.4×10⁻²。【ひねりポイント】初期量をそのまま式に入れず、「変化量の表」を作って平衡時の量に直すのが第一歩。NH₃ が 0.40 増えたら N₂ は係数比で 0.20 減る、という対応を落とさないこと。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q2</span>
+<p class="q-text">アンモニア合成 N₂ ＋ 3H₂ ⇌ 2NH₃ ＋ 熱 の平衡について、誤っているものはどれか。</p>
+<ol class="choices"><li>圧力を高くすると平衡は右へ移動する</li><li>温度を上げると平衡は左へ移動する</li><li>触媒を加えると平衡は右へ移動し、NH₃ の割合が増える</li><li>NH₃ を取り除くと平衡は右へ移動する</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>触媒を加えると平衡は右へ移動し、NH₃ の割合が増える</p><p class="e-text"><strong>解説：</strong>触媒は正反応・逆反応の両方を同じだけ速くするので、平衡に達するまでの時間は短くなるが、平衡の位置（組成）は変わらない。【ひねりポイント】「速くなる」と「右へ移動する」は別物。触媒は平衡定数も変えない、という点を突く定番のひっかけ。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>反応速度</h2>
+<div class="q">
+<span class="q-no">Q3</span>
+<p class="q-text">反応 A ＋ B → 生成物 について、[A] を2倍にすると反応速度は2倍になり、[B] を2倍にすると反応速度は4倍になった。この反応の反応速度式として正しいものはどれか。</p>
+<ol class="choices"><li>v ＝ k[A][B]</li><li>v ＝ k[A][B]²</li><li>v ＝ k[A]²[B]</li><li>v ＝ k[A]²[B]²</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>v ＝ k[A][B]²</p><p class="e-text"><strong>解説：</strong>[A] に比例（1乗）、[B] の2乗に比例するので v＝k[A][B]²。【ひねりポイント】化学反応式の係数（A が1、B が1）から速度式は決まらない。文で与えられた実験データから次数を読むのがこのタイプの聞き方。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q4</span>
+<p class="q-text">一次反応で分解する物質があり、半減期は10分である。反応開始から30分後、もとの物質の何％が反応（分解）したか。</p>
+<ol class="choices"><li>75％</li><li>87.5％</li><li>90％</li><li>96％</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>87.5％</p><p class="e-text"><strong>解説：</strong>30分は半減期3回分。残っている割合は (1/2)³＝1/8＝12.5％。聞かれているのは「反応した割合」なので 100−12.5＝87.5％。【聞き方のポイント】「残っている割合」と「反応した割合」は裏表の関係。問題文がどちらを聞いているかを最後にもう一度確認する習慣をつけよう。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>熱化学</h2>
+<div class="q">
+<span class="q-no">Q5</span>
+<p class="q-text">C（黒鉛）＋ O₂ ＝ CO₂ ＋ 394 kJ、H₂ ＋ (1/2)O₂ ＝ H₂O（液） ＋ 286 kJ、CH₄ ＋ 2O₂ ＝ CO₂ ＋ 2H₂O（液） ＋ 890 kJ である。CH₄ の生成熱（C ＋ 2H₂ → CH₄ で発生する熱量）は何 kJ/mol か。</p>
+<ol class="choices"><li>76 kJ/mol</li><li>212 kJ/mol</li><li>604 kJ/mol</li><li>890 kJ/mol</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>76 kJ/mol</p><p class="e-text"><strong>解説：</strong>生成熱＝（CO₂ の生成熱）＋2×（H₂O の生成熱）−（CH₄ の燃焼熱）＝394＋572−890＝76 kJ/mol。【ひねりポイント】3つの式を組み合わせる複合型。「生成熱＝生成物の生成熱の和−燃焼熱」という型に当てはめると、式を並べ替えるより速く確実に解ける。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q6</span>
+<p class="q-text">ある燃料 0.010 mol を燃やすと、水 200 g の温度が 7.2 ℃ 上昇した。この燃料の燃焼熱はおよそ何 kJ/mol か。水の比熱は 4.2 J/(g・℃) とし、熱はすべて水に吸収されたものとする。</p>
+<ol class="choices"><li>約 60 kJ/mol</li><li>約 300 kJ/mol</li><li>約 600 kJ/mol</li><li>約 1200 kJ/mol</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>約 600 kJ/mol</p><p class="e-text"><strong>解説：</strong>水が得た熱は 200×4.2×7.2＝6048 J。これが 0.010 mol 分の燃焼で出た熱なので、1 mol あたり 6048÷0.010＝604800 J ≒ 600 kJ/mol。【聞き方のポイント】温度上昇から熱量を出す「逆向き」の計算。最後に「何 mol でその熱が出たか」で割り算するのを忘れないこと。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>電池・電気分解</h2>
+<div class="q">
+<span class="q-no">Q7</span>
+<p class="q-text">ダニエル電池（Zn｜ZnSO₄ 水溶液‖CuSO₄ 水溶液｜Cu）について、誤っているものはどれか。</p>
+<ol class="choices"><li>負極では Zn → Zn²⁺ ＋ 2e⁻ の反応が起こる</li><li>電子は導線を通って Cu 極から Zn 極へ流れる</li><li>素焼き板（塩橋）は両液のイオンのバランスを保つはたらきをする</li><li>放電が進むと Cu 極の質量は増加する</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>電子は導線を通って Cu 極から Zn 極へ流れる</p><p class="e-text"><strong>解説：</strong>電子は負極（Zn）で生まれ、正極（Cu）へ流れる。電流の向きと電子の向きは逆なので要注意。【ひねりポイント】「電流は正極→負極、電子は負極→正極」。どちらの向きを聞かれているかで答えが反転する、聞き方のひねりの代表例。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q8</span>
+<p class="q-text">硫酸銅(II) 水溶液を入れた電解槽と、硝酸銀水溶液を入れた電解槽を直列につないで電気分解したところ、銅が 0.32 g 析出した。銀は何 g 析出するか。原子量は Cu＝64、Ag＝108 とする。</p>
+<ol class="choices"><li>0.54 g</li><li>1.08 g</li><li>2.16 g</li><li>0.27 g</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1.08 g</p><p class="e-text"><strong>解説：</strong>Cu 0.32 g は 0.0050 mol。Cu²⁺＋2e⁻ なので流れた電子は 0.010 mol。直列なので銀の槽にも同じ 0.010 mol の電子が流れ、Ag⁺＋e⁻ より Ag は 0.010 mol ＝ 1.08 g。【ひねりポイント】直列回路では「流れた電気量が同じ」というのが複合問題の鍵。片方の析出量から電子の物質量を経由して、もう片方に渡る。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q9</span>
+<p class="q-text">白金電極を用いて塩化ナトリウム水溶液を電気分解し、9650 C の電気量を流した。陽極で発生する塩素は標準状態で何 L か。ファラデー定数は 9.65×10⁴ C/mol とする。</p>
+<ol class="choices"><li>0.56 L</li><li>1.12 L</li><li>2.24 L</li><li>4.48 L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1.12 L</p><p class="e-text"><strong>解説：</strong>電子の物質量は 9650÷96500＝0.10 mol。陽極では 2Cl⁻ → Cl₂＋2e⁻ なので Cl₂ は 0.050 mol、標準状態で 0.050×22.4＝1.12 L。【ひねりポイント】電子と気体の係数比（2：1）を取り違えると答えが2倍・半分になる。係数比チェックが必須のタイプ。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>溶液の性質</h2>
+<div class="q">
+<span class="q-no">Q10</span>
+<p class="q-text">塩化ナトリウム 5.85 g を水 500 g に溶かした水溶液の沸点上昇度は何 ℃ か。水のモル沸点上昇は 0.52 K・kg/mol、NaCl の式量は 58.5 とし、NaCl は完全に電離しているものとする。</p>
+<ol class="choices"><li>0.10 ℃</li><li>0.21 ℃</li><li>0.42 ℃</li><li>0.052 ℃</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0.21 ℃</p><p class="e-text"><strong>解説：</strong>NaCl は 0.10 mol、質量モル濃度は 0.20 mol/kg。電離で粒子は Na⁺ と Cl⁻ の2倍になるので Δt＝0.52×0.20×2＝0.208 ≒ 0.21 ℃。【ひねりポイント】電解質では「粒子の総数」で考える。電離の倍率を掛けるかどうかが、この手の問題の分かれ目。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q11</span>
+<p class="q-text">0.010 mol/L のグルコース水溶液の、27 ℃ における浸透圧はおよそ何 Pa か。気体定数は 8.3×10³ Pa・L/(mol・K) とする。</p>
+<ol class="choices"><li>2.5×10² Pa</li><li>2.5×10³ Pa</li><li>2.5×10⁴ Pa</li><li>2.5×10⁵ Pa</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2.5×10⁴ Pa</p><p class="e-text"><strong>解説：</strong>浸透圧は π＝CRT の式で気体と同じように計算できる。π＝0.010×8.3×10³×(273＋27)＝2.49×10⁴ ≒ 2.5×10⁴ Pa。【ひねりポイント】温度は必ず絶対温度（K）に直す。27 ℃ → 300 K の換算を忘れると1割ずれる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q12</span>
+<p class="q-text">ある非電解質 2.0 g を水 100 g に溶かすと、凝固点が 0.185 ℃ 下がった。この物質の分子量はいくらか。水のモル凝固点降下は 1.85 K・kg/mol とする。</p>
+<ol class="choices"><li>100</li><li>200</li><li>250</li><li>400</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>200</p><p class="e-text"><strong>解説：</strong>Δt＝1.85×質量モル濃度 より、質量モル濃度は 0.10 mol/kg。水 100 g 中の溶質は 0.010 mol なので、分子量は 2.0÷0.010＝200。【聞き方のポイント】普通は分子量から凝固点降下を求めるが、これは逆向き。式を「濃度＝Δt÷K」の形に変形してから進める。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>気体の法則</h2>
+<div class="q">
+<span class="q-no">Q13</span>
+<p class="q-text">窒素・酸素・二酸化炭素が物質量比 2：1：1 で混合した気体がある。全圧が 1.0×10⁵ Pa のとき、酸素の分圧は何 Pa か。</p>
+<ol class="choices"><li>2.0×10⁴ Pa</li><li>2.5×10⁴ Pa</li><li>4.0×10⁴ Pa</li><li>5.0×10⁴ Pa</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2.5×10⁴ Pa</p><p class="e-text"><strong>解説：</strong>分圧は物質量の割合に等しい。酸素の割合は 1／(2＋1＋1)＝1/4 なので、分圧は 1.0×10⁵×1/4＝2.5×10⁴ Pa。【ひねりポイント】体積比や質量比ではなく「物質量比」で割ること。比の合計で割る、という手順を固定しよう。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q14</span>
+<p class="q-text">一定量の理想気体について、温度一定で圧力 P と体積 V の関係をグラフにすると双曲線になった。この気体の温度を上げて再びグラフをかくと、曲線はどうなるか。</p>
+<ol class="choices"><li>もとの曲線より原点から遠い位置に移る</li><li>もとの曲線と重なる</li><li>もとの曲線より原点に近い位置に移る</li><li>直線になる</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>もとの曲線より原点から遠い位置に移る</p><p class="e-text"><strong>解説：</strong>温度一定では PV＝一定。温度を上げると PV の値そのものが大きくなるので、双曲線は原点から遠い側へ移ったような形になる。【ひねりポイント】グラフ問題は「PV＝nRT のどこが変わったか」を式で確認してから形を選ぶ。なんとなくのイメージで選ばないこと。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>酸と塩基</h2>
+<div class="q">
+<span class="q-no">Q15</span>
+<p class="q-text">酢酸（pKa＝4.74）を 0.20 mol/L、酢酸ナトリウムを 0.10 mol/L の割合で含む緩衝液の pH はいくらか。log₁₀2＝0.30 とする。</p>
+<ol class="choices"><li>4.44</li><li>4.74</li><li>5.04</li><li>3.74</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>4.44</p><p class="e-text"><strong>解説：</strong>緩衝液では pH＝pKa＋log([塩]/[酸])＝4.74＋log(0.10/0.20)＝4.74−0.30＝4.44。【ひねりポイント】log の中身は「塩÷酸」。逆に入れると 5.04 になってしまう。濃度比の向きを確認するのがポイント。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q16</span>
+<p class="q-text">食酢を10倍に薄めた水溶液 10 mL を中和するのに、0.10 mol/L の水酸化ナトリウム水溶液が 8.0 mL 必要だった。もとの食酢に含まれる酢酸の濃度は何 mol/L か。酢酸は1価の酸とする。</p>
+<ol class="choices"><li>0.080 mol/L</li><li>0.80 mol/L</li><li>0.40 mol/L</li><li>8.0 mol/L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0.80 mol/L</p><p class="e-text"><strong>解説：</strong>薄めた液の濃度は、酢酸の物質量＝NaOH の物質量より 0.10×8.0÷10＝0.080 mol/L。これが10倍希釈後なので、もとの濃度は 0.80 mol/L。【ひねりポイント】「希釈」と「滴定」の2段階問題。最後に希釈の倍率を戻す（×10）のが忘れやすい決め手。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q17</span>
+<p class="q-text">0.10 mol/L の塩酸 100 mL に、0.10 mol/L の水酸化ナトリウム水溶液 60 mL を加えた。混合液の pH はいくらか。log₁₀2.5＝0.40 とする。</p>
+<ol class="choices"><li>1.30</li><li>1.60</li><li>2.00</li><li>12.40</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1.60</p><p class="e-text"><strong>解説：</strong>H⁺ は 10 mmol、OH⁻ は 6 mmol。中和後 H⁺ が 4 mmol 残り、体積は 160 mL なので濃度は 0.025 mol/L。pH＝−log(2.5×10⁻²)＝2−0.40＝1.60。【ひねりポイント】混合問題は「物質量で引き算 → 合計体積で割り算」の順。濃度のまま引き算するのは誤り。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>酸化還元</h2>
+<div class="q">
+<span class="q-no">Q18</span>
+<p class="q-text">過酸化水素水 10 mL を、硫酸酸性にした 0.020 mol/L の過マンガン酸カリウム水溶液で滴定したところ、20 mL で終点に達した。過酸化水素の濃度は何 mol/L か。反応は 2KMnO₄ ＋ 5H₂O₂ ＋ 3H₂SO₄ → K₂SO₄ ＋ 2MnSO₄ ＋ 8H₂O ＋ 5O₂ とする。</p>
+<ol class="choices"><li>0.040 mol/L</li><li>0.10 mol/L</li><li>0.16 mol/L</li><li>0.25 mol/L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0.10 mol/L</p><p class="e-text"><strong>解説：</strong>KMnO₄ は 0.020×0.020＝4.0×10⁻⁴ mol。係数比 2：5 より H₂O₂ は 1.0×10⁻³ mol。10 mL 中なので濃度は 0.10 mol/L。【ひねりポイント】酸化剤と還元剤は「1：1」で中和とは限らない。電子の授受から決まる係数比（ここでは反応式の 2：5）を使う。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q19</span>
+<p class="q-text">化合物中の原子の酸化数について、誤っているものはどれか。</p>
+<ol class="choices"><li>H₂O₂ 中の O の酸化数は −1 である</li><li>K₂Cr₂O₇ 中の Cr の酸化数は ＋6 である</li><li>NH₄⁺ 中の N の酸化数は −3 である</li><li>H₂SO₄ 中の S の酸化数は ＋4 である</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>H₂SO₄ 中の S の酸化数は ＋4 である</p><p class="e-text"><strong>解説：</strong>H₂SO₄ では 2×(+1)＋S＋4×(−2)＝0 より S＝＋6。＋4 なのは H₂SO₃（亜硫酸）の方。【ひねりポイント】よく似た化合物（硫酸と亜硫酸、硝酸と亜硝酸）のすり替えは頻出。酸素の数から機械的に計算し直すのが確実。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>溶解度</h2>
+<div class="q">
+<span class="q-no">Q20</span>
+<p class="q-text">硝酸カリウムの溶解度は 60 ℃ で 80、20 ℃ で 30（水 100 g に対して）である。60 ℃ の硝酸カリウム飽和水溶液 180 g を 20 ℃ まで冷やすと、何 g の結晶が析出するか。</p>
+<ol class="choices"><li>30 g</li><li>40 g</li><li>50 g</li><li>80 g</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>50 g</p><p class="e-text"><strong>解説：</strong>飽和溶液 180 g の中身は、水 100 g ＋ KNO₃ 80 g。20 ℃ では水 100 g に 30 g までしか溶けないので、80−30＝50 g が析出する。【聞き方のポイント】溶解度は「水 100 g に対して」の量。溶液の質量で与えられたら、まず水と溶質に分解してから考える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q21</span>
+<p class="q-text">塩化銀 AgCl の溶解度積 Ksp＝1.8×10⁻¹⁰ (mol/L)² のとき、純水中での AgCl の溶解度（mol/L）はいくらか。</p>
+<ol class="choices"><li>1.3×10⁻⁵ mol/L</li><li>1.8×10⁻¹⁰ mol/L</li><li>9.0×10⁻¹¹ mol/L</li><li>3.6×10⁻⁵ mol/L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1.3×10⁻⁵ mol/L</p><p class="e-text"><strong>解説：</strong>溶解度を s とすると [Ag⁺]＝[Cl⁻]＝s で、Ksp＝s²。s＝√(1.8×10⁻¹⁰)≒1.3×10⁻⁵ mol/L。【ひねりポイント】Ksp の値をそのまま溶解度と答えるのは典型的なミス。イオンの濃度が等しいときは平方根を取る。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>濃度と量的関係</h2>
+<div class="q">
+<span class="q-no">Q22</span>
+<p class="q-text">質量パーセント濃度 98％、密度 1.84 g/cm³ の濃硫酸のモル濃度は何 mol/L か。H₂SO₄ の分子量は 98 とする。</p>
+<ol class="choices"><li>9.2 mol/L</li><li>18.4 mol/L</li><li>1.84 mol/L</li><li>36.8 mol/L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>18.4 mol/L</p><p class="e-text"><strong>解説：</strong>溶液 1 L の質量は 1840 g、その 98％ が H₂SO₄ なので 1803.2 g。1803.2÷98＝18.4 mol/L。【ひねりポイント】濃度変換は「1 L 分を取り出す」のが型。密度で質量に直し、質量％で溶質だけを取り出し、分子量で割る、の3手順。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q23</span>
+<p class="q-text">水素 0.30 mol と酸素 0.20 mol を混合して反応させた（2H₂ ＋ O₂ → 2H₂O）。反応後に残っている酸素は何 mol か。</p>
+<ol class="choices"><li>0 mol</li><li>0.050 mol</li><li>0.10 mol</li><li>0.20 mol</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0.050 mol</p><p class="e-text"><strong>解説：</strong>H₂ 0.30 mol と反応する O₂ は係数比より 0.15 mol。O₂ は 0.20−0.15＝0.050 mol 残る。【聞き方のポイント】生成物（H₂O 0.30 mol）ではなく「残る反応物」を聞くタイプ。どちらが不足しているか（過不足の判定）を先に済ませること。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>無機化学</h2>
+<div class="q">
+<span class="q-no">Q24</span>
+<p class="q-text">気体の乾燥について、誤っているものはどれか。</p>
+<ol class="choices"><li>塩化水素は濃硫酸で乾燥できる</li><li>アンモニアはソーダ石灰で乾燥できる</li><li>アンモニアは塩化カルシウムで乾燥できる</li><li>二酸化炭素は濃硫酸で乾燥できる</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>アンモニアは塩化カルシウムで乾燥できる</p><p class="e-text"><strong>解説：</strong>アンモニアは塩化カルシウムと付加物（CaCl₂・8NH₃）を作るため、CaCl₂ では乾燥できない。塩基性の気体にはソーダ石灰などの塩基性乾燥剤を使う。【ひねりポイント】乾燥剤は「気体と反応しないもの」を選ぶ。酸性・塩基性の組み合わせと、例外の付加物形成が狙われる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q25</span>
+<p class="q-text">ハロゲンについて、次の記述のうち正しいものはいくつあるか。①単体の酸化力は Cl₂ ＞ Br₂ ＞ I₂ である。②Cl₂ は KBr 水溶液から Br₂ を遊離させる。③I₂ は KI 水溶液から Cl₂ を遊離させる。④フッ素は水と反応して酸素を発生する。</p>
+<ol class="choices"><li>1つ</li><li>2つ</li><li>3つ</li><li>4つ</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3つ</p><p class="e-text"><strong>解説：</strong>①②④は正しい。③は逆で、酸化力の弱い I₂ が Cl₂ を遊離させることはできない。よって正しいのは3つ。【聞き方のポイント】「いくつあるか」形式は、1つでも判断を間違えると全体が崩れる。①〜④それぞれに○×を付けてから数えるのが鉄則。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q26</span>
+<p class="q-text">銅 6.4 g に熱した濃硫酸を加えて完全に反応させると、発生する二酸化硫黄は標準状態で何 L か。Cu の原子量は 64 とする（Cu ＋ 2H₂SO₄ → CuSO₄ ＋ SO₂ ＋ 2H₂O）。</p>
+<ol class="choices"><li>1.12 L</li><li>2.24 L</li><li>4.48 L</li><li>11.2 L</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2.24 L</p><p class="e-text"><strong>解説：</strong>Cu 6.4 g は 0.10 mol。反応式の係数比より SO₂ も 0.10 mol 発生し、標準状態で 2.24 L。【ひねりポイント】濃硫酸が2 mol あっても、SO₂ になるのは酸化剤役の1 mol 分だけ（もう1 mol は酸として働く）。係数比は反応式どおり 1：1 と読む。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q27</span>
+<p class="q-text">Ag⁺、Cu²⁺、Fe³⁺ を含む水溶液に希塩酸を加えたとき、沈殿が生じるイオンはどれか。</p>
+<ol class="choices"><li>Ag⁺</li><li>Cu²⁺</li><li>Fe³⁺</li><li>すべて沈殿する</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>Ag⁺</p><p class="e-text"><strong>解説：</strong>希塩酸で沈殿するのは AgCl（白色）を作る Ag⁺ だけ。Cu²⁺ と Fe³⁺ の塩化物は水に溶ける。【ひねりポイント】系統分析は「どの試薬で、どのイオンが沈殿するか」を段階ごとに区切って覚える。塩酸で沈殿するグループは Ag⁺、Pb²⁺、Hg₂²⁺。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q28</span>
+<p class="q-text">沈殿の色について、誤っているものはどれか。</p>
+<ol class="choices"><li>AgCl は白色である</li><li>AgBr は淡黄色である</li><li>BaSO₄ は黄色である</li><li>PbS は黒色である</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>BaSO₄ は黄色である</p><p class="e-text"><strong>解説：</strong>BaSO₄ は白色沈殿。黄色の沈殿は AgI や CdS など。【ひねりポイント】色の問題は「白と淡黄と黄」の微妙な違いを突いてくる。AgX の色のグラデーション（Cl 白 → Br 淡黄 → I 黄）はセットで覚える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q29</span>
+<p class="q-text">工業的製法について、誤っているものはどれか。</p>
+<ol class="choices"><li>アンモニアはハーバー・ボッシュ法でつくられ、触媒に四酸化三鉄が使われる</li><li>硫酸は接触法でつくられ、触媒に酸化バナジウム(V)が使われる</li><li>硝酸はオストワルト法でつくられ、触媒に白金が使われる</li><li>塩素はアンモニアソーダ法（ソルベー法）でつくられる</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>塩素はアンモニアソーダ法（ソルベー法）でつくられる</p><p class="e-text"><strong>解説：</strong>アンモニアソーダ法は炭酸ナトリウムの製法。塩素は塩化ナトリウム水溶液の電気分解などで得る。【ひねりポイント】製法名と製品の組み合わせのすり替え。製法は「原料・触媒・製品」の3点セットで覚えると崩れない。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>有機化学</h2>
+<div class="q">
+<span class="q-no">Q30</span>
+<p class="q-text">分子式 C₄H₁₀O で表されるアルコールとエーテルの異性体は、合計で何種類あるか。</p>
+<ol class="choices"><li>4種類</li><li>5種類</li><li>7種類</li><li>9種類</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>7種類</p><p class="e-text"><strong>解説：</strong>アルコールは4種類（1-ブタノール、2-ブタノール、2-メチル-1-プロパノール、2-メチル-2-プロパノール）、エーテルは3種類（ジエチルエーテル、メチルプロピルエーテル、メチルイソプロピルエーテル）で合計7種類。【ひねりポイント】「アルコールだけ」か「エーテルも含むか」で答えが変わる。官能基の種類を問題文で必ず確認すること。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q31</span>
+<p class="q-text">分子式 C₃H₆O で表されるカルボニル化合物（アルデヒドまたはケトン）は何種類あるか。</p>
+<ol class="choices"><li>1種類</li><li>2種類</li><li>3種類</li><li>4種類</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2種類</p><p class="e-text"><strong>解説：</strong>アルデヒドはプロパナール、ケトンはアセトン（プロパノン）の2種類。C₃ ではケトンは1種類しかできない。【ひねりポイント】同じ分子式でも環状化合物など範囲外の構造がある。「カルボニル化合物に限る」という条件の読み取りが鍵。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q32</span>
+<p class="q-text">ヨードホルム反応について、正しいものはどれか。</p>
+<ol class="choices"><li>CH₃CO− の構造をもつ化合物が陽性を示す</li><li>すべてのアルコールが陽性を示す</li><li>陽性では赤色沈殿が生じる</li><li>フェーリング液を用いる反応である</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>CH₃CO− の構造をもつ化合物が陽性を示す</p><p class="e-text"><strong>解説：</strong>ヨードホルム反応は CH₃CO−（アセチル基）をもつ化合物、または酸化されてこの構造になる CH₃CH(OH)− をもつ化合物が陽性で、黄色のヨードホルム CHI₃ が沈殿する。【ひねりポイント】検出反応は「何の構造を見るか」「何色の何が生じるか」の2点をセットで押さえる。赤色沈殿はフェーリング反応（Cu₂O）の方。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q33</span>
+<p class="q-text">炭素・水素・酸素からなる化合物 4.4 g を完全燃焼させると、二酸化炭素 8.8 g と水 3.6 g が生じた。この化合物の組成式はどれか。原子量は H＝1、C＝12、O＝16 とする。</p>
+<ol class="choices"><li>CHO</li><li>C₂H₄O</li><li>CH₂O</li><li>C₂H₆O</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>C₂H₄O</p><p class="e-text"><strong>解説：</strong>CO₂ 0.20 mol より C は 0.20 mol（2.4 g）、H₂O 0.20 mol より H は 0.40 mol（0.40 g）。O は 4.4−2.4−0.4＝1.6 g で 0.10 mol。比は C：H：O＝2：4：1 で C₂H₄O。【ひねりポイント】酸素の量は「全体から引く」のが燃焼分析の型。燃焼で入った酸素（空気由来）と混同しないこと。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q34</span>
+<p class="q-text">ベンゼンを濃硝酸と濃硫酸の混合物でニトロ化し、得られた化合物を還元するとアニリンが得られる。このアニリンの確認に使われる反応として正しいものはどれか。</p>
+<ol class="choices"><li>さらし粉水溶液で赤紫色になる</li><li>ヨードホルム反応で黄色沈殿が生じる</li><li>塩化鉄(III) 水溶液で青紫色になる</li><li>フェーリング液で赤色沈殿が生じる</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>さらし粉水溶液で赤紫色になる</p><p class="e-text"><strong>解説：</strong>アニリンはさらし粉（次亜塩素酸カルシウム）水溶液で酸化されて赤紫色を示す。塩化鉄(III) で青紫色になるのはフェノール類。【ひねりポイント】アニリンとフェノールは検出法が混同されやすい。アニリン＝さらし粉で赤紫、フェノール＝FeCl₃ で青紫、と対で覚える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q35</span>
+<p class="q-text">フェノールについて、誤っているものはどれか。</p>
+<ol class="choices"><li>弱い酸性を示し、水酸化ナトリウムと反応して溶ける</li><li>炭酸より強い酸である</li><li>塩化鉄(III) 水溶液で青紫色を示す</li><li>臭素水を加えると白色沈殿が生じる</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>炭酸より強い酸である</p><p class="e-text"><strong>解説：</strong>フェノールは炭酸より弱い酸。そのためフェノールナトリウムに CO₂ を通すとフェノールが遊離する。【ひねりポイント】酸の強さの序列（カルボン酸＞炭酸＞フェノール）は遊離反応の向きを決める重要事項。強弱の順序そのものを問うひねり方。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q36</span>
+<p class="q-text">プロペンに臭化水素を付加させたとき、主生成物はどれか。</p>
+<ol class="choices"><li>1-ブロモプロパン</li><li>2-ブロモプロパン</li><li>1,2-ジブロモプロパン</li><li>プロパノール</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2-ブロモプロパン</p><p class="e-text"><strong>解説：</strong>H は水素の多い方の炭素に、Br は水素の少ない方の炭素につく（マルコフニコフ則）ので、主生成物は 2-ブロモプロパン。【ひねりポイント】「主生成物」という言葉が鍵。1-ブロモプロパンも少量できるが、主・副の区別を聞くのがこのタイプ。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q37</span>
+<p class="q-text">あるエステルを加水分解すると、酢酸とメタノールが生じた。このエステルはどれか。</p>
+<ol class="choices"><li>ギ酸エチル</li><li>酢酸メチル</li><li>酢酸エチル</li><li>プロピオン酸メチル</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>酢酸メチル</p><p class="e-text"><strong>解説：</strong>エステルは「酸＋アルコール−水」で組み立てる。酢酸とメタノールからできるエステルは酢酸メチル。【聞き方のポイント】普通はエステル名から分解物を聞くが、これは分解物からエステルを組み立てる逆向き。名前の前半が酸、後半がアルコール由来という命名の型を使う。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>高分子・天然物</h2>
+<div class="q">
+<span class="q-no">Q38</span>
+<p class="q-text">スクロース 34.2 g を完全に加水分解すると、グルコースは何 g 得られるか。スクロースの分子量は 342、グルコースの分子量は 180 とする。</p>
+<ol class="choices"><li>9.0 g</li><li>18.0 g</li><li>34.2 g</li><li>36.0 g</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>18.0 g</p><p class="e-text"><strong>解説：</strong>スクロース 0.100 mol の加水分解で、グルコースとフルクトースが各 0.100 mol 生じる。グルコースは 0.100×180＝18.0 g。【ひねりポイント】加水分解では水が加わるため、生成物の合計質量（36.0 g）はもとの糖より大きくなる。「グルコースだけ」を聞いている点にも注意。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q39</span>
+<p class="q-text">タンパク質の検出反応について、正しいものはいくつあるか。①ビウレット反応では赤紫色になる。②キサントプロテイン反応では黄色になる。③硫黄を含むタンパク質に水酸化ナトリウムと酢酸鉛(II) を加えると黒色沈殿が生じる。</p>
+<ol class="choices"><li>0</li><li>1つ</li><li>2つ</li><li>3つ</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3つ</p><p class="e-text"><strong>解説：</strong>3つとも正しい。ビウレット反応はペプチド結合、キサントプロテイン反応はベンゼン環、黒色の PbS は硫黄の検出。【聞き方のポイント】「いくつあるか」形式では各文を独立に判定する。色の対応（赤紫・黄・黒）を正確に覚えているかが問われる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q40</span>
+<p class="q-text">エチレンを付加重合させて得られたポリエチレンの平均分子量が 56000 であった。重合度はいくらか。エチレンの分子量は 28 とする。</p>
+<ol class="choices"><li>200</li><li>1000</li><li>2000</li><li>20000</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2000</p><p class="e-text"><strong>解説：</strong>重合度＝高分子の平均分子量÷モノマーの分子量＝56000÷28＝2000。【ひねりポイント】付加重合では繰り返し単位の質量がモノマーと等しい。縮合重合（ナイロンなど）では水が抜ける分だけ単位質量が変わるので、同じ聞き方でも計算が変わる。</p></div></details>
+</div>
+</section>
+<footer class="site">受験勉強サポート（近大・大工大）参考資料</footer>
+</div>
+</body>
+</html>

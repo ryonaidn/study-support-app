@@ -73,8 +73,28 @@
 
     <!-- 学習 -->
     <section class="pane hidden" id="pane-study">
+      <div class="card">
+        <h2>📖 読み物形式で一覧する</h2>
+        <p class="muted">ドリルとまとめを、答えトグル付きの1ページ形式でまとめた読み物ページもあります（印刷にも対応）。</p>
+        <p><a class="set-btn" href="read/index.html">📖 読み物ページ（まとめ・ドリル一覧）を開く</a></p>
+      </div>
+      <div class="card">
+        <h2>🎓 大学フィルター</h2>
+        <div class="btn-row" id="uni-filter">
+          <button type="button" data-uni="両方" class="big-btn sub">両方</button>
+          <button type="button" data-uni="近畿大学" class="big-btn sub">近大のみ</button>
+          <button type="button" data-uni="大阪工業大学" class="big-btn sub">大工大のみ</button>
+        </div>
+        <p class="muted">ドリル一覧を大学で絞り込めます（選んだ状態はこの端末に保存）。</p>
+      </div>
       <div id="study-list"></div>
       <div id="study-play" class="hidden"></div>
+      <div class="card">
+        <h2>✏️ わからない記録</h2>
+        <p class="muted">詰まった問題・あとで復習したいことを科目ごとにメモしよう（この端末の中だけに保存されます）。</p>
+        <div id="wakaranai"></div>
+        <p style="margin-top:10px"><button type="button" class="big-btn sub memo-open">✏️ 手書きメモ（計算用紙）を開く</button></p>
+      </div>
     </section>
 
     <!-- タイマー -->
@@ -107,6 +127,7 @@
           <label>科目 <select id="ck-subject"></select></label>
         </div>
         <div id="ck-sets"></div>
+        <p style="margin-top:10px"><button type="button" class="big-btn sub memo-open">✏️ 手書きメモ（計算用紙）を開く</button></p>
       </div>
       <div id="ck-play"></div>
     </section>
@@ -130,8 +151,18 @@
           <label>科目 <select id="ex-subject"></select></label>
         </div>
         <div id="ex-sets"></div>
+        <p style="margin-top:10px"><button type="button" class="big-btn sub memo-open">✏️ 手書きメモ（計算用紙）を開く</button></p>
       </div>
       <div id="ex-view"></div>
+      <div class="card">
+        <h2>🌸 英語 やさしい解説</h2>
+        <p class="muted">英語の過去問を、解き方のステップでやさしく解説します（72セット・2,468問）。ひっかけポイントつき。</p>
+        <div class="filters">
+          <label>大学 <select id="enh-uni"></select></label>
+        </div>
+        <div id="enh-sets"></div>
+      </div>
+      <div id="enh-view"></div>
     </section>
 
     <!-- プリント -->
@@ -146,6 +177,11 @@
         <div id="ref-list" class="cards"></div>
       </div>
       <div id="ref-view"></div>
+      <div class="card">
+        <h2>📖 読み物ページ（まとめ・ドリル）</h2>
+        <p class="muted">参考資料・頻出まとめとドリル一式を、1ページ形式でそのまま読めるページにまとめています。ドリルは「答えを見る」トグル式で、印刷時は答えが開いた状態で出ます。</p>
+        <p><a class="set-btn" href="read/index.html">📖 読み物ページ（まとめ・ドリル一覧）を開く</a></p>
+      </div>
     </section>
 
     <!-- 休憩 -->
@@ -174,10 +210,27 @@
     </section>
   </main>
 
+  <!-- 手書きメモ -->
+  <div id="memo-overlay" class="hidden">
+    <div class="memo-bar">
+      <span class="memo-title">✏️ 手書きメモ（計算用紙）</span>
+      <div class="memo-tools">
+        <button type="button" data-pen="2">細い</button>
+        <button type="button" data-pen="4" class="on">ふつう</button>
+        <button type="button" data-pen="8">太い</button>
+        <button type="button" id="memo-eraser">消しゴム</button>
+        <button type="button" id="memo-undo">↩ 1つ戻す</button>
+        <button type="button" id="memo-clear">全消し</button>
+        <button type="button" id="memo-close">閉じる</button>
+      </div>
+    </div>
+    <canvas id="memo-canvas"></canvas>
+  </div>
+
   <footer class="site">
     <p><a class="app-link" href="https://muse.ai/s/shou-yan-mian-qiang-sapoto-jin-da-da-xjo6ytuxchxx3h/7JMlKk-O6ajJCZHeX6oYSN_2-d3DAm2Tn8CIya78Z5M">📱 Muse版アプリ（正本）はこちら</a></p>
     <p>受験勉強サポート Web版（GitHub Pages）</p>
-    <p class="ver">バージョン v1.0</p>
+    <p class="ver">バージョン v1.2</p>
   </footer>
 </div>
 <script src="app.js"></script>

@@ -115,6 +115,18 @@ print("explanation sets:", len(expl_index), "matched to checker:", sum(1 for e i
 
 # ---------- ドリル ----------
 drills = []
+def uni_of(fid):
+    """ドリルの対象大学を判定（両方／近畿大学／大阪工業大学）。"""
+    if "kindai" in fid:
+        return "近畿大学"
+    if "oit" in fid or "backyears" in fid:
+        return "大阪工業大学"
+    if fid in ("cloze-drills", "order-drills"):
+        return "近畿大学"  # 近大2026公募分
+    if fid == "order-drills-ippan":
+        return "大阪工業大学"
+    return "両方"
+
 def add_drill(file, title, subject, group):
     os.makedirs(os.path.join(DATA, "drills"), exist_ok=True)
     os.makedirs(os.path.join(DATA, "ref"), exist_ok=True)
@@ -131,7 +143,7 @@ def add_drill(file, title, subject, group):
         return
     fid = os.path.basename(file)[:-5]
     shutil.copy(file, os.path.join(DATA, "drills", fid + ".json"))
-    drills.append({"id": fid, "title": title, "subject": subject, "group": group, "mode": mode, "count": n})
+    drills.append({"id": fid, "title": title, "subject": subject, "group": group, "mode": mode, "count": n, "uni": uni_of(fid)})
 
 SD = os.path.join(SRC, "subject-drills"); ED = os.path.join(SRC, "eng-drills")
 add_drill(f"{SD}/math-basic-drills.json", "数学 基本ドリル", "数学", "数学ドリル")
@@ -171,13 +183,31 @@ for f in sorted(glob.glob(os.path.join(SRC, "reference/*.json"))):
 w(os.path.join(DATA, "ref-index.json"), refs)
 print("refs:", len(refs))
 
+# ---------- 英語 やさしい解説 ----------
+enh_index = []
+for f in sorted(glob.glob(os.path.join(SRC, "eng-enhanced/*.json"))):
+    d = json.load(open(f))
+    stem = os.path.basename(f)[:-5]
+    items = d.get("items", [])
+    enh_index.append({
+        "id": stem, "uni": d.get("university"), "examType": d.get("examType"),
+        "subject": d.get("subject"), "examDate": d.get("examDate"),
+        "count": len(items),
+    })
+    w(os.path.join(DATA, "enh", stem + ".json"), {"items": items})
+enh_index.sort(key=lambda e: (e["uni"] or "", e["examDate"] or ""))
+w(os.path.join(DATA, "enh-index.json"), enh_index)
+print("enhanced:", len(enh_index), "sets,", sum(e["count"] for e in enh_index), "items")
+
 # ---------- 印刷PDF・画像 ----------
 os.makedirs(os.path.join(OUT, "print"), exist_ok=True)
 for f in glob.glob(os.path.join(SRC, "print-pdfs/*.pdf")):
     shutil.copy(f, os.path.join(OUT, "print", os.path.basename(f)))
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
 shutil.copy(os.path.join(SRC, "dokusuica-mascot.png"), os.path.join(OUT, "img/dokusuica.png"))
-for name in ["doku-laughing.png", "doku-surprised.png", "doku-crying.png", "doku-cheering.png", "doku-reading.png"]:
+for name in ["doku-laughing.png", "doku-surprised.png", "doku-crying.png", "doku-cheering.png", "doku-reading.png",
+             "doku-eating.png", "doku-jumping.png", "doku-music.png", "doku-running.png", "doku-sleeping.png",
+             "doku-snack.png", "doku-stretch.png", "doku-studying.png", "doku-thinking.png", "doku-walking.png"]:
     src = os.path.join(SRC, "poses", name)
     if os.path.exists(src):
         shutil.copy(src, os.path.join(OUT, "img", name))

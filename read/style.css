@@ -1,0 +1,86 @@
+:root{
+  --bg:#fdf6ec; --card:#ffffff; --ink:#33302b; --muted:#7a7264;
+  --math:#e2543e; --chem:#1f9d74; --eng:#3b6fe0; --jpn:#9b4dca;
+  --line:#f0e3cd; --accent:#ff9f1c;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",
+  "Yu Gothic",sans-serif;line-height:1.75}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+header.site{padding:28px 0 6px;text-align:center}
+header.site h1{font-size:1.7rem;margin:0 0 6px;letter-spacing:.02em}
+header.site p{color:var(--muted);margin:0;font-size:.95rem}
+h2.group{font-size:1.25rem;margin:30px 0 12px;padding:8px 14px;
+  background:#fff;border:2px solid var(--line);border-radius:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+a.card{display:block;background:var(--card);border:2px solid var(--line);
+  border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);
+  border-top:8px solid var(--accent)}
+a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
+a.card .t{font-weight:700;font-size:1.08rem}
+a.card .m{color:var(--muted);font-size:.85rem;margin-top:4px}
+a.card.c-math{border-top-color:var(--math)} a.card.c-chem{border-top-color:var(--chem)}
+a.card.c-eng{border-top-color:var(--eng)}  a.card.c-jpn{border-top-color:var(--jpn)}
+/* 資料ページ */
+.backlink{display:inline-block;margin:18px 0 4px;color:var(--eng);
+  text-decoration:none;font-weight:700}
+h1.sheet{font-size:1.55rem;margin:6px 0 4px}
+.sheet-meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+section.blk{background:var(--card);border:2px solid var(--line);
+  border-radius:16px;padding:6px 18px 14px;margin:16px 0}
+section.blk h2{font-size:1.15rem;margin:14px 0 8px;padding-bottom:6px;
+  border-bottom:3px dotted var(--line)}
+.item{padding:9px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:none}
+.item .term{font-weight:700}
+.item .body{margin-top:2px}
+.item .ex{color:var(--muted);font-size:.92rem}
+.pdf-link{margin:22px 0 0;font-size:.92rem}
+.pdf-link a{color:var(--eng)}
+.app-link{display:block;margin:18px 0 4px;background:#fff8ec;border:2px solid var(--accent);
+  border-radius:16px;padding:12px 16px;text-align:center;color:var(--ink);
+  text-decoration:none;font-weight:700}
+.app-link:hover{border-color:var(--eng)}
+.app-link .sub{display:block;font-weight:400;color:var(--muted);font-size:.85rem;margin-top:2px}
+footer.site{margin-top:36px;text-align:center;color:var(--muted);font-size:.82rem}
+/* ドリルページ */
+.drill-tools{margin:10px 0 2px}
+.drill-tools button{background:var(--card);border:2px solid var(--line);
+  border-radius:999px;padding:4px 14px;font-size:.88rem;cursor:pointer;
+  color:var(--ink);margin-right:8px;font-family:inherit}
+.drill-tools button:hover{border-color:var(--accent)}
+.q{padding:12px 0;border-bottom:1px dashed var(--line)}
+.q:last-child{border-bottom:none}
+.q-no{display:inline-block;background:var(--accent);color:#fff;font-weight:700;
+  border-radius:8px;padding:0 9px;font-size:.85rem;margin-bottom:4px}
+.q .src{color:var(--muted);font-size:.82rem;margin-bottom:2px}
+.q-text{margin:2px 0 6px;white-space:pre-wrap}
+ol.choices{margin:4px 0 8px;padding-left:1.6em}
+ol.choices li{margin:2px 0}
+.words{margin:4px 0 8px}
+.word{display:inline-block;background:#fdf6ec;border:1.5px solid var(--line);
+  border-radius:8px;padding:1px 10px;margin:0 4px 6px 0;font-size:.95rem}
+.passage{background:#fffdf7;border:1.5px solid var(--line);border-radius:12px;
+  padding:10px 14px;margin:10px 0;white-space:pre-wrap;font-size:.96rem}
+details.ans{margin:6px 0 2px}
+details.ans summary{cursor:pointer;display:inline-block;background:var(--eng);
+  color:#fff;border-radius:999px;padding:2px 14px;font-size:.88rem;font-weight:700}
+details.ans .ans-body{margin-top:8px;background:#f4f8ff;border-radius:12px;
+  padding:8px 12px}
+details.ans .a-text{margin:2px 0}
+details.ans .e-text{margin:2px 0;white-space:pre-wrap}
+@media (max-width:560px){
+  header.site h1{font-size:1.4rem}
+  h1.sheet{font-size:1.3rem}
+  .wrap{padding:14px 12px 40px}
+}
+@media print{
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .backlink,.pdf-link,.drill-tools,.app-link{display:none}
+  section.blk{border:1px solid #bbb;break-inside:avoid-page}
+  .item,.q{break-inside:avoid}
+  a{color:var(--ink);text-decoration:none}
+}

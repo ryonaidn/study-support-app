@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学 応用ドリル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<a class="backlink" href="index.html">← 一覧にもどる</a>
+<h1 class="sheet">数学 応用ドリル</h1>
+<p class="sheet-meta">全40問（答え・解説つき）</p>
+<div class="drill-tools"><button type="button" onclick="setAllAns(true)">全部の答えを開く</button><button type="button" onclick="setAllAns(false)">全部閉じる</button></div><script>function setAllAns(o){document.querySelectorAll('details.ans').forEach(function(d){d.open=o;});}window.addEventListener('beforeprint',function(){setAllAns(true);});</script>
+<section class="blk">
+<h2>二次関数</h2>
+<div class="q">
+<span class="q-no">Q1</span>
+<p class="q-text">放物線 y ＝ x² − 6x ＋ 3 について、0 ≦ x ≦ 2 の範囲での最小値はいくらですか。</p>
+<ol class="choices"><li>−5</li><li>−6</li><li>3</li><li>−12</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−5</p><p class="e-text"><strong>解説：</strong>軸は x＝3 で、区間の右側にある。区間内では関数は減少するので、最小値は右端 x＝2 のときの 4−12＋3＝−5。【ひねりポイント】頂点が区間の外にある場合分け。軸の位置と区間の関係を先に確認するのがこのタイプの型。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q2</span>
+<p class="q-text">|x − 1| ＋ |x − 3| の最小値はいくらですか。</p>
+<ol class="choices"><li>0</li><li>1</li><li>2</li><li>4</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>1 ≦ x ≦ 3 では |x−1|＋|x−3|＝(x−1)＋(3−x)＝2 で一定。それ以外では2より大きくなる。よって最小値は 2。【ひねりポイント】絶対値は中身の符号で場合分け。「2点からの距離の和」と読み替えると、区間内では一定になることが見える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q3</span>
+<p class="q-text">方程式 |x − 2| ＝ 2x − 1 の解はどれですか。</p>
+<ol class="choices"><li>x ＝ 1</li><li>x ＝ −1</li><li>x ＝ 1, −1</li><li>解なし</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>x ＝ 1</p><p class="e-text"><strong>解説：</strong>右辺が0以上、つまり x ≧ 1/2 が必要。x−2＝2x−1 とすると x＝−1 で条件を満たさない。x−2＝−(2x−1) とすると x＝1 で、代入すると両辺とも1となり成り立つ。【ひねりポイント】絶対値の方程式は、解いた後に「右辺≧0」などの条件に戻して検算するのが必須。見かけの解をそのまま答えないこと。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q4</span>
+<p class="q-text">関数 y ＝ −x² ＋ 4x （0 ≦ x ≦ 3）の最大値はいくらですか。</p>
+<ol class="choices"><li>3</li><li>4</li><li>12</li><li>16</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>4</p><p class="e-text"><strong>解説：</strong>平方完成すると y＝−(x−2)²＋4。頂点 x＝2 は区間内にあるので最大値は 4。【ひねりポイント】区間付きの最大・最小は「頂点が区間内か外か」で解法が分岐する。まず軸の位置を確認。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q5</span>
+<p class="q-text">2次方程式 x² − 2x ＋ k ＝ 0 が、異なる2つの正の解をもつような定数 k の値の範囲はどれですか。</p>
+<ol class="choices"><li>0 ＜ k ＜ 1</li><li>k ＜ 1</li><li>k ＞ 0</li><li>−1 ＜ k ＜ 0</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0 ＜ k ＜ 1</p><p class="e-text"><strong>解説：</strong>異なる2解には判別式 D/4＝1−k＞0 より k＜1。正の解には「解の積＝k＞0」も必要（解の和は2で自動的に正）。合わせて 0＜k＜1。【ひねりポイント】「判別式だけ」では不十分な複合条件型。解と係数の関係（和・積の符号）を組み合わせるのが決め手。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>整数</h2>
+<div class="q">
+<span class="q-no">Q6</span>
+<p class="q-text">1071 と 462 の最大公約数はいくらですか（互除法を使います）。</p>
+<ol class="choices"><li>7</li><li>14</li><li>21</li><li>63</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>21</p><p class="e-text"><strong>解説：</strong>1071＝462×2＋147、462＝147×3＋21、147＝21×7。余りが0になったときの割る数が最大公約数で 21。【ひねりポイント】数が大きいときは素因数分解より互除法。割り算の列を丁寧に追うことが問われる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q7</span>
+<p class="q-text">3x ＋ 5y ＝ 100 を満たす正の整数の組 (x, y) は何組ありますか。</p>
+<ol class="choices"><li>4組</li><li>5組</li><li>6組</li><li>7組</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>6組</p><p class="e-text"><strong>解説：</strong>x＝(100−5y)/3 が整数になるには 100−5y が3の倍数、つまり y ≡ 2 (mod 3)。y＝2, 5, 8, 11, 14, 17 の6つが x＞0 を満たす。【ひねりポイント】不定方程式は「片方をもう片方の倍数条件に翻訳する」のが型。数え落としは y の上限（x＞0 の条件）で防ぐ。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q8</span>
+<p class="q-text">2¹⁰ を 3 で割ったときの余りはいくらですか。</p>
+<ol class="choices"><li>0</li><li>1</li><li>2</li><li>割り切れない</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1</p><p class="e-text"><strong>解説：</strong>2 ≡ −1 (mod 3) なので 2¹⁰ ≡ (−1)¹⁰ ＝ 1。余りは 1。【ひねりポイント】大きな累乗は「−1 に読み替える」と一瞬で処理できる。合同式の言い換えがひねりの核心。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q9</span>
+<p class="q-text">360 の正の約数は何個ありますか。</p>
+<ol class="choices"><li>18個</li><li>20個</li><li>24個</li><li>30個</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>24個</p><p class="e-text"><strong>解説：</strong>360＝2³×3²×5¹。約数の個数は (3＋1)(2＋1)(1＋1)＝24 個。指数に1を足して掛けるのが公式です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q10</span>
+<p class="q-text">1から100までの整数のうち、3の倍数または5の倍数であるものは何個ありますか。</p>
+<ol class="choices"><li>33個</li><li>40個</li><li>47個</li><li>53個</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>47個</p><p class="e-text"><strong>解説：</strong>3の倍数は33個、5の倍数は20個、15の倍数は6個。和集合は 33＋20−6＝47 個。【ひねりポイント】「または」は重なり（15の倍数）を1回引く包除の考え方。重なりを引かないと53個になってしまう。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>確率</h2>
+<div class="q">
+<span class="q-no">Q11</span>
+<p class="q-text">10本のうち当たりが3本のくじを2本引くとき、少なくとも1本当たる確率はいくらですか。</p>
+<ol class="choices"><li>8/15</li><li>3/10</li><li>7/15</li><li>1/2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>8/15</p><p class="e-text"><strong>解説：</strong>「少なくとも1本」は余事象で処理する。両方外れる確率は ₇C₂/₁₀C₂＝21/45。よって 1−21/45＝24/45＝8/15。【聞き方のポイント】「少なくとも」は余事象の合図。そのまま数えようとせず、反対側から攻める。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q12</span>
+<p class="q-text">さいころを2個投げて、出る目の和が10以上であることが分かっている。このとき、和が12である確率はいくらですか。</p>
+<ol class="choices"><li>1/6</li><li>1/11</li><li>1/36</li><li>1/3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1/6</p><p class="e-text"><strong>解説：</strong>和が10以上の組合せは、和10が3通り、和11が2通り、和12が1通りで合計6通り。そのうち和12は1通りなので 1/6。【聞き方のポイント】条件付き確率は「世界を条件の中に狭める」こと。分母が全体の36ではなく、条件を満たす6になる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q13</span>
+<p class="q-text">赤球3個と白球2個の袋から1個取り出して戻す、という試行を2回行う。2回とも赤球である確率はいくらですか。</p>
+<ol class="choices"><li>9/25</li><li>3/10</li><li>6/25</li><li>9/10</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>9/25</p><p class="e-text"><strong>解説：</strong>戻すので各回とも赤の確率は 3/5 のまま。独立だから (3/5)²＝9/25。【ひねりポイント】「戻す／戻さない」で分母が変わるかどうかが分かれ目。戻す場合は独立試行として掛け算できる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q14</span>
+<p class="q-text">5人をでたらめに1列に並べるとき、特定の2人が隣り合う確率はいくらですか。</p>
+<ol class="choices"><li>1/5</li><li>2/5</li><li>1/2</li><li>3/5</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2/5</p><p class="e-text"><strong>解説：</strong>2人をひとまとめにすると並べ方は 4!×2＝48 通り、全体は 5!＝120 通り。確率は 48/120＝2/5。【ひねりポイント】「隣り合う」はひとまとめにして数えるのが定石。確率でも場合の数の数え方がそのまま土台になる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q15</span>
+<p class="q-text">さいころを3回投げるとき、1の目がちょうど1回だけ出る確率はいくらですか。</p>
+<ol class="choices"><li>25/72</li><li>1/6</li><li>5/36</li><li>91/216</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>25/72</p><p class="e-text"><strong>解説：</strong>反復試行の公式で ₃C₁×(1/6)×(5/6)²＝3×25/216＝75/216＝25/72。【ひねりポイント】「ちょうど1回」は、どの回に出るかの選び方 ₃C₁ を掛けるのが必須。確率の掛け算だけでは 25/216 になってしまう。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>数列</h2>
+<div class="q">
+<span class="q-no">Q16</span>
+<p class="q-text">a₁ ＝ 1、aₙ₊₁ ＝ 2aₙ ＋ 1 で定まる数列の第5項はいくらですか。</p>
+<ol class="choices"><li>15</li><li>16</li><li>31</li><li>32</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>31</p><p class="e-text"><strong>解説：</strong>順に計算すると 1, 3, 7, 15, 31。aₙ＋1 が等比数列（公比2）になることにも気づけると速い。【ひねりポイント】漸化式は「＋1して見方を変える」と等比型に化けることがある。まず数項を書き出すのが基本動作。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q17</span>
+<p class="q-text">数列の初項から第n項までの和が Sₙ ＝ n² ＋ 2n のとき、第5項 a₅ はいくらですか。</p>
+<ol class="choices"><li>9</li><li>11</li><li>13</li><li>35</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>11</p><p class="e-text"><strong>解説：</strong>a₅＝S₅−S₄＝(25＋10)−(16＋8)＝35−24＝11。【聞き方のポイント】和 Sₙ が与えられたら、項は「和の差」aₙ＝Sₙ−Sₙ₋₁ で取り出す。S₅＝35 をそのまま答えるのが典型的なひっかけ。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q18</span>
+<p class="q-text">初項3、公比 r（r ＞ 0）の等比数列の、初項から第3項までの和が21である。r の値はいくらですか。</p>
+<ol class="choices"><li>2</li><li>3</li><li>4</li><li>7</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>3(1＋r＋r²)＝21 より r²＋r−6＝0、(r＋3)(r−2)＝0。r＞0 なので r＝2。【ひねりポイント】和の式を「逆向き」に使って公比を求める問題。負の解 r＝−3 を条件（r＞0）で捨てるのも忘れずに。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q19</span>
+<p class="q-text">数列 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, …（整数 k が k 個ずつ並ぶ）の第30項はいくらですか。</p>
+<ol class="choices"><li>6</li><li>7</li><li>8</li><li>9</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>8</p><p class="e-text"><strong>解説：</strong>第k群までの項数は 1＋2＋…＋k＝k(k＋1)/2。第7群までで 28 項なので、第30項は第8群の中にあり、値は 8。【ひねりポイント】群数列は「群の境目までの項数」を先に押さえる。値そのものではなく、まず何群目かを求めるのが順序。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>ベクトル</h2>
+<div class="q">
+<span class="q-no">Q20</span>
+<p class="q-text">a ＝ (1, 0)、b ＝ (1, √3) のなす角はいくらですか。</p>
+<ol class="choices"><li>30°</li><li>45°</li><li>60°</li><li>90°</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>60°</p><p class="e-text"><strong>解説：</strong>a・b＝1、|a|＝1、|b|＝2 なので cosθ＝1/(1×2)＝1/2。よって θ＝60°。【ひねりポイント】内積の公式を「角の方向に」使う問題。内積と大きさを別々に計算してから cos に組み立てる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q21</span>
+<p class="q-text">a ＝ (2, 1)、b ＝ (k, 4) が垂直であるとき、k の値はいくらですか。</p>
+<ol class="choices"><li>−2</li><li>−1</li><li>2</li><li>8</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−2</p><p class="e-text"><strong>解説：</strong>垂直の条件は内積が0。2k＋4＝0 より k＝−2。【聞き方のポイント】「垂直」は内積0に翻訳する。図形の言葉を式の言葉に言い換える力が問われるタイプ。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q22</span>
+<p class="q-text">2点 A(1, 2)、B(7, 8) を結ぶ線分を 2：1 に内分する点の座標はどれですか。</p>
+<ol class="choices"><li>(3, 4)</li><li>(5, 6)</li><li>(6, 7)</li><li>(4, 5)</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>(5, 6)</p><p class="e-text"><strong>解説：</strong>内分点は ((1×1＋2×7)/3, (1×2＋2×8)/3)＝(5, 6)。分点公式は「遠い方の点に大きい重み」が乗る。【ひねりポイント】内分公式の重みの掛け違いが頻出ミス。B 側に近い（2：1 で B 寄り）ことから、座標が B に近い値になるか目視チェック。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q23</span>
+<p class="q-text">a ＝ (3, 4)、b ＝ (1, 0) のとき、|a − tb|（t は実数）の最小値はいくらですか。</p>
+<ol class="choices"><li>3</li><li>4</li><li>5</li><li>0</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>4</p><p class="e-text"><strong>解説：</strong>a−tb＝(3−t, 4)。大きさは √((3−t)²＋16) で、t＝3 のとき最小値 4。【ひねりポイント】ベクトルの最小値は「点と直線の距離」に読み替える問題。y成分の4がそのまま最短距離になる。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>三角関数</h2>
+<div class="q">
+<span class="q-no">Q24</span>
+<p class="q-text">0 ≦ θ ＜ 2π のとき、方程式 sinθ ＝ 1/2 の解はいくつありますか。</p>
+<ol class="choices"><li>1つ</li><li>2つ</li><li>3つ</li><li>4つ</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2つ</p><p class="e-text"><strong>解説：</strong>θ＝π/6 と 5π/6 の2つ。単位円で y＝1/2 の直線との交点は2つある。【聞き方のポイント】「解を求めよ」ではなく「解の個数」を聞く形式。範囲（0 ≦ θ ＜ 2π）で交点が何個あるかを図で数える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q25</span>
+<p class="q-text">cosθ ＝ 3/5 のとき、cos2θ の値はいくらですか。</p>
+<ol class="choices"><li>−7/25</li><li>7/25</li><li>24/25</li><li>−24/25</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−7/25</p><p class="e-text"><strong>解説：</strong>2倍角の公式 cos2θ＝2cos²θ−1＝2×(9/25)−1＝−7/25。【ひねりポイント】sinθ を経由せず cos だけの公式を選ぶのが近道。3種類ある cos2θ の式から、与えられた量に合うものを選ぶ判断が問われる。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q26</span>
+<p class="q-text">関数 y ＝ sinx ＋ cosx の最大値はいくらですか。</p>
+<ol class="choices"><li>1</li><li>√2</li><li>2</li><li>√3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>√2</p><p class="e-text"><strong>解説：</strong>三角関数の合成で y＝√2 sin(x＋π/4) とまとめられるので、最大値は √2。【ひねりポイント】sin と cos が混ざったら合成が型。係数の2乗和の平方根が振幅になる。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>指数・対数</h2>
+<div class="q">
+<span class="q-no">Q27</span>
+<p class="q-text">方程式 2ˣ ＝ 8ˣ⁻¹ の解はどれですか。</p>
+<ol class="choices"><li>x ＝ 1</li><li>x ＝ 3/2</li><li>x ＝ 2</li><li>x ＝ 3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>x ＝ 3/2</p><p class="e-text"><strong>解説：</strong>8ˣ⁻¹＝2³ˣ⁻³ と底をそろえると x＝3x−3、よって x＝3/2。【ひねりポイント】指数方程式は「底をそろえて指数を比べる」のが型。8 を 2³ に言い換える一手が鍵。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q28</span>
+<p class="q-text">不等式 log₂(x − 1) ＞ 3 の解はどれですか。</p>
+<ol class="choices"><li>x ＞ 9</li><li>x ＞ 8</li><li>x ＞ 4</li><li>1 ＜ x ＜ 9</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>x ＞ 9</p><p class="e-text"><strong>解説：</strong>真数条件 x＞1 のもとで、log₂(x−1)＞3＝log₂8 より x−1＞8、よって x＞9。【ひねりポイント】対数不等式は真数条件の確認が先。底が1より大きいので不等号の向きは変わらないこととセットで処理する。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q29</span>
+<p class="q-text">2³⁰ は何桁の数ですか。ただし log₁₀2 ＝ 0.3010 とします。</p>
+<ol class="choices"><li>9桁</li><li>10桁</li><li>30桁</li><li>31桁</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>10桁</p><p class="e-text"><strong>解説：</strong>log₁₀(2³⁰)＝30×0.3010＝9.03。9.03 の整数部分は9なので、桁数は 9＋1＝10 桁。【聞き方のポイント】桁数は「常用対数の整数部分＋1」。対数の値をそのまま桁数と答えるのが定番のひっかけ。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>微分・積分</h2>
+<div class="q">
+<span class="q-no">Q30</span>
+<p class="q-text">曲線 y ＝ x² 上の点 (1, 1) における接線の方程式はどれですか。</p>
+<ol class="choices"><li>y ＝ 2x − 1</li><li>y ＝ 2x ＋ 1</li><li>y ＝ x</li><li>y ＝ −2x ＋ 3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>y ＝ 2x − 1</p><p class="e-text"><strong>解説：</strong>y&#x27;＝2x より接線の傾きは x＝1 で 2。点 (1, 1) を通るので y−1＝2(x−1)、つまり y＝2x−1。【ひねりポイント】接線は「微分で傾き → 点を通る直線」の2段構え。点 (1,1) を通るか代入チェックすると符号ミスに気づける。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q31</span>
+<p class="q-text">関数 f(x) ＝ x³ − 3x の極小値はいくらですか。</p>
+<ol class="choices"><li>−2</li><li>0</li><li>2</li><li>−4</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−2</p><p class="e-text"><strong>解説：</strong>f&#x27;(x)＝3x²−3＝0 より x＝±1。増減表から x＝1 で極小となり、f(1)＝1−3＝−2。【ひねりポイント】極値と極値を取る x の場所を取り違えないこと。「極小値」は y の値の方を聞いている。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q32</span>
+<p class="q-text">放物線 y ＝ x² と直線 y ＝ x で囲まれた部分の面積はいくらですか。</p>
+<ol class="choices"><li>1/6</li><li>1/3</li><li>1/2</li><li>1</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1/6</p><p class="e-text"><strong>解説：</strong>交点は x＝0, 1。面積は ∫₀¹ (x−x²) dx＝[x²/2 − x³/3]₀¹＝1/2−1/3＝1/6。【ひねりポイント】「上−下」を区間全体で保つこと。交点を求めて区間を決めるのが先、積分はその後。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q33</span>
+<p class="q-text">定積分 ∫₋₁¹ x³ dx の値はいくらですか。</p>
+<ol class="choices"><li>0</li><li>1/2</li><li>1</li><li>2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>0</p><p class="e-text"><strong>解説：</strong>x³ は奇関数で、区間が原点対称なので正と負が打ち消し合って 0。【聞き方のポイント】計算する前に「奇関数×対称区間＝0」に気づけるか。グラフの形から読むタイプのひねり。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>図形と方程式</h2>
+<div class="q">
+<span class="q-no">Q34</span>
+<p class="q-text">円 x² ＋ y² ＝ 25 と直線 y ＝ x ＋ 1 の共有点の個数はいくつですか。</p>
+<ol class="choices"><li>0個</li><li>1個</li><li>2個</li><li>3個</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2個</p><p class="e-text"><strong>解説：</strong>円の中心 (0,0) から直線 x−y＋1＝0 までの距離は 1/√2 で、半径5より小さい。よって共有点は2個。【ひねりポイント】共有点の個数は連立方程式を解かずに「中心と直線の距離」と半径の比較で判定する。計算量を減らす読み替え。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q35</span>
+<p class="q-text">2点 A(0, 2)、B(4, 2) から等距離にある点の軌跡はどれですか。</p>
+<ol class="choices"><li>直線 x ＝ 2</li><li>直線 y ＝ 2</li><li>円 (x−2)²＋(y−2)²＝4</li><li>直線 x ＋ y ＝ 4</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>直線 x ＝ 2</p><p class="e-text"><strong>解説：</strong>2点から等距離の点の集まりは、線分ABの垂直二等分線。AとBの中点 (2, 2) を通り、AB（水平）に垂直な直線 x＝2。【聞き方のポイント】軌跡は「条件を式に翻訳」する問題。等距離＝垂直二等分線という図形の言い換えが第一歩。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q36</span>
+<p class="q-text">不等式 (x − 1)² ＋ (y − 2)² ≦ 9 の表す図形の面積はいくらですか。</p>
+<ol class="choices"><li>3π</li><li>6π</li><li>9π</li><li>36π</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>9π</p><p class="e-text"><strong>解説：</strong>中心 (1, 2)、半径3の円の内部（周を含む）。面積は π×3²＝9π。【ひねりポイント】半径は 9 ではなく √9＝3。不等式の右辺が「半径の2乗」であることの読み取りが鍵。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>場合の数</h2>
+<div class="q">
+<span class="q-no">Q37</span>
+<p class="q-text">0〜9の数字を使って作れる3桁の整数は何個ありますか（同じ数字を繰り返し使ってよい）。</p>
+<ol class="choices"><li>729個</li><li>900個</li><li>1000個</li><li>720個</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>900個</p><p class="e-text"><strong>解説：</strong>百の位は0以外の9通り、十の位と一の位は各10通り。9×10×10＝900 個。【ひねりポイント】最上位の桁だけ「0が使えない」という条件が付くタイプ。桁ごとに条件を分けて数える。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q38</span>
+<p class="q-text">6人が円形のテーブルに着席する方法は何通りありますか。</p>
+<ol class="choices"><li>120通り</li><li>720通り</li><li>60通り</li><li>360通り</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>120通り</p><p class="e-text"><strong>解説：</strong>円順列は (6−1)!＝120 通り。回転して重なる並びを同じと数える。【聞き方のポイント】「1列に並ぶ（順列）」と「円形に並ぶ（円順列）」は公式が違う。n! ではなく (n−1)! を使う場面の見極め。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q39</span>
+<p class="q-text">BANANA の6文字をすべて使って作れる文字列は何通りありますか。</p>
+<ol class="choices"><li>60通り</li><li>120通り</li><li>360通り</li><li>720通り</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>60通り</p><p class="e-text"><strong>解説：</strong>Aが3個、Nが2個あるので 6!/(3!×2!)＝60 通り。【ひねりポイント】同じものを含む順列は「全部区別した並べ方 ÷ 同じものの並べ方」。割り算するのを忘れると 720 になってしまう。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q40</span>
+<p class="q-text">格子状の道を、右へ4区画、上へ3区画進んで目的地に行く最短経路は何通りありますか。</p>
+<ol class="choices"><li>12通り</li><li>24通り</li><li>35通り</li><li>70通り</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>35通り</p><p class="e-text"><strong>解説：</strong>右4回と上3回の合計7回の移動の並べ方なので ₇C₃＝35 通り。【聞き方のポイント】最短経路は「移動の順列＝組合せ」に読み替える。右と上の回数を数えて C に当てはめるのが型。</p></div></details>
+</div>
+</section>
+<footer class="site">受験勉強サポート（近大・大工大）参考資料</footer>
+</div>
+</body>
+</html>

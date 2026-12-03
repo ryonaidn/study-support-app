@@ -27,18 +27,43 @@ cdText($("#cd-kindai"), daysTo(2027, 1, 30));
 
 /* ---------- 学習ドリル ---------- */
 let drillsIndex = null;
-async function initStudy() {
-  drillsIndex = await loadJson("data/drills-index.json");
+let uniFilter = "両方";
+try { uniFilter = localStorage.getItem("ghUniFilter.v1") || "両方"; } catch (e) {}
+function drillRecord() { try { return JSON.parse(localStorage.getItem("ghDrillRecord.v1") || "{}"); } catch (e) { return {}; } }
+function saveDrillRecord(id, correct, total) {
+  const r = drillRecord(); const now = new Date();
+  r[id] = { date: `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`, correct, total };
+  try { localStorage.setItem("ghDrillRecord.v1", JSON.stringify(r)); } catch (e) {}
+}
+function drawStudyList() {
+  const recs = drillRecord();
+  const visible = drillsIndex.filter((d) => uniFilter === "両方" || d.uni === "両方" || d.uni === uniFilter);
   const groups = {};
-  drillsIndex.forEach((d) => { (groups[d.group] = groups[d.group] || []).push(d); });
+  visible.forEach((d) => { (groups[d.group] = groups[d.group] || []).push(d); });
   const host = $("#study-list");
   host.innerHTML = Object.keys(groups).map((g) =>
     `<h3 class="group-title">${esc(g)}</h3><div class="cards">` +
-    groups[g].map((d) =>
-      `<button class="card-link ${SUBJ_CLASS[d.subject] || ""}" data-drill="${d.id}">
-         <div class="t">${esc(d.title)}</div><div class="m">${esc(d.subject)} ・ ${d.count}問</div>
-       </button>`).join("") + "</div>").join("");
+    groups[g].map((d) => {
+      const rec = recs[d.id];
+      const recHtml = rec ? `<div class="m rec">前回 ${esc(rec.date)}：${rec.total ? `${rec.correct} / ${rec.total} 問正解` : "学習済み"}</div>` : "";
+      return `<button class="card-link ${SUBJ_CLASS[d.subject] || ""}" data-drill="${d.id}">
+         <div class="t">${esc(d.title)}</div><div class="m">${esc(d.subject)} ・ ${d.count}問</div>${recHtml}
+       </button>`;
+    }).join("") + "</div>").join("") || `<p class="muted">この大学のドリルはありません。</p>`;
   $$("[data-drill]", host).forEach((b) => b.addEventListener("click", () => openDrill(b.dataset.drill)));
+}
+async function initStudy() {
+  drillsIndex = await loadJson("data/drills-index.json");
+  $$("#uni-filter button").forEach((b) => {
+    b.classList.toggle("on", b.dataset.uni === uniFilter);
+    b.addEventListener("click", () => {
+      uniFilter = b.dataset.uni;
+      try { localStorage.setItem("ghUniFilter.v1", uniFilter); } catch (e) {}
+      $$("#uni-filter button").forEach((x) => x.classList.toggle("on", x === b));
+      drawStudyList();
+    });
+  });
+  drawStudyList();
 }
 async function openDrill(id) {
   const meta = drillsIndex.find((d) => d.id === id);
@@ -48,21 +73,28 @@ async function openDrill(id) {
   host.classList.remove("hidden");
   const back = `<button class="big-btn sub" id="drill-back">← ドリル一覧へ</button>`;
   if (meta.mode === "quiz") renderQuiz(host, meta, data.items, back);
-  else if (meta.mode === "cards") renderCards(host, meta, data.cards, back);
-  else if (meta.mode === "points") renderPoints(host, meta, data.points, back);
+  else if (meta.mode === "cards") { saveDrillRecord(meta.id, null, null); renderCards(host, meta, data.cards, back); }
+  else if (meta.mode === "points") { saveDrillRecord(meta.id, null, null); renderPoints(host, meta, data.points, back); }
   else renderReveal(host, meta, data.drills, back);
-  $("#drill-back").addEventListener("click", () => { host.classList.add("hidden"); host.innerHTML = ""; $("#study-list").classList.remove("hidden"); });
+  $("#drill-back").addEventListener("click", () => { host.classList.add("hidden"); host.innerHTML = ""; $("#study-list").classList.remove("hidden"); drawStudyList(); });
   window.scrollTo({ top: 0 });
 }
 function renderQuiz(host, meta, items, back) {
-  host.innerHTML = `<div class="card"><h2>${esc(meta.title)}</h2><p class="muted">${items.length}問 ・ 選択肢をタップするとその場で答え合わせ</p>` +
+  const state = { answered: new Set(), correct: 0 };
+  host.innerHTML = `<div class="card"><h2>${esc(meta.title)}</h2><p class="muted">${items.length}問 ・ 選択肢をタップするとその場で答え合わせ</p><div class="drill-status" id="drill-status"></div>` +
     items.map((it, i) => `<div class="q"><span class="q-no">${i + 1}</span> <span class="src">${esc(it.topic || "")}</span>
       <div class="q-text">${esc(it.question)}</div>
       <ol class="choices">${(it.choices || []).map((c) => `<li><button data-q="${i}" data-c="${esc(c)}">${esc(c)}</button></li>`).join("")}</ol>
       <div class="feedback" id="fb-${i}"></div></div>`).join("") + back + "</div>";
+  const upd = () => {
+    const el = $("#drill-status");
+    if (el) el.textContent = state.answered.size ? `回答済み ${state.answered.size} / ${items.length} 問 ・ 正解 ${state.correct} 問（記録に保存中）` : "";
+    if (state.answered.size) saveDrillRecord(meta.id, state.correct, items.length);
+  };
   $$("button[data-q]", host).forEach((b) => b.addEventListener("click", () => {
     const i = +b.dataset.q, it = items[i], fb = $("#fb-" + i);
     const right = b.dataset.c === it.answer;
+    if (!state.answered.has(i)) { state.answered.add(i); if (right) state.correct++; }
     $$(`button[data-q="${i}"]`, host).forEach((x) => {
       x.classList.toggle("right", x.dataset.c === it.answer);
       x.classList.toggle("wrong", x === b && !right);
@@ -70,10 +102,19 @@ function renderQuiz(host, meta, items, back) {
     fb.innerHTML = right
       ? `<span class="mark-ok">○ 正解！</span> ${esc(it.explanation || "")}`
       : `<span class="mark-ng">× 正解は「${esc(it.answer)}」</span> ${esc(it.explanation || "")}`;
+    upd();
   }));
 }
 function renderReveal(host, meta, drills, back) {
-  host.innerHTML = `<div class="card"><h2>${esc(meta.title)}</h2><p class="muted">${drills.length}問 ・ 選択肢がある問題はタップで答え合わせ、ない問題は「答えを見る」</p>` +
+  const state = { answered: new Set(), correct: 0, opened: new Set() };
+  const hasChoices = drills.some((d) => d.choices);
+  const upd = () => {
+    const el = $("#drill-status");
+    const done = state.answered.size + state.opened.size;
+    if (el) el.textContent = done ? (hasChoices ? `進み具合 ${done} / ${drills.length} 問 ・ 正解 ${state.correct} 問（記録に保存中）` : `進み具合 ${done} / ${drills.length} 問（記録に保存中）`) : "";
+    if (done) saveDrillRecord(meta.id, hasChoices ? state.correct : null, hasChoices ? drills.length : null);
+  };
+  host.innerHTML = `<div class="card"><h2>${esc(meta.title)}</h2><p class="muted">${drills.length}問 ・ 選択肢がある問題はタップで答え合わせ、ない問題は「答えを見る」</p><div class="drill-status" id="drill-status"></div>` +
     drills.map((d, i) => {
       let h = `<div class="q"><span class="q-no">${i + 1}</span> <span class="src">${esc(d.source || "")}</span>`;
       if (d.passage) h += `<div class="passage">${esc(d.passage)}</div>`;
@@ -90,6 +131,7 @@ function renderReveal(host, meta, drills, back) {
   $$("button[data-q]", host).forEach((b) => b.addEventListener("click", () => {
     const i = +b.dataset.q, d = drills[i], fb = $("#fb-" + i);
     const right = b.dataset.c === d.answer;
+    if (!state.answered.has(i)) { state.answered.add(i); if (right) state.correct++; }
     $$(`button[data-q="${i}"]`, host).forEach((x) => {
       x.classList.toggle("right", x.dataset.c === d.answer);
       x.classList.toggle("wrong", x === b && !right);
@@ -97,7 +139,9 @@ function renderReveal(host, meta, drills, back) {
     const extra = d.reason || d.explanation || "";
     fb.innerHTML = right ? `<span class="mark-ok">○ 正解！</span> ${esc(extra)}`
       : `<span class="mark-ng">× 正解は「${esc(d.answer)}」</span> ${esc(extra)}`;
+    upd();
   }));
+  $$("details.ans", host).forEach((dt, i) => dt.addEventListener("toggle", () => { if (dt.open) { state.opened.add(i); upd(); } }));
 }
 function renderCards(host, meta, cards, back) {
   let idx = 0, flipped = false;
@@ -253,7 +297,7 @@ function checkSet() {
     ${wrong.length ? `<div>間違えた問題：${wrong.map(esc).join("、")}</div>` : `<div>全問正解！すごい！</div>`}
     ${expl ? `<div class="btn-row" style="justify-content:center"><button class="big-btn" id="ck-to-expl">解説で復習する</button></div>` : ""}</div>`;
   const b = $("#ck-to-expl");
-  if (b) b.addEventListener("click", () => { gotoTab("expl"); openExpl(expl.id); });
+  if (b) b.addEventListener("click", () => { gotoTab("expl"); openExpl(expl.id, wrong); });
 }
 $("#focus-math").addEventListener("click", () => focusPreset("数学"));
 $("#focus-eng").addEventListener("click", () => focusPreset("英語"));
@@ -295,15 +339,18 @@ function fillExplSets() {
     || `<p class="muted">セットがありません。</p>`;
   $$("#ex-sets [data-expl]").forEach((b) => b.addEventListener("click", () => openExpl(b.dataset.expl)));
 }
-async function openExpl(id) {
+async function openExpl(id, highlightNos) {
   const meta = explIndex.find((e) => e.id === id);
   const data = await loadJson("data/expl/" + id + ".json");
   const host = $("#ex-view");
+  const hl = new Set((highlightNos || []).map((n) => String(n)));
   host.innerHTML = `<div class="card"><h2>${esc(meta.uni)} ${esc(meta.examType || "")} ${esc(meta.subject)}${meta.examDate ? "（" + esc(meta.examDate) + "）" : ""}</h2>` +
-    data.items.map((it) => `<div class="item"><span class="ans-chip">${esc(it.no)}</span><b>答え：${esc(it.answer)}</b>
+    (hl.size ? `<p class="muted">チェッカーで間違えた問題（${hl.size}問）を色つきで表示しています。</p>` : "") +
+    data.items.map((it) => `<div class="item${hl.has(String(it.no)) ? " wrong-item" : ""}"><span class="ans-chip">${esc(it.no)}</span><b>答え：${esc(it.answer)}</b>
       ${it.point ? `<div class="point-line">💡 ${esc(it.point)}</div>` : ""}
       <div>${it.explanation ? esc(it.explanation) : `<span class="muted">解説準備中</span>`}</div></div>`).join("") + "</div>";
-  host.scrollIntoView({ behavior: "smooth" });
+  const first = $(".wrong-item", host);
+  (first || host).scrollIntoView({ behavior: "smooth" });
 }
 
 /* ---------- 参考資料・傾向 ---------- */
@@ -342,9 +389,98 @@ function initPrint() {
       `<a class="set-btn" href="print/${f}" target="_blank" rel="noopener">📄 ${esc(t)}</a>`).join("")).join("");
 }
 
+/* ---------- 英語 やさしい解説 ---------- */
+let enhIndex = null;
+async function initEnh() {
+  enhIndex = await loadJson("data/enh-index.json");
+  const unis = [...new Set(enhIndex.map((e) => e.uni))];
+  $("#enh-uni").innerHTML = unis.map((u) => `<option>${esc(u)}</option>`).join("");
+  $("#enh-uni").addEventListener("change", fillEnhSets);
+  fillEnhSets();
+}
+function fillEnhSets() {
+  const uni = $("#enh-uni").value;
+  const sets = enhIndex.filter((e) => e.uni === uni)
+    .sort((a, b) => String(b.examDate || "").localeCompare(String(a.examDate || "")));
+  $("#enh-sets").innerHTML = sets.map((s) =>
+    `<button class="set-btn" data-enh="${s.id}"><b>${esc(s.examType || "")}</b>${s.examDate ? " ・ " + esc(s.examDate) : ""}
+     <span class="m">${s.count}問</span></button>`).join("")
+    || `<p class="muted">セットがありません。</p>`;
+  $$("#enh-sets [data-enh]").forEach((b) => b.addEventListener("click", () => openEnh(b.dataset.enh)));
+}
+async function openEnh(id) {
+  const meta = enhIndex.find((e) => e.id === id);
+  const data = await loadJson("data/enh/" + id + ".json");
+  const host = $("#enh-view");
+  host.innerHTML = `<div class="card"><h2>🌸 ${esc(meta.uni)} ${esc(meta.examType || "")} 英語 やさしい解説${meta.examDate ? "（" + esc(meta.examDate) + "）" : ""}</h2>` +
+    data.items.map((it) => `<div class="item"><span class="ans-chip">${esc(it.no)}</span><b>答え：${esc(it.answer)}</b>
+      ${it.point ? `<div class="point-line">💡 ${esc(it.point)}</div>` : ""}
+      ${(it.steps && it.steps.length) ? `<ol class="steps">${it.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}
+      ${it.note ? `<div>${esc(it.note)}</div>` : ""}
+      ${it.trap ? `<div class="trap">⚠ ひっかけ：${esc(it.trap)}</div>` : ""}</div>`).join("") + "</div>";
+  host.scrollIntoView({ behavior: "smooth" });
+}
+
+/* ---------- わからない記録 ---------- */
+function initWakaranai() {
+  const host = $("#wakaranai");
+  if (!host) return;
+  let store = {};
+  try { store = JSON.parse(localStorage.getItem("ghWakaranai.v1") || "{}"); } catch (e) {}
+  host.innerHTML = ["数学", "英語", "化学", "国語"].map((s) =>
+    `<div class="waka"><label>${s}</label><textarea data-subj="${s}" rows="3" placeholder="例：近大 数学 大問IIのベクトルが分からない">${esc(store[s] || "")}</textarea></div>`).join("");
+  $$("textarea", host).forEach((t) => t.addEventListener("input", () => {
+    store[t.dataset.subj] = t.value;
+    try { localStorage.setItem("ghWakaranai.v1", JSON.stringify(store)); } catch (e) {}
+  }));
+}
+
+/* ---------- 手書きメモ ---------- */
+function initMemo() {
+  const ov = $("#memo-overlay"), cv = $("#memo-canvas");
+  if (!ov || !cv) return;
+  const ctx = cv.getContext("2d");
+  let drawing = false, erasing = false, penSize = 4, last = null, history = [], sized = false;
+  const save = () => { try { localStorage.setItem("ghMemo.v1", cv.toDataURL("image/png")); } catch (e) {} };
+  const snapshot = () => { history.push(cv.toDataURL("image/png")); if (history.length > 40) history.shift(); };
+  const paint = (src) => { const img = new Image(); img.onload = () => { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, cv.width, cv.height); ctx.drawImage(img, 0, 0); }; img.src = src; };
+  function setup() {
+    cv.width = ov.clientWidth; cv.height = Math.max(200, ov.clientHeight - 54);
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, cv.width, cv.height);
+    let saved = null;
+    try { saved = localStorage.getItem("ghMemo.v1"); } catch (e) {}
+    if (saved) paint(saved);
+    sized = true;
+  }
+  function pos(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+  cv.addEventListener("pointerdown", (e) => { e.preventDefault(); snapshot(); drawing = true; last = pos(e); try { cv.setPointerCapture(e.pointerId); } catch (err) {} });
+  cv.addEventListener("pointermove", (e) => {
+    if (!drawing) return;
+    const p = pos(e);
+    ctx.strokeStyle = erasing ? "#ffffff" : "#33302b";
+    ctx.lineWidth = erasing ? penSize * 4 : penSize;
+    ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke();
+    last = p;
+  });
+  const endStroke = () => { if (drawing) { drawing = false; save(); } };
+  cv.addEventListener("pointerup", endStroke);
+  cv.addEventListener("pointercancel", endStroke);
+  $$("#memo-overlay [data-pen]").forEach((b) => b.addEventListener("click", () => {
+    penSize = +b.dataset.pen; erasing = false;
+    $("#memo-eraser").classList.remove("on");
+    $$("#memo-overlay [data-pen]").forEach((x) => x.classList.toggle("on", x === b));
+  }));
+  $("#memo-eraser").addEventListener("click", () => { erasing = !erasing; $("#memo-eraser").classList.toggle("on", erasing); });
+  $("#memo-undo").addEventListener("click", () => { const prev = history.pop(); if (prev) { paint(prev); save(); } });
+  $("#memo-clear").addEventListener("click", () => { snapshot(); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, cv.width, cv.height); save(); });
+  $("#memo-close").addEventListener("click", () => ov.classList.add("hidden"));
+  $$(".memo-open").forEach((b) => b.addEventListener("click", () => { ov.classList.remove("hidden"); if (!sized) setup(); }));
+}
+
 /* ---------- 休憩 ---------- */
 function initRest() {
-  const poses = ["img/dokusuica.png", "img/doku-cheering.png", "img/doku-laughing.png", "img/doku-reading.png", "img/doku-surprised.png", "img/doku-crying.png"];
+  const poses = ["img/dokusuica.png", "img/doku-cheering.png", "img/doku-crying.png", "img/doku-eating.png", "img/doku-jumping.png", "img/doku-laughing.png", "img/doku-music.png", "img/doku-reading.png", "img/doku-running.png", "img/doku-sleeping.png", "img/doku-snack.png", "img/doku-stretch.png", "img/doku-studying.png", "img/doku-surprised.png", "img/doku-thinking.png", "img/doku-walking.png"];
   const seq = poses.concat(poses).map((p) => `<img src="${p}" alt="">`).join("");
   $("#pose-strip").innerHTML = seq;
 }
@@ -352,8 +488,8 @@ function initRest() {
 /* ---------- 起動 ---------- */
 (async () => {
   try {
-    await Promise.all([initStudy(), initChecker(), initExpl(), initRefs()]);
-    initPrint(); initRest();
+    await Promise.all([initStudy(), initChecker(), initExpl(), initRefs(), initEnh()]);
+    initPrint(); initRest(); initWakaranai(); initMemo();
   } catch (e) {
     console.error(e);
   }

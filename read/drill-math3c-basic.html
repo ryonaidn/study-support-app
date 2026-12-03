@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学III・C 基本ドリル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<a class="backlink" href="index.html">← 一覧にもどる</a>
+<h1 class="sheet">数学III・C 基本ドリル</h1>
+<p class="sheet-meta">全30問（答え・解説つき）</p>
+<div class="drill-tools"><button type="button" onclick="setAllAns(true)">全部の答えを開く</button><button type="button" onclick="setAllAns(false)">全部閉じる</button></div><script>function setAllAns(o){document.querySelectorAll('details.ans').forEach(function(d){d.open=o;});}window.addEventListener('beforeprint',function(){setAllAns(true);});</script>
+<section class="blk">
+<h2>極限</h2>
+<div class="q">
+<span class="q-no">Q1</span>
+<p class="q-text">lim[x→∞] (2x²＋3)/(x²−1) の値はいくつですか。</p>
+<ol class="choices"><li>2</li><li>3</li><li>1</li><li>0</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>分子・分母を x² で割ると (2＋3/x²)/(1−1/x²)。x→∞ で 3/x² と 1/x² は 0 に近づくので、極限は 2/1＝2 です。最高次の係数の比だけが残るのが型です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q2</span>
+<p class="q-text">lim[x→0] sin3x/x の値はいくつですか。</p>
+<ol class="choices"><li>3</li><li>1</li><li>0</li><li>1/3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3</p><p class="e-text"><strong>解説：</strong>sin θ/θ → 1（θ→0）を使います。sin3x/x ＝ 3×(sin3x/(3x)) と直すと、3x→0 なので極限は 3×1＝3 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q3</span>
+<p class="q-text">lim[x→2] (x²−4)/(x−2) の値はいくつですか。</p>
+<ol class="choices"><li>4</li><li>2</li><li>0</li><li>1</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>4</p><p class="e-text"><strong>解説：</strong>分子を因数分解すると (x−2)(x＋2)/(x−2)＝x＋2（x≠2）。x→2 として極限は 4 です。0/0 の形は、まず約分できる形に直すのが基本です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q4</span>
+<p class="q-text">無限等比級数 1＋1/2＋1/4＋1/8＋… の和はいくつですか。</p>
+<ol class="choices"><li>2</li><li>1</li><li>3</li><li>4</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>初項 1、公比 1/2 の無限等比級数です。|公比|＜1 なので収束し、和は 1/(1−1/2)＝2 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q5</span>
+<p class="q-text">lim[x→−∞] (x²＋1)/(2x²＋x) の値はいくつですか。</p>
+<ol class="choices"><li>1/2</li><li>1</li><li>2</li><li>0</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1/2</p><p class="e-text"><strong>解説：</strong>分子・分母を x² で割ると (1＋1/x²)/(2＋1/x)。x→−∞ でも 1/x²、1/x は 0 に近づくので、極限は 1/2 です。符号は最高次の項同士で決まります。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>微分法</h2>
+<div class="q">
+<span class="q-no">Q6</span>
+<p class="q-text">y＝x³−2x を微分するとどうなりますか。</p>
+<ol class="choices"><li>3x²−2</li><li>3x²＋2</li><li>x²−2</li><li>3x−2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3x²−2</p><p class="e-text"><strong>解説：</strong>(x³)′＝3x²、(−2x)′＝−2。項ごとに微分して y′＝3x²−2 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q7</span>
+<p class="q-text">y＝(x²＋1)³ を微分するとどうなりますか。</p>
+<ol class="choices"><li>6x(x²＋1)²</li><li>3(x²＋1)²</li><li>6x(x²＋1)</li><li>3x(x²＋1)²</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>6x(x²＋1)²</p><p class="e-text"><strong>解説：</strong>合成関数の微分です。外側の 3 乗を微分して 3(x²＋1)²、中身の x²＋1 の微分 2x を掛けて y′＝6x(x²＋1)² です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q8</span>
+<p class="q-text">y＝e^{2x} を微分するとどうなりますか。</p>
+<ol class="choices"><li>2e^{2x}</li><li>e^{2x}</li><li>2x e^{2x}</li><li>e^{2x}/2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2e^{2x}</p><p class="e-text"><strong>解説：</strong>(e^u)′＝e^u×u′ の形です。u＝2x の微分 2 が前に出て y′＝2e^{2x} です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q9</span>
+<p class="q-text">y＝log(x²)（x＞0）を微分するとどうなりますか。</p>
+<ol class="choices"><li>2/x</li><li>1/x</li><li>2x</li><li>1/(2x)</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2/x</p><p class="e-text"><strong>解説：</strong>log(x²)＝2 log x と直してから微分すると y′＝2/x です。合成関数として (1/x²)×2x と計算しても同じになります。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q10</span>
+<p class="q-text">y＝sin(3x) を微分するとどうなりますか。</p>
+<ol class="choices"><li>3cos(3x)</li><li>cos(3x)</li><li>−3cos(3x)</li><li>3sin(3x)</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3cos(3x)</p><p class="e-text"><strong>解説：</strong>(sin u)′＝cos u×u′ の形です。u＝3x の微分 3 が前に出て y′＝3cos(3x) です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q11</span>
+<p class="q-text">曲線 y＝x³−3x の極大値はいくつですか。</p>
+<ol class="choices"><li>2</li><li>−2</li><li>0</li><li>4</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>y′＝3x²−3＝3(x−1)(x＋1)。x＝−1 で極大、x＝1 で極小です。x＝−1 のとき y＝−1＋3＝2 が極大値です。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>積分法</h2>
+<div class="q">
+<span class="q-no">Q12</span>
+<p class="q-text">∫(3x²−2x＋1) dx を計算するとどうなりますか（C は積分定数）。</p>
+<ol class="choices"><li>x³−x²＋x＋C</li><li>x³−x²＋C</li><li>6x−2＋C</li><li>x³−2x²＋x＋C</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>x³−x²＋x＋C</p><p class="e-text"><strong>解説：</strong>項ごとに積分します。3x²→x³、−2x→−x²、1→x。合わせて x³−x²＋x＋C です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q13</span>
+<p class="q-text">∫[0→1] (x²＋1) dx の値はいくつですか。</p>
+<ol class="choices"><li>4/3</li><li>1</li><li>2/3</li><li>5/3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>4/3</p><p class="e-text"><strong>解説：</strong>[x³/3＋x]（0 から 1）＝1/3＋1＝4/3 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q14</span>
+<p class="q-text">∫[0→π/2] sin x dx の値はいくつですか。</p>
+<ol class="choices"><li>1</li><li>0</li><li>2</li><li>π/2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1</p><p class="e-text"><strong>解説：</strong>[−cos x]（0 から π/2）＝−cos(π/2)＋cos 0＝0＋1＝1 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q15</span>
+<p class="q-text">∫ e^{2x} dx を計算するとどうなりますか（C は積分定数）。</p>
+<ol class="choices"><li>(1/2)e^{2x}＋C</li><li>e^{2x}＋C</li><li>2e^{2x}＋C</li><li>(1/2)e^{x}＋C</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>(1/2)e^{2x}＋C</p><p class="e-text"><strong>解説：</strong>微分すると e^{2x} に戻る形を探します。(e^{2x})′＝2e^{2x} なので、係数を合わせて (1/2)e^{2x}＋C です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q16</span>
+<p class="q-text">∫[1→e] (1/x) dx の値はいくつですか。</p>
+<ol class="choices"><li>1</li><li>e</li><li>0</li><li>1/e</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1</p><p class="e-text"><strong>解説：</strong>[log x]（1 から e）＝log e − log 1＝1−0＝1 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q17</span>
+<p class="q-text">∫[−1→1] x² dx の値はいくつですか。</p>
+<ol class="choices"><li>2/3</li><li>1/3</li><li>0</li><li>2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2/3</p><p class="e-text"><strong>解説：</strong>x² は偶関数なので、0 から 1 の 2 倍で計算できます。2×[x³/3]（0 から 1）＝2×(1/3)＝2/3 です。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>複素数平面</h2>
+<div class="q">
+<span class="q-no">Q18</span>
+<p class="q-text">(2＋3i)＋(1−i) を計算するとどうなりますか。</p>
+<ol class="choices"><li>3＋2i</li><li>3＋4i</li><li>1＋2i</li><li>3−2i</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3＋2i</p><p class="e-text"><strong>解説：</strong>実部と虚部を別々に足します。(2＋1)＋(3−1)i＝3＋2i です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q19</span>
+<p class="q-text">(1＋i)(1−i) を計算するとどうなりますか。</p>
+<ol class="choices"><li>2</li><li>0</li><li>1＋i</li><li>−2</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2</p><p class="e-text"><strong>解説：</strong>(a＋b)(a−b) の形で 1−i²＝1−(−1)＝2 です。共役な複素数の積は実数になるのがポイントです。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q20</span>
+<p class="q-text">z＝1＋i の絶対値 |z| はいくつですか。</p>
+<ol class="choices"><li>√2</li><li>2</li><li>1</li><li>√3</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>√2</p><p class="e-text"><strong>解説：</strong>|z|＝√(実部²＋虚部²)＝√(1＋1)＝√2 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q21</span>
+<p class="q-text">z＝−1＋√3 i の偏角はいくつですか（0 以上 2π 未満）。</p>
+<ol class="choices"><li>2π/3</li><li>π/3</li><li>5π/6</li><li>π/6</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>2π/3</p><p class="e-text"><strong>解説：</strong>|z|＝2 で、z＝2(−1/2＋(√3/2)i)＝2(cos(2π/3)＋i sin(2π/3))。第 2 象限の点なので偏角は 2π/3 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q22</span>
+<p class="q-text">1/i を計算するとどうなりますか。</p>
+<ol class="choices"><li>−i</li><li>i</li><li>1</li><li>−1</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−i</p><p class="e-text"><strong>解説：</strong>分母・分子に i を掛けると i/i²＝i/(−1)＝−i です。i の逆数は −i と覚えても構いません。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q23</span>
+<p class="q-text">i^{2027} を計算するとどうなりますか。</p>
+<ol class="choices"><li>−i</li><li>i</li><li>1</li><li>−1</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>−i</p><p class="e-text"><strong>解説：</strong>i の累乗は 4 つごとに繰り返します。2027＝4×506＋3 なので i^{2027}＝i³＝−i です。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>式と曲線</h2>
+<div class="q">
+<span class="q-no">Q24</span>
+<p class="q-text">楕円 x²/9＋y²/4＝1 の焦点の座標はどれですか。</p>
+<ol class="choices"><li>(±√5, 0)</li><li>(±3, 0)</li><li>(0, ±√5)</li><li>(±√13, 0)</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>(±√5, 0)</p><p class="e-text"><strong>解説：</strong>a²＝9、b²＝4 だから c²＝a²−b²＝5、c＝√5。長軸は x 軸上なので焦点は (±√5, 0) です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q25</span>
+<p class="q-text">双曲線 x²/16−y²/9＝1 の漸近線の方程式はどれですか。</p>
+<ol class="choices"><li>y＝±(3/4)x</li><li>y＝±(4/3)x</li><li>y＝±(3/16)x</li><li>y＝±(9/16)x</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>y＝±(3/4)x</p><p class="e-text"><strong>解説：</strong>x²/a²−y²/b²＝1 の漸近線は y＝±(b/a)x。a＝4、b＝3 なので y＝±(3/4)x です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q26</span>
+<p class="q-text">放物線 y²＝4x の焦点の座標はどれですか。</p>
+<ol class="choices"><li>(1, 0)</li><li>(4, 0)</li><li>(0, 1)</li><li>(2, 0)</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>(1, 0)</p><p class="e-text"><strong>解説：</strong>y²＝4px の焦点は (p, 0)。4p＝4 より p＝1 なので (1, 0) です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q27</span>
+<p class="q-text">媒介変数表示 x＝cos t、y＝sin t（t は実数）の表す曲線はどれですか。</p>
+<ol class="choices"><li>円 x²＋y²＝1</li><li>直線 y＝x</li><li>放物線 y＝x²</li><li>楕円 x²/2＋y²＝1</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>円 x²＋y²＝1</p><p class="e-text"><strong>解説：</strong>x²＋y²＝cos²t＋sin²t＝1。t を消すと円 x²＋y²＝1 になります。</p></div></details>
+</div>
+</section>
+<section class="blk">
+<h2>ベクトル</h2>
+<div class="q">
+<span class="q-no">Q28</span>
+<p class="q-text">a＝(1, 2)、b＝(3, −1) の内積 a・b はいくつですか。</p>
+<ol class="choices"><li>1</li><li>5</li><li>−1</li><li>7</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>1</p><p class="e-text"><strong>解説：</strong>内積は成分同士の積の和です。1×3＋2×(−1)＝3−2＝1 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q29</span>
+<p class="q-text">a＝(2, −1, 2) の大きさ |a| はいくつですか。</p>
+<ol class="choices"><li>3</li><li>5</li><li>√5</li><li>9</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>3</p><p class="e-text"><strong>解説：</strong>|a|＝√(4＋1＋4)＝√9＝3 です。</p></div></details>
+</div>
+<div class="q">
+<span class="q-no">Q30</span>
+<p class="q-text">2 点 A(1, 0)、B(4, 4) の距離 AB はいくつですか。</p>
+<ol class="choices"><li>5</li><li>7</li><li>√7</li><li>25</li></ol>
+<details class="ans"><summary>答えを見る</summary><div class="ans-body"><p class="a-text"><strong>答え：</strong>5</p><p class="e-text"><strong>解説：</strong>AB＝√((4−1)²＋(4−0)²)＝√(9＋16)＝√25＝5 です。3：4：5 の直角三角形になっています。</p></div></details>
+</div>
+</section>
+<footer class="site">受験勉強サポート（近大・大工大）参考資料</footer>
+</div>
+</body>
+</html>
