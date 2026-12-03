@@ -48,16 +48,30 @@ function setTag(key, tag) { const t = tagsGet(); if (tag) t[key] = tag; else del
 
 /* ---------- 音声（機能10） ---------- */
 let curUtter = null;
-function speak(text, lang) {
+let speakGen = 0;
+let lastSpeakError = null;
+function speak(text, lang, onErr) {
   if (!("speechSynthesis" in window)) { alert("このブラウザは音声読み上げに対応していません"); return; }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang || "en-US"; u.rate = 1;
-  const vs = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.indexOf(u.lang.slice(0, 2)) === 0);
-  if (vs.length) u.voice = vs[0];
-  curUtter = u; speechSynthesis.speak(u);
+  const gen = ++speakGen;
+  const wasActive = !!(speechSynthesis.speaking || speechSynthesis.pending);
+  if (wasActive) speechSynthesis.cancel();
+  if (speechSynthesis.resume) speechSynthesis.resume(); // Android Chrome の paused 固着対策
+  const start = () => {
+    if (gen !== speakGen) return; // 停止または次の発話に上書き済み
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang || "en-US"; u.rate = 1;
+    // 音声の固定はローカル音声のときだけにする。未ダウンロード／ネットワーク音声を
+    // 固定すると Android で無音になることがあるため、それ以外は lang 指定でエンジンに任せる。
+    const vs = speechSynthesis.getVoices().filter((v) => v.lang && String(v.lang).replace("_", "-").indexOf(u.lang.slice(0, 2)) === 0);
+    const local = vs.find((v) => v.localService);
+    if (local) u.voice = local;
+    u.onerror = (e) => { lastSpeakError = (e && e.error) || "unknown"; if (typeof onErr === "function") onErr(lastSpeakError); };
+    curUtter = u; speechSynthesis.speak(u);
+  };
+  // cancel 直後の speak は Android Chrome で発話が落ちることがあるため少し遅らせる
+  if (wasActive) setTimeout(start, 60); else start();
 }
-function speakStop() { if ("speechSynthesis" in window) speechSynthesis.cancel(); }
+function speakStop() { speakGen++; if ("speechSynthesis" in window) speechSynthesis.cancel(); }
 const speakBtn = (text, lang, label) => `<button type="button" class="speak-btn" data-speak="${esc(text)}" data-lang="${lang || "en-US"}">${label || "🔊 音声"}</button>`;
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-speak]");
@@ -662,19 +676,32 @@ async function buildListenItems(src) {
   }
   return items;
 }
+let listenKeepAlive = null;
+function listenSpeak(text, lang) {
+  speak(text, lang, (err) => {
+    // 日本語音声そのものが端末で使えない場合は、無音のまま進めず理由を表示して止める
+    if (err === "language-unavailable" || err === "voice-unavailable") {
+      stopListen();
+      const n = $("#listen-now");
+      if (n) n.textContent = "⚠ この端末では日本語の音声読み上げが使えないようです。端末の設定（テキスト読み上げ／音声合成）に日本語音声があるか確認してみてください。";
+    }
+  });
+}
 function listenStep() {
   if (!listenPlaying || listenIdx >= listenItems.length) { stopListen(); return; }
+  if (!listenKeepAlive) listenKeepAlive = setInterval(() => { if (listenPlaying && "speechSynthesis" in window && speechSynthesis.resume) speechSynthesis.resume(); }, 10000); // 長時間再生で固まる Android Chrome 対策
   const it = listenItems[listenIdx];
   $("#listen-now").textContent = `${listenIdx + 1} / ${listenItems.length}：${it.main}`;
-  speak(it.main, it.mainLang);
-  const est = Math.max(1600, it.main.length * 160 + (it.sub || "").length * 90);
+  listenSpeak(it.main, it.mainLang);
+  // 意味（sub）までの待ちは「見出しの読み上げ時間」だけで見積もる（sub 自身の長さを含めない）
+  const est = Math.min(7000, Math.max(1500, it.main.length * 175));
   listenTimer = setTimeout(() => {
     if (!listenPlaying) return;
-    if (it.sub) speak(it.sub, it.subLang);
-    listenTimer = setTimeout(() => { listenIdx++; listenStep(); }, Math.max(1400, (it.sub || "").length * 95));
+    if (it.sub) listenSpeak(it.sub, it.subLang);
+    listenTimer = setTimeout(() => { listenIdx++; listenStep(); }, Math.min(9000, Math.max(1300, (it.sub || "").length * 85)));
   }, est);
 }
-function stopListen() { listenPlaying = false; if (listenTimer) clearTimeout(listenTimer); speakStop(); const n = $("#listen-now"); if (n && !listenPlaying) n.textContent = n.textContent || ""; }
+function stopListen() { listenPlaying = false; if (listenTimer) clearTimeout(listenTimer); if (listenKeepAlive) { clearInterval(listenKeepAlive); listenKeepAlive = null; } speakStop(); const n = $("#listen-now"); if (n && !listenPlaying) n.textContent = n.textContent || ""; }
 
 /* ---------- シャドーイング（機能43） ---------- */
 let shadowTimer = null, shadowPlaying = false;
