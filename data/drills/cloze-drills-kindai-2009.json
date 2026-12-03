@@ -1,0 +1,172 @@
+{
+ "drills": [
+  {
+   "answer": "I've been hoping you would.",
+   "choices": [
+    "I'm really glad you phoned me.",
+    "I've been hoping you would.",
+    "It was so kind of you to do that.",
+    "Let me call you back in ten minutes."
+   ],
+   "reason": "後ろで「2週間も連絡がなかった」と言っているので、電話してくれるのを待っていたという内容が入る。",
+   "sentence": "A: Hello, Alice? It's Mom. B: Mom, hi. I was just about to call you. A: ＿＿ I haven't heard from you for two weeks.",
+   "source": "近大2009一般 前期A 1/25 英語 問1"
+  },
+  {
+   "answer": "You can't come after all,",
+   "choices": [
+    "You can't come after all,",
+    "You can't tell me when,",
+    "You won't be able to call me,",
+    "You won't say it again,"
+   ],
+   "reason": "後ろで B が「その通り。忙しくて土曜は仕事なの」と認めているので、結局来られないのかという確認が入る。",
+   "sentence": "B: That's what I wanted to talk to you about. A: ＿＿ right? B: That's right. I'm busy and I've got to work on Saturday.",
+   "source": "近大2009一般 前期A 1/25 英語 問2"
+  },
+  {
+   "answer": "Why don't you come by after that?",
+   "choices": [
+    "What about meeting on a different day?",
+    "When are we going to see you?",
+    "Who'll you bring when you visit?",
+    "Why don't you come by after that?"
+   ],
+   "reason": "後ろで B が「仕事の後はマーティンとデートなの」と答えているので、「その後で寄ったら？」という提案が入る。",
+   "sentence": "A: When are you going to finish? B: I won't finish until after 6 p.m. A: ＿＿ B: I've got a date with Martin after work.",
+   "source": "近大2009一般 前期A 1/25 英語 問3"
+  },
+  {
+   "answer": "Don't worry about that.",
+   "choices": [
+    "Do you think you can do that?",
+    "Don't worry about that.",
+    "That would be a great help.",
+    "Wouldn't you mind doing that?"
+   ],
+   "reason": "後ろで「彼は一人でホテルに行くので大丈夫」と言っているので、その心配はいらないという内容が入る。",
+   "sentence": "B: Do you want me to pick him up at the airport and take him to the hotel? A: ＿＿ He's quite happy to go to the hotel by himself.",
+   "source": "近大2009一般 前期A 1/25 英語 問4"
+  },
+  {
+   "answer": "ask for directions.",
+   "choices": [
+    "ask for directions.",
+    "get our numbers.",
+    "see what we'll have.",
+    "tell us what to do."
+   ],
+   "reason": "道が分からなければ電話で道を尋ねればよい、という内容が入る。後ろで番号を教えたかが話題になる。",
+   "sentence": "A: I hope he knows how to get to the restaurant from the hotel. B: He can always call us on our cell phones and ＿＿",
+   "source": "近大2009一般 前期A 1/25 英語 問5"
+  },
+  {
+   "answer": "Everything should be fine.",
+   "choices": [
+    "Everything should be fine.",
+    "I don't know if it will be or not.",
+    "I'll try to fix it as soon as possible.",
+    "There could be some trouble though."
+   ],
+   "reason": "問題ないはずだという確認に対し、全てうまくいくはずだという内容が入る。",
+   "sentence": "A: Great! So it shouldn't be a problem, right? B: ＿＿ A: Thanks for all your hard work on this.",
+   "source": "近大2009一般 前期A 1/25 英語 問6"
+  },
+  {
+   "answer": "alike",
+   "choices": [
+    "alike",
+    "like",
+    "likely",
+    "likeness"
+   ],
+   "reason": "「まったく似ている」は exactly alike。like は前置詞・接続詞で、この位置には置けない。",
+   "sentence": "I am surprised that your hat and mine are exactly ＿＿.",
+   "source": "近大2009一般 前期A 1/25 英語 問13"
+  },
+  {
+   "answer": "cannot have visited",
+   "choices": [
+    "cannot have visited",
+    "cannot visit",
+    "must have visited",
+    "must visit"
+   ],
+   "reason": "1週間寝込んでいたので昨日の訪問はあり得ない。過去への否定の推量は cannot have ＋過去分詞。",
+   "sentence": "She has been sick in bed for a week, so she ＿＿ the museum yesterday.",
+   "source": "近大2009一般 前期A 1/25 英語 問14"
+  },
+  {
+   "answer": "said",
+   "choices": [
+    "said",
+    "say",
+    "saying",
+    "to say"
+   ],
+   "reason": "it is said that 〜 の it を目的語にした hear it said that 〜 の形。",
+   "sentence": "We sometimes hear it ＿＿ that Lincoln is one of the most famous men in American history.",
+   "source": "近大2009一般 前期A 1/25 英語 問15"
+  },
+  {
+   "answer": "being shocked",
+   "choices": [
+    "being shocked",
+    "shock",
+    "shocking",
+    "to shock"
+   ],
+   "reason": "cannot help doing（〜せずにはいられない）の形で、ショックを受ける側なので being shocked。",
+   "sentence": "I could not help ＿＿ when I heard the bad news.",
+   "source": "近大2009一般 前期A 1/25 英語 問16"
+  },
+  {
+   "answer": "used to",
+   "choices": [
+    "used to",
+    "used to have",
+    "would",
+    "would have"
+   ],
+   "reason": "「今はもう行かないが、以前は行っていた」は used to（以前は〜していた）。",
+   "sentence": "Susie does not go shopping with her mother any longer, but I know she ＿＿.",
+   "source": "近大2009一般 前期A 1/25 英語 問17"
+  },
+  {
+   "answer": "With",
+   "choices": [
+    "For",
+    "Of",
+    "Since",
+    "With"
+   ],
+   "reason": "With 〜, you could … は「〜があれば（仮定法）」という形。もう少しの忍耐と努力があれば、という内容になる。",
+   "sentence": "＿＿ a little more patience and effort, you could do a really good job.",
+   "source": "近大2009一般 前期A 1/25 英語 問18"
+  },
+  {
+   "answer": "of which",
+   "choices": [
+    "for which",
+    "of which",
+    "that",
+    "which"
+   ],
+   "reason": "none of which 〜 は「そのどれも〜ない」という関係代名詞の形。",
+   "sentence": "Here are some problems, none ＿＿ is easy to deal with.",
+   "source": "近大2009一般 前期A 1/25 英語 問19"
+  },
+  {
+   "answer": "Each",
+   "choices": [
+    "All",
+    "Both",
+    "Each",
+    "Every"
+   ],
+   "reason": "3つ以上で単数扱い（動詞 lasts）になるのは Each。",
+   "sentence": "＿＿ of the three sea journeys lasts from seven to ten days.",
+   "source": "近大2009一般 前期A 1/25 英語 問20"
+  }
+ ]
+}

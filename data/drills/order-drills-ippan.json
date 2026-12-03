@@ -1,0 +1,620 @@
+{
+  "drills": [
+    {
+      "source": "大工大2026一般 前期A1日目 英語 問26・27",
+      "type": "並べ替え",
+      "words": [
+        "with",
+        "they",
+        "along",
+        "get",
+        "each",
+        "do"
+      ],
+      "answer": "Do they get along with each other?",
+      "unused": null,
+      "hint": "get along with 〜（〜とうまくやる）の熟語を固め、疑問文は Do で始める",
+      "translation": "彼らは互いにうまくやっていますか？"
+    },
+    {
+      "source": "大工大2026一般 前期A1日目 英語 問28・29",
+      "type": "並べ替え",
+      "words": [
+        "cry",
+        "about",
+        "was",
+        "she",
+        "to",
+        "when"
+      ],
+      "answer": "My mother was about to cry when she heard the news.",
+      "unused": null,
+      "hint": "be about to do（今にも〜しそうだ）の形を作る",
+      "translation": "私の母はその知らせを聞いたとき、今にも泣きそうだった。"
+    },
+    {
+      "source": "大工大2026一般 前期A1日目 英語 問30・31",
+      "type": "並べ替え",
+      "words": [
+        "from",
+        "math",
+        "where",
+        "I",
+        "the cram school",
+        "learn"
+      ],
+      "answer": "The cram school where I learn math from Ms. Lewis is near the station.",
+      "unused": null,
+      "hint": "場所を表す関係副詞 where の節を the cram school の後ろに置く",
+      "translation": "私がルイス先生から数学を学んでいる塾は駅の近くだ。"
+    },
+    {
+      "source": "大工大2026一般 前期A1日目 英語 問32・33",
+      "type": "並べ替え",
+      "words": [
+        "for",
+        "it",
+        "well",
+        "go",
+        "would not",
+        "were not"
+      ],
+      "answer": "If it were not for Greg's advice, our plan would not go well.",
+      "unused": null,
+      "hint": "If it were not for 〜（もし〜がなければ）の仮定法の決まり文句を使う",
+      "translation": "グレッグのアドバイスがなければ、私たちの計画はうまくいかないだろう。"
+    },
+    {
+      "source": "大工大2026一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "home",
+        "increased",
+        "is",
+        "about 75 percent",
+        "to"
+      ],
+      "answer": "India is home to about 75 percent of the total tiger population.",
+      "unused": "increased",
+      "hint": "be home to 〜（〜の生息地である）の形を作る",
+      "translation": "インドは世界のトラの総個体数の約75％の生息地である。"
+    },
+    {
+      "source": "大工大2026一般 前期A2日目 英語 問30",
+      "type": "不要語",
+      "words": [
+        "can",
+        "wildlife protection",
+        "both",
+        "be learned",
+        "help"
+      ],
+      "answer": "wildlife protection can help both biodiversity and nearby communities",
+      "unused": "be learned",
+      "hint": "help both A and B（AとBの両方を助ける）の形を作る",
+      "translation": "野生生物の保護は、生物多様性と近隣の地域社会の両方を助けられる"
+    },
+    {
+      "source": "大工大2026一般 前期A2日目 英語 問31",
+      "type": "不要語",
+      "words": [
+        "those",
+        "what",
+        "is",
+        "shows",
+        "the research"
+      ],
+      "answer": "What the research shows is that it's not the human density, but the attitude of people, which matters more.",
+      "unused": "those",
+      "hint": "What 〜 is that …（〜が示すのは…ということだ）の形を作る",
+      "translation": "研究が示しているのは、大切なのは人間の人口密度ではなく人々の態度だということだ。"
+    },
+    {
+      "source": "大工大2026一般 前期B日程 英語 問26",
+      "type": "不要語",
+      "words": [
+        "after",
+        "visiting",
+        "emotional",
+        "benefits",
+        "under"
+      ],
+      "answer": "emotional benefits after visiting a museum",
+      "unused": "under",
+      "hint": "emotional benefits（感情面での恩恵）の塊を先に作る",
+      "translation": "美術館を訪れた後に感情面での恩恵を経験した"
+    },
+    {
+      "source": "大工大2026一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "positive",
+        "find",
+        "emotions",
+        "increased",
+        "while"
+      ],
+      "answer": "while positive emotions increased",
+      "unused": "find",
+      "hint": "while（一方で）の後ろに「主語＋動詞」を続ける",
+      "translation": "一方で肯定的な感情が増えた"
+    },
+    {
+      "source": "大工大2026一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "to",
+        "higher",
+        "with",
+        "than",
+        "exposure"
+      ],
+      "answer": "with higher exposure to cultural arts",
+      "unused": "than",
+      "hint": "with higher exposure to 〜（〜に触れる機会が多い）の形を作る",
+      "translation": "文化芸術により多く触れている（地域の住民）"
+    },
+    {
+      "source": "大工大2026一般 後期D日程 英語 問27・28",
+      "type": "並べ替え",
+      "words": [
+        "the shower",
+        "caught",
+        "in",
+        "not to",
+        "be",
+        "lucky"
+      ],
+      "answer": "They were lucky not to be caught in the shower.",
+      "unused": null,
+      "hint": "be lucky not to do（〜しなくて運がよい）と be caught in the shower（にわか雨にあう）を組み合わせる",
+      "translation": "にわか雨にあわなくて、彼らは運がよかった。"
+    },
+    {
+      "source": "大工大2026一般 後期D日程 英語 問29・30",
+      "type": "並べ替え",
+      "words": [
+        "weight",
+        "up",
+        "to",
+        "trying",
+        "lose",
+        "gave"
+      ],
+      "answer": "My mother gave up trying to lose weight.",
+      "unused": null,
+      "hint": "give up 〜ing（〜するのをあきらめる）の後ろは動名詞にする",
+      "translation": "母は減量しようとするのをあきらめた。"
+    },
+    {
+      "source": "大工大2026一般 後期D日程 英語 問31・32",
+      "type": "並べ替え",
+      "words": [
+        "used to",
+        "he",
+        "as",
+        "not",
+        "be",
+        "as strong"
+      ],
+      "answer": "The boxer is not as strong as he used to be.",
+      "unused": null,
+      "hint": "not as 〜 as（〜ほど…でない）と used to be（以前は〜だった）を組み合わせる",
+      "translation": "そのボクサーは以前のように強くはない。"
+    },
+    {
+      "source": "大工大2026一般 後期D日程 英語 問33・34",
+      "type": "並べ替え",
+      "words": [
+        "that",
+        "must",
+        "well",
+        "so hard",
+        "he",
+        "have done"
+      ],
+      "answer": "Mike studied so hard that he must have done well on the exam.",
+      "unused": null,
+      "hint": "so 〜 that …（とても〜なので…）と must have done（〜したに違いない）を組み合わせる",
+      "translation": "マイクは一生懸命勉強したから、試験がよくできたに違いない。"
+    },
+    {
+      "source": "大工大2025一般 前期A1日目 英語 問26・27",
+      "type": "並べ替え",
+      "words": [
+        "the possibility",
+        "consideration",
+        "of rain",
+        "taking into",
+        "take",
+        "you should"
+      ],
+      "answer": "Taking into consideration the possibility of rain, you should take an umbrella with you when you go out today.",
+      "unused": null,
+      "hint": "take into consideration（〜を考慮する）の塊を先に作る",
+      "translation": "雨が降る可能性を考慮して、今日外出する際は傘を持って行くべきです。"
+    },
+    {
+      "source": "大工大2025一般 前期A1日目 英語 問28・29",
+      "type": "並べ替え",
+      "words": [
+        "to",
+        "am",
+        "taking",
+        "used",
+        "a train",
+        "not"
+      ],
+      "answer": "I am not used to taking a train because I usually go to school by bicycle.",
+      "unused": null,
+      "hint": "be used to 〜ing（〜に慣れている）の to は前置詞だと考える",
+      "translation": "私は普段自転車で通学しているので、電車に乗り慣れていません。"
+    },
+    {
+      "source": "大工大2025一般 前期A1日目 英語 問30・31",
+      "type": "並べ替え",
+      "words": [
+        "you",
+        "chances",
+        "a doctor",
+        "see",
+        "the better",
+        "the sooner"
+      ],
+      "answer": "The sooner you see a doctor, the better chances you have to prevent the disease from becoming severe.",
+      "unused": null,
+      "hint": "the 比較級 〜, the 比較級 … の構文を骨格にする",
+      "translation": "医者に診てもらうのが早ければ早いほど、病気の重症化を防ぐ確率は高くなります。"
+    },
+    {
+      "source": "大工大2025一般 前期A1日目 英語 問32・33",
+      "type": "並べ替え",
+      "words": [
+        "that document",
+        "sent",
+        "want",
+        "be",
+        "by email",
+        "to"
+      ],
+      "answer": "I want that document to be sent by email.",
+      "unused": null,
+      "hint": "want＋目的語＋to do の形にする（to be sent の受動態に注意）。なお want to be sent that document の語順も公式に正解とされた",
+      "translation": "今日は在宅勤務なので、あの書類をEメールで送ってもらいたい。"
+    },
+    {
+      "source": "大工大2025一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "Valentine's Day",
+        "what",
+        "until",
+        "do not",
+        "peak"
+      ],
+      "answer": "However, sales do not peak until Valentine's Day itself.",
+      "unused": "what",
+      "hint": "do not 〜 until …（…まで〜しない）の形を作る",
+      "translation": "しかし、売上はバレンタインデー当日までピークに達しない。"
+    },
+    {
+      "source": "大工大2025一般 前期A2日目 英語 問30",
+      "type": "不要語",
+      "words": [
+        "a resource",
+        "does not",
+        "to be",
+        "appears",
+        "it also"
+      ],
+      "answer": "it also appears to be a resource for forgetful lovers",
+      "unused": "does not",
+      "hint": "appear to be 〜（〜のようだ）の形を作る",
+      "translation": "それは忘れっぽい恋人たちにとっても頼りになるようだ"
+    },
+    {
+      "source": "大工大2025一般 前期A2日目 英語 問31",
+      "type": "不要語",
+      "words": [
+        "when",
+        "telling people",
+        "to",
+        "buy",
+        "it comes"
+      ],
+      "answer": "Don't put things off when it comes to telling people you love them.",
+      "unused": "buy",
+      "hint": "when it comes to 〜（〜のこととなると）の決まり文句を使う",
+      "translation": "愛する人に気持ちを伝えることを先延ばしにするな。"
+    },
+    {
+      "source": "大工大2025一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "projected",
+        "reach",
+        "is",
+        "to",
+        "service"
+      ],
+      "answer": "the service robot market is projected to reach $74 billion by 2026",
+      "unused": "service",
+      "hint": "be projected to do（〜すると予測されている）の形を作る",
+      "translation": "サービスロボット市場は2026年までに740億ドルに達すると予測されている"
+    },
+    {
+      "source": "大工大2025一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "into",
+        "venturing",
+        "by",
+        "medical robotics",
+        "is"
+      ],
+      "answer": "Samsung Electronics is venturing into medical robotics",
+      "unused": "by",
+      "hint": "venture into 〜（〜に進出する）の塊を作る",
+      "translation": "サムスン電子は医療ロボット分野に進出している"
+    },
+    {
+      "source": "大工大2025一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "widespread",
+        "automation",
+        "more",
+        "out",
+        "becomes"
+      ],
+      "answer": "as automation becomes more widespread",
+      "unused": "out",
+      "hint": "as（〜につれて）の後ろは「主語＋動詞＋比較級」の順に並べる",
+      "translation": "自動化がより広まるにつれて"
+    },
+    {
+      "source": "大工大2025一般 後期D日程 英語 問26・27",
+      "type": "並べ替え",
+      "words": [
+        "the book",
+        "buy",
+        "it",
+        "to",
+        "2,000 yen",
+        "costs"
+      ],
+      "answer": "It costs 2,000 yen to buy the book.",
+      "unused": null,
+      "hint": "It costs 〜 to do（〜するのに…かかる）の形で、主語は it にする",
+      "translation": "その本を買うのに2,000円かかる。"
+    },
+    {
+      "source": "大工大2025一般 後期D日程 英語 問28・29",
+      "type": "並べ替え",
+      "words": [
+        "place",
+        "what",
+        "the next meeting",
+        "will",
+        "take",
+        "day"
+      ],
+      "answer": "On what day will the next meeting take place?",
+      "unused": null,
+      "hint": "take place（開催される）の熟語と、疑問文の will＋主語の語順を使う",
+      "translation": "次のミーティングは何曜日に開催されますか？"
+    },
+    {
+      "source": "大工大2025一般 後期D日程 英語 問30・31",
+      "type": "並べ替え",
+      "words": [
+        "doctors",
+        "whom",
+        "excellent",
+        "are",
+        "of",
+        "both"
+      ],
+      "answer": "I saw Dr. Brown and Dr. White, both of whom are excellent doctors.",
+      "unused": null,
+      "hint": "both of whom（そのどちらもが）の形を先に固める",
+      "translation": "私はブラウン先生とホワイト先生に診てもらったが、どちらも優秀な医師である。"
+    },
+    {
+      "source": "大工大2025一般 後期D日程 英語 問32・33",
+      "type": "並べ替え",
+      "words": [
+        "it",
+        "its beautiful view",
+        "is suffering",
+        "famous",
+        "is",
+        "for"
+      ],
+      "answer": "While the town is famous for its beautiful view, it is suffering from a population decline.",
+      "unused": null,
+      "hint": "be famous for 〜 と suffer from 〜 の2つの熟語を軸に並べる",
+      "translation": "その町は美しい景色で有名である一方、人口の減少に苦しんでいる。"
+    },
+    {
+      "source": "大工大2024一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "benefit",
+        "walking",
+        "merit",
+        "by",
+        "may substantially"
+      ],
+      "answer": "The findings suggest that people may substantially benefit by walking just a couple of days a week when they have enough time and energy.",
+      "unused": "merit",
+      "hint": "benefit by 〜ing（〜することで恩恵を受ける）の形を作る",
+      "translation": "その調査結果は、時間と体力に余裕のあるときに週に数日歩くだけで、人々は大きな恩恵を受けられることを示している。"
+    },
+    {
+      "source": "大工大2024一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "people",
+        "steps",
+        "the number of",
+        "walk",
+        "who"
+      ],
+      "answer": "the relationship between the number of steps people walk and their health",
+      "unused": "who",
+      "hint": "between A and B の A と B の範囲を正しく取る",
+      "translation": "人々が歩く歩数と健康との関係"
+    },
+    {
+      "source": "大工大2024一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "ways",
+        "effective",
+        "more",
+        "decreasing",
+        "to improve"
+      ],
+      "answer": "even more effective ways to improve people's health",
+      "unused": "decreasing",
+      "hint": "more effective（より効果的な）という比較の形から組み立てる",
+      "translation": "人々の健康を改善する、さらに効果的な方法"
+    },
+    {
+      "source": "大工大2024一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "French and Dutch",
+        "the EU",
+        "with",
+        "equal status",
+        "having"
+      ],
+      "answer": "Officially Brussels is bilingual, with French and Dutch having equal status.",
+      "unused": "the EU",
+      "hint": "with＋目的語＋〜ing（付帯状況）の形を組み立てる",
+      "translation": "公式にはブリュッセルは二言語併用で、フランス語とオランダ語が対等の地位をもっている。"
+    },
+    {
+      "source": "大工大2024一般 前期A2日目 英語 問30",
+      "type": "不要語",
+      "words": [
+        "so many",
+        "regarding",
+        "that",
+        "making",
+        "important decisions"
+      ],
+      "answer": "the belief that so many important decisions regarding the EU are taken there",
+      "unused": "making",
+      "hint": "空所の後ろの the EU につながる regarding まで含めて並べる",
+      "translation": "EUに関する多くの重要な決定がそこでなされるという考え"
+    },
+    {
+      "source": "大工大2024一般 前期A2日目 英語 問31",
+      "type": "不要語",
+      "words": [
+        "as if",
+        "though",
+        "has",
+        "brought",
+        "the presence of the EU"
+      ],
+      "answer": "Though the presence of the EU has brought prestige and business to the city, it has also put a squeeze on land and accommodation, making Brussels a more expensive place in which to live.",
+      "unused": "as if",
+      "hint": "接続詞が2つあるときは、意味が合わない方が不要語になる",
+      "translation": "EUの存在が市に威信とビジネスをもたらしたとはいえ、土地や住宅を圧迫し、ブリュッセルを住むのに費用のかかる場所にもしてきた。"
+    },
+    {
+      "source": "大工大2024一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "time",
+        "of",
+        "period",
+        "shorter",
+        "temporary"
+      ],
+      "answer": "complete them all in a shorter period of time",
+      "unused": "temporary",
+      "hint": "a shorter period of time（より短い期間）のまとまりを作る",
+      "translation": "それら全部をより短い時間で終える"
+    },
+    {
+      "source": "大工大2024一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "one",
+        "to take",
+        "for",
+        "working",
+        "on"
+      ],
+      "answer": "they may quickly switch between these tasks, working on one for a few minutes",
+      "unused": "to take",
+      "hint": "working on one for 〜 minutes（1つに数分間取り組む）の流れを作る",
+      "translation": "彼らはこれらの作業をすばやく切り替えながら、1つの作業を数分間やるかもしれない"
+    },
+    {
+      "source": "大工大2024一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "you",
+        "can",
+        "that",
+        "so",
+        "to"
+      ],
+      "answer": "focus on one at a time so that you can avoid dividing your attention",
+      "unused": "to",
+      "hint": "so that you can 〜（〜できるように）の構文を丸ごと組み立てる",
+      "translation": "注意が散らないように、1度に1つに集中する"
+    },
+    {
+      "source": "大工大2024一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "making",
+        "out",
+        "carried",
+        "a Tokyo-based consulting firm",
+        "by"
+      ],
+      "answer": "carried out by a Tokyo-based consulting firm",
+      "unused": "making",
+      "hint": "carry out（実施する）＋ by（〜によって）の受動態を作る",
+      "translation": "東京のコンサルティング会社によって実施された"
+    },
+    {
+      "source": "大工大2024一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "high",
+        "those",
+        "among",
+        "there",
+        "was extremely"
+      ],
+      "answer": "\"to cut down on food expenses\" was extremely high among those in Japan",
+      "unused": "there",
+      "hint": "引用された回答そのものが主語になっている文だと見抜く",
+      "translation": "「食費を切り詰めるため」という回答は、日本の回答者の中で非常に多かった"
+    },
+    {
+      "source": "大工大2024一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "than",
+        "more",
+        "as",
+        "twice",
+        "so"
+      ],
+      "answer": "more than twice as many respondents",
+      "unused": "so",
+      "hint": "more than twice as many 〜（2倍を超える数の〜）の型を使う",
+      "translation": "2倍を超える数の回答者"
+    }
+  ]
+}

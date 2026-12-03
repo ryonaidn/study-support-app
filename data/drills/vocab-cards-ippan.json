@@ -1,0 +1,683 @@
+{
+ "cards": [
+  {
+   "en": "brick-and-mortar",
+   "example": "Brick-and-mortar stores are facing tough competition from online shops.（実店舗はオンラインショップとの厳しい競争に直面している）",
+   "ja": "実店舗の（ネット販売でない）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "enhance",
+   "example": "Regular exercise can enhance your memory.（定期的な運動は記憶力を高める）",
+   "ja": "向上させる、高める",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "predominantly",
+   "example": "The audience was predominantly made up of high school students.（観客は主に高校生で構成されていた）",
+   "ja": "主に、大部分は",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "rarely",
+   "example": "He rarely eats out because he likes cooking at home.（彼は家で料理するのが好きなので、めったに外食しない）",
+   "ja": "めったに〜ない",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "ensure",
+   "example": "Please ensure that all the doors are locked before you leave.（出かける前に、すべてのドアに鍵がかかっているか確認してください）",
+   "ja": "確実にする、保証する",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "soundproofed",
+   "example": "The music room is soundproofed, so we can practice at night.（音楽室は防音なので、夜でも練習できる）",
+   "ja": "防音の",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "full-fledged",
+   "example": "After three years of training, she became a full-fledged nurse.（3年の訓練ののち、彼女は一人前の看護師になった）",
+   "ja": "一人前の、本格的な",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "chances",
+   "example": "The chances of rain tomorrow are quite high.（明日雨が降る確率はかなり高い）",
+   "ja": "確率、見込み",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "contain",
+   "example": "This juice contains no sugar.（このジュースには砂糖が含まれていない）",
+   "ja": "含む、入っている",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "indefinite",
+   "example": "The meeting was postponed for an indefinite period.（会議は期限不定の延期となった）",
+   "ja": "期限不定の、はっきりしない",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "entertain",
+   "example": "He entertained the guests with funny stories.（彼は面白い話で客をもてなした）",
+   "ja": "（客を）もてなす、楽しませる",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "favorable",
+   "example": "The new plan received a favorable response from the public.（新しい計画は人々から好意的な反応を受けた）",
+   "ja": "好意的な、有利な",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "appeal",
+   "example": "This movie appeals to people of all ages.（この映画はあらゆる年齢の人の心に訴える）",
+   "ja": "（心に）訴える、魅力",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "successor",
+   "example": "The company is looking for a successor to the current president.（その会社は現社長の後継者を探している）",
+   "ja": "後継者",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "promote",
+   "example": "The city is promoting the use of bicycles.（市は自転車の利用を推進している）",
+   "ja": "推進する、奨励する",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "audience",
+   "example": "The audience stood up and applauded at the end of the concert.（観客はコンサートの終わりに立ち上がって拍手した）",
+   "ja": "観客、聴衆",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "vie",
+   "example": "Many athletes vie for a gold medal at the Olympics.（多くの選手がオリンピックで金メダルを競い合う）",
+   "ja": "競う",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "unlike",
+   "example": "Unlike his brother, Ken is very shy.（兄と違って、ケンはとても内気だ）",
+   "ja": "〜と違って",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "introductory",
+   "example": "This is an introductory course for beginners.（これは初心者向けの入門コースです）",
+   "ja": "入門の、初歩の",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "significant",
+   "example": "There has been a significant increase in the number of tourists.（観光客の数がかなり増えた）",
+   "ja": "かなりの、重要な",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "traits",
+   "example": "Patience is one of the traits of a good teacher.（忍耐強さは良い教師の特徴の一つだ）",
+   "ja": "特徴、特性",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "cancer screening",
+   "example": "Regular cancer screening can save many lives.（定期的ながん検診は多くの命を救える）",
+   "ja": "がん検診",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "complex",
+   "example": "A new sports complex will open near the station next year.（来年、駅の近くに新しいスポーツ複合施設がオープンする）",
+   "ja": "複合施設（名詞）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "following",
+   "example": "Following the speech, there was a question-and-answer session.（スピーチの後に、質疑応答の時間があった）",
+   "ja": "〜の後に（前置詞）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "aged",
+   "example": "The program is for children aged ten and over.（このプログラムは10歳以上の子ども向けです）",
+   "ja": "〜歳の",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "head out",
+   "example": "We headed out early in the morning to avoid traffic.（渋滞を避けるため、私たちは朝早く出発した）",
+   "ja": "出発する",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be nestled in ~",
+   "example": "The small village is nestled in the mountains.（その小さな村は山あいにひっそりと位置している）",
+   "ja": "〜に（ひっそりと）位置する",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "in person",
+   "example": "I'd like to thank her in person.（直接会って彼女にお礼を言いたい）",
+   "ja": "直接、対面で",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "make the most of ~",
+   "example": "Make the most of your time in high school.（高校時代の時間を最大限に生かしなさい）",
+   "ja": "〜を最大限に生かす",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "towards the end",
+   "example": "Towards the end of the movie, I almost cried.（映画の終わり頃、私は泣きそうになった）",
+   "ja": "終わり頃に",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "reach an agreement",
+   "example": "After a long discussion, they finally reached an agreement.（長い話し合いののち、彼らはついに合意に達した）",
+   "ja": "合意に達する",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "for a living",
+   "example": "My uncle drives a taxi for a living.（私のおじは生計を立てるためにタクシーの運転手をしている）",
+   "ja": "生計を立てるために",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "win the hearts of ~",
+   "example": "The young singer won the hearts of the audience.（その若い歌手は観客の心をつかんだ）",
+   "ja": "〜の心をつかむ",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "for fear that ~",
+   "example": "She spoke quietly for fear that she might wake the baby.（赤ちゃんを起こすといけないので、彼女は静かに話した）",
+   "ja": "〜するといけないので",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "have to do with ~",
+   "example": "His illness has to do with lack of sleep.（彼の病気は睡眠不足と関係がある）",
+   "ja": "〜と関係がある",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "choose from among",
+   "example": "You can choose from among ten different colors.（10色の中から選べます）",
+   "ja": "〜の中から選ぶ",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "by means of ~",
+   "example": "The message was sent by means of a drone.（そのメッセージはドローンという手段で送られた）",
+   "ja": "〜という手段で",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "along with ~",
+   "example": "Along with his friends, he joined the volunteer group.（友達と一緒に、彼はボランティア団体に参加した）",
+   "ja": "〜と一緒に",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be commissioned to do",
+   "example": "The artist was commissioned to paint a picture for the city hall.（その画家は市役所のために絵を描くよう依頼された）",
+   "ja": "〜するよう依頼される",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "by hand",
+   "example": "This bag was made by hand.（このバッグは手作業で作られた）",
+   "ja": "手作業で",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "insist on ~",
+   "example": "He insisted on paying for dinner.（彼は夕食代を払うと言い張った）",
+   "ja": "〜を主張する、〜と言い張る",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "carry out",
+   "example": "The police carried out a careful investigation.（警察は慎重な捜査を実施した）",
+   "ja": "実施する、実行する",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "keep ~ in mind",
+   "example": "Keep in mind that the train leaves at seven.（電車は7時に出ることを覚えておいて）",
+   "ja": "〜を覚えておく",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be caught up in ~",
+   "example": "I was so caught up in the novel that I missed my station.（小説に没頭しすぎて、駅を乗り過ごした）",
+   "ja": "〜に没頭する、巻き込まれる",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in full swing",
+   "example": "The festival is now in full swing.（祭りは今まさに真っ最中だ）",
+   "ja": "真っ最中、最盛期で",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "can't afford to do",
+   "example": "We can't afford to buy a new car this year.（今年は新車を買う余裕がない）",
+   "ja": "〜する余裕がない",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "in contrast to ~",
+   "example": "In contrast to yesterday, today is sunny and warm.（昨日とは対照的に、今日は晴れて暖かい）",
+   "ja": "〜とは対照的に",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "take into consideration",
+   "example": "We must take his health into consideration.（彼の健康を考慮に入れなければならない）",
+   "ja": "考慮に入れる",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be used to doing",
+   "example": "She is used to getting up early.（彼女は早起きに慣れている）",
+   "ja": "〜に慣れている",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "as soon as ~",
+   "example": "Call me as soon as you arrive at the station.（駅に着いたらすぐに電話して）",
+   "ja": "〜するとすぐに",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be prohibited from doing",
+   "example": "Students are prohibited from using smartphones in class.（生徒は授業中にスマホを使うことを禁止されている）",
+   "ja": "〜することを禁止されている",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "need doing",
+   "example": "The windows need cleaning.（窓は掃除される必要がある）",
+   "ja": "〜される必要がある",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "had better not do",
+   "example": "You had better not stay up late before the exam.（試験前は夜更かししないほうがよい）",
+   "ja": "〜しないほうがよい",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "get someone to do",
+   "example": "I got my brother to fix my bicycle.（兄に自転車を直してもらった）",
+   "ja": "人に〜してもらう",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "leave behind",
+   "example": "Don't leave your umbrella behind on the train.（電車に傘を置き忘れないで）",
+   "ja": "置いていく、置き忘れる",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "hardly ~ when ...",
+   "example": "Hardly had I sat down when the phone rang.（座るか座らないかのうちに電話が鳴った）",
+   "ja": "〜するかしないかのうちに…",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "rather than ~",
+   "example": "He decided to stay home rather than go out.（彼は出かけるのではなく、家にいることにした）",
+   "ja": "〜ではなく",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "maintain one's ties with ~",
+   "example": "She maintains her ties with her hometown.（彼女は故郷とのつながりを保っている）",
+   "ja": "〜とのつながりを保つ",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be projected to do",
+   "example": "The population is projected to decrease in the future.（人口は将来減少すると予測されている）",
+   "ja": "〜すると予測される",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "venture into ~",
+   "example": "The company ventured into the Asian market.（その会社はアジア市場に進出した）",
+   "ja": "〜に進出する、思い切って入る",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "vicious cycle",
+   "example": "Lack of sleep leads to poor performance, creating a vicious cycle.（睡眠不足は成績低下を招き、悪循環を生む）",
+   "ja": "悪循環",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "come down",
+   "example": "The cat came down from the tree.（猫が木から降りてきた）",
+   "ja": "降りる、下りる",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "focus on ~",
+   "example": "You should focus on your studies now.（今は勉強に集中すべきだ）",
+   "ja": "〜に集中する",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "fruits of one's labor",
+   "example": "She finally enjoyed the fruits of her labor.（彼女はついに努力の成果を味わった）",
+   "ja": "努力の成果",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "provide A with B",
+   "example": "The school provides students with free textbooks.（学校は生徒に無料の教科書を提供している）",
+   "ja": "AにBを提供する",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be filled with ~",
+   "example": "The room was filled with the smell of coffee.（部屋はコーヒーの香りでいっぱいだった）",
+   "ja": "〜でいっぱいだ",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "from scratch",
+   "example": "She made the cake from scratch.（彼女はケーキを最初から手作りした）",
+   "ja": "最初から、ゼロから",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take place",
+   "example": "The meeting will take place tomorrow morning.（会議は明日午前中に行われる）",
+   "ja": "開催される、行われる",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "suffer from ~",
+   "example": "Many people suffer from hay fever in spring.（多くの人が春に花粉症に苦しむ）",
+   "ja": "〜に苦しむ、〜を患う",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "check out",
+   "example": "Let me check out the train schedule.（電車の時刻表を調べてみます）",
+   "ja": "調べる、確認する",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "carry on",
+   "example": "They carried on talking until midnight.（彼らは真夜中まで話し続けた）",
+   "ja": "続ける",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "get along with ~",
+   "example": "I get along well with my classmates.（私はクラスメートと仲良くやっている）",
+   "ja": "〜と仲良くやっていく",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be about to do",
+   "example": "The train is about to leave.（電車がまさに出発しようとしている）",
+   "ja": "まさに〜しようとしている",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "If it were not for ~",
+   "example": "If it were not for your help, I would have failed.（あなたの助けがなければ、私は失敗していたでしょう）",
+   "ja": "もし〜がなければ",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "go well",
+   "example": "I hope everything goes well with your interview.（面接がうまくいくといいですね）",
+   "ja": "うまくいく",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "no such thing as ~",
+   "example": "There is no such thing as a free lunch.（ただの昼食など存在しない）",
+   "ja": "〜など存在しない",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "remind A of B",
+   "example": "This song reminds me of my school days.（この曲を聞くと学生時代を思い出す）",
+   "ja": "AにBを思い出させる",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "used to do",
+   "example": "He used to live in Osaka.（彼は以前大阪に住んでいた）",
+   "ja": "以前は〜だった",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "be worth doing",
+   "example": "This museum is worth visiting.（この博物館は訪れる価値がある）",
+   "ja": "〜する価値がある",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "be derived from ~",
+   "example": "This custom is derived from an old tradition.（この習慣は古い伝統に由来する）",
+   "ja": "〜に由来する",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "whether A or B",
+   "example": "Whether you win or lose, enjoy the game.（勝っても負けても、試合を楽しもう）",
+   "ja": "AであろうとBであろうと",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be home to ~",
+   "example": "This island is home to many rare birds.（この島は多くの珍しい鳥の生息地だ）",
+   "ja": "〜の生息地・本拠地である",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be aware of ~",
+   "example": "Are you aware of the risks?（その危険性に気づいていますか）",
+   "ja": "〜に気づいている、知っている",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "by no means",
+   "example": "This is by no means an easy task.（これは決して簡単な仕事ではない）",
+   "ja": "決して〜ない",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "make an effort",
+   "example": "He made an effort to arrive on time.（彼は時間通りに着くよう努力した）",
+   "ja": "努力する",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "play a role",
+   "example": "Teachers play an important role in society.（教師は社会で重要な役割を果たす）",
+   "ja": "役割を果たす",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take part in ~",
+   "example": "Over 200 students took part in the contest.（200人以上の生徒がコンテストに参加した）",
+   "ja": "〜に参加する",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "exposure to ~",
+   "example": "Exposure to English every day helps you improve.（毎日英語に触れることが上達の助けになる）",
+   "ja": "〜に触れること、さらされること",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "a sense of ~",
+   "example": "She felt a sense of relief after the exam.（試験の後、彼女は安堵感を覚えた）",
+   "ja": "〜の感覚",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be caught in ~",
+   "example": "We were caught in a sudden shower on our way home.（帰り道、突然の雨にあった）",
+   "ja": "（雨などに）あう、巻き込まれる",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "give up",
+   "example": "Don't give up until the very end.（最後まであきらめないで）",
+   "ja": "あきらめる、やめる",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "benefit from ~",
+   "example": "Students can benefit from this new system.（生徒はこの新しい制度の恩恵を受けられる）",
+   "ja": "〜の恩恵を受ける",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be afraid of ~",
+   "example": "She is afraid of making mistakes.（彼女は間違えることを恐れている）",
+   "ja": "〜を心配する、恐れる",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "less fortunate",
+   "example": "We should help those who are less fortunate.（恵まれない人々を助けるべきだ）",
+   "ja": "恵まれない",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "I'm the worst at ~",
+   "example": "I'm the worst at remembering names.（人の名前を覚えるのが一番苦手なんです）",
+   "ja": "〜が一番下手です",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "I feel the same",
+   "example": "I feel the same. Let's take a short break.（私も同じ気持ち。少し休もう）",
+   "ja": "私も同じ気持ちです",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "I doubt that ~",
+   "example": "I doubt that he will come on time.（彼が時間通りに来るとは思えない）",
+   "ja": "〜かどうか疑わしい、〜とは思えない",
+   "tag": "会話表現",
+   "uni": "common"
+  }
+ ]
+}

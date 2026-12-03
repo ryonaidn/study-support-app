@@ -1,0 +1,364 @@
+{
+ "items": [
+  {
+   "topic": "時制",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I ( ) my homework yet.",
+   "choices": [
+    "don't finish",
+    "didn't finish",
+    "haven't finished",
+    "not finish"
+   ],
+   "answer": "haven't finished",
+   "explanation": "yet（まだ） は現在完了と一緒に使う合図の語。have/has ＋ 過去分詞 の形にするのが現在完了の基本です。"
+  },
+  {
+   "topic": "時制",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She ( ) to school yesterday.",
+   "choices": [
+    "go",
+    "goes",
+    "went",
+    "gone"
+   ],
+   "answer": "went",
+   "explanation": "yesterday（昨日） は過去の合図。go の過去形は went です。不規則変化は頻出語から確実に覚えましょう。"
+  },
+  {
+   "topic": "時制",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Look! It ( ) raining now.",
+   "choices": [
+    "is",
+    "was",
+    "will",
+    "has"
+   ],
+   "answer": "is",
+   "explanation": "Look! と now は「今まさに」の合図。現在進行形 be ＋ 〜ing の形にします。is raining が正解です。"
+  },
+  {
+   "topic": "時制",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I ( ) visit my grandfather tomorrow.",
+   "choices": [
+    "am",
+    "will",
+    "did",
+    "have"
+   ],
+   "answer": "will",
+   "explanation": "tomorrow（明日） は未来の合図。will ＋ 動詞の原形 で未来を表します。"
+  },
+  {
+   "topic": "受動態",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 This temple ( ) built in 1600.",
+   "choices": [
+    "is",
+    "was",
+    "has",
+    "did"
+   ],
+   "answer": "was",
+   "explanation": "in 1600 は過去の時点。建物は「建てられる」側なので、受動態 was ＋ 過去分詞 built の形にします。"
+  },
+  {
+   "topic": "受動態",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 English ( ) spoken in many countries.",
+   "choices": [
+    "is",
+    "are",
+    "speaks",
+    "speaking"
+   ],
+   "answer": "is",
+   "explanation": "言語は「話される」側。主語 English は単数扱いなので is spoken です。受動態は be ＋ 過去分詞 が基本形。"
+  },
+  {
+   "topic": "受動態",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 The room ( ) cleaned every day.",
+   "choices": [
+    "cleans",
+    "is",
+    "cleaned",
+    "cleaning"
+   ],
+   "answer": "is",
+   "explanation": "every day は習慣の文。部屋は「掃除される」側なので is cleaned の受動態にします。"
+  },
+  {
+   "topic": "助動詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 You ( ) stop at a red light. It's the rule.",
+   "choices": [
+    "must",
+    "may",
+    "can",
+    "will"
+   ],
+   "answer": "must",
+   "explanation": "「〜しなければならない」は must。ルールの文では義務の must が基本です。may は許可、can は可能を表します。"
+  },
+  {
+   "topic": "助動詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) you help me with this bag?",
+   "choices": [
+    "Must",
+    "Could",
+    "Should",
+    "Might"
+   ],
+   "answer": "Could",
+   "explanation": "依頼の丁寧な言い方は Could you 〜? 。Could は can の過去形ですが、ここでは丁寧さのために使います。"
+  },
+  {
+   "topic": "助動詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He ( ) swim very fast when he was five.",
+   "choices": [
+    "can",
+    "could",
+    "must",
+    "will"
+   ],
+   "answer": "could",
+   "explanation": "when he was five（5歳のとき） は過去の話。過去の「できた」は could を使います。"
+  },
+  {
+   "topic": "比較",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 This book is ( ) than that one.",
+   "choices": [
+    "interesting",
+    "more interesting",
+    "most interesting",
+    "interestinger"
+   ],
+   "answer": "more interesting",
+   "explanation": "than があるので比較級。interesting のような長い形容詞は more ＋ 原形 で比較級を作ります。"
+  },
+  {
+   "topic": "比較",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Mt. Fuji is the ( ) mountain in Japan.",
+   "choices": [
+    "high",
+    "higher",
+    "highest",
+    "more high"
+   ],
+   "answer": "highest",
+   "explanation": "the ＋ 最上級 が基本の形。in Japan という範囲の中で一番、という意味になります。"
+  },
+  {
+   "topic": "比較",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 My bag is ( ) heavy as yours.",
+   "choices": [
+    "as",
+    "so",
+    "than",
+    "more"
+   ],
+   "answer": "as",
+   "explanation": "「〜と同じくらい」は as ＋ 形容詞の原形 ＋ as の形。as heavy as で「同じくらい重い」です。"
+  },
+  {
+   "topic": "不定詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I went to the library ( ) study English.",
+   "choices": [
+    "to",
+    "for",
+    "at",
+    "of"
+   ],
+   "answer": "to",
+   "explanation": "「〜するために」は to ＋ 動詞の原形（不定詞の副詞的用法）。目的を表す基本表現です。"
+  },
+  {
+   "topic": "不定詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She wants ( ) a doctor in the future.",
+   "choices": [
+    "become",
+    "to become",
+    "becoming",
+    "became"
+   ],
+   "answer": "to become",
+   "explanation": "want to ＋ 動詞の原形 が基本の形。want の後ろは不定詞が続きます。"
+  },
+  {
+   "topic": "動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He enjoys ( ) soccer after school.",
+   "choices": [
+    "play",
+    "to play",
+    "playing",
+    "played"
+   ],
+   "answer": "playing",
+   "explanation": "enjoy の後ろは動名詞（〜ing）だけが続く、と決まっている動詞です。enjoy 〜ing は丸ごと覚えましょう。"
+  },
+  {
+   "topic": "動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) in the morning is good for your health.",
+   "choices": [
+    "Walk",
+    "Walks",
+    "Walking",
+    "Walked"
+   ],
+   "answer": "Walking",
+   "explanation": "文の主語の位置に動詞を置くときは、動名詞（〜ing）か不定詞にします。ここでは Walking が主語です。"
+  },
+  {
+   "topic": "関係詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 The boy ( ) is running over there is my brother.",
+   "choices": [
+    "who",
+    "which",
+    "what",
+    "whose"
+   ],
+   "answer": "who",
+   "explanation": "先行詞が人（the boy）で、主格の関係代名詞は who。後ろに動詞 is が続く形を確認しましょう。"
+  },
+  {
+   "topic": "関係詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 This is the book ( ) I bought yesterday.",
+   "choices": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": "which",
+   "explanation": "先行詞は物（the book）で、目的格なので which（that でも可）。後ろは I bought と主語＋動詞が続く形です。"
+  },
+  {
+   "topic": "関係詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I have a friend ( ) father is a doctor.",
+   "choices": [
+    "who",
+    "which",
+    "whose",
+    "that"
+   ],
+   "answer": "whose",
+   "explanation": "「〜の」を表す所有格の関係代名詞は whose。whose father で「その父は」という意味になります。"
+  },
+  {
+   "topic": "仮定法",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 If I ( ) rich, I would travel around the world.",
+   "choices": [
+    "am",
+    "was",
+    "were",
+    "will be"
+   ],
+   "answer": "were",
+   "explanation": "仮定法過去では、主語が I でも be 動詞は were を使うのが基本ルール。would とセットで「もし〜なら」と現実と反対の仮定を表します。"
+  },
+  {
+   "topic": "仮定法",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 If it ( ) sunny tomorrow, we will go on a picnic.",
+   "choices": [
+    "is",
+    "was",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "tomorrow の話で will と組み合わせるのは、現実にありうる条件（直説法）。仮定法と混同しないことがポイントです。"
+  },
+  {
+   "topic": "代名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 This is my pen. That is ( ).",
+   "choices": [
+    "you",
+    "your",
+    "yours",
+    "yourself"
+   ],
+   "answer": "yours",
+   "explanation": "「あなたのもの」は yours（所有代名詞）。my の所有代名詞 mine と同じ働きで、後ろに名詞は続きません。"
+  },
+  {
+   "topic": "代名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Tom and I are friends. ( ) often play together.",
+   "choices": [
+    "They",
+    "We",
+    "Us",
+    "Our"
+   ],
+   "answer": "We",
+   "explanation": "Tom と I を合わせると「私たち」なので、主格は We。Us は目的格、Our は所有格です。"
+  },
+  {
+   "topic": "前置詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 The meeting starts ( ) nine o'clock.",
+   "choices": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "at",
+   "explanation": "時刻の前は at が基本。on は日付・曜日、in は月・年・季節の前に使います。"
+  },
+  {
+   "topic": "前置詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 My birthday is ( ) May 5th.",
+   "choices": [
+    "in",
+    "on",
+    "at",
+    "of"
+   ],
+   "answer": "on",
+   "explanation": "日付（何月何日）の前は on。May だけなら in ですが、日まで言うときは on になります。"
+  },
+  {
+   "topic": "前置詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He is good ( ) playing the piano.",
+   "choices": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": "at",
+   "explanation": "be good at 〜 で「〜が得意」。反対の be poor at（苦手）とセットで覚える基本表現です。"
+  },
+  {
+   "topic": "接続詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I stayed home ( ) I was sick.",
+   "choices": [
+    "because",
+    "but",
+    "or",
+    "so"
+   ],
+   "answer": "because",
+   "explanation": "「病気だったから」が理由。前の文（家にいた）の理由を述べるので because が適切です。so は結果を導きます。"
+  },
+  {
+   "topic": "接続詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) it was raining, we played the game.",
+   "choices": [
+    "Although",
+    "Because",
+    "So",
+    "And"
+   ],
+   "answer": "Although",
+   "explanation": "「雨だったのに試合をした」は逆接の関係。Although（〜だけれども）が基本の接続詞です。"
+  },
+  {
+   "topic": "接続詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Please call me ( ) you arrive at the station.",
+   "choices": [
+    "when",
+    "if",
+    "while",
+    "during"
+   ],
+   "answer": "when",
+   "explanation": "「着いたら電話して」は時を表す when。during は前置詞で、後ろに動詞の文は続きません。"
+  }
+ ]
+}

@@ -1,0 +1,1502 @@
+{
+  "drills": [
+    {
+      "source": "大工大2017公募 英語 問28",
+      "type": "並べ替え",
+      "words": [
+        "dressed when",
+        "the way",
+        "he played",
+        "Cash often"
+      ],
+      "answer": "The eight-legged creature is all black, the way Cash often dressed when he played his guitar and sang songs.",
+      "unused": null,
+      "hint": "the way（〜する様子）の後ろに「主語＋often＋動詞」を続け、dressed when he played の流れを作る",
+      "translation": "その8本脚の生き物は真っ黒で、キャッシュがギターを弾いて歌を歌うときによくしていた服装のようである。"
+    },
+    {
+      "source": "大工大2017公募 英語 問29",
+      "type": "並べ替え",
+      "words": [
+        "of 14",
+        "the tarantula",
+        "which identified",
+        "as one"
+      ],
+      "answer": "\"I'm a huge Johnny Cash fan,\" said Chris Hamilton, lead author of the study in the journal ZooKeys, which identified the tarantula as one of 14 new spider species discovered in the Southwest.",
+      "unused": null,
+      "hint": "identify A as B（AをBだと特定する）の形で、which identified の後ろに目的語を置く",
+      "translation": "「私はジョニー・キャッシュの大ファンだ」と、学術誌ZooKeysに掲載された研究の筆頭著者クリス・ハミルトンは言った。その研究では、そのタランチュラを南西部で発見された14種の新種のクモのうちの1種と特定した。"
+    },
+    {
+      "source": "大工大2017公募 英語 問30",
+      "type": "並べ替え",
+      "words": [
+        "considered as",
+        "but had",
+        "another species",
+        "long been"
+      ],
+      "answer": "They found that the Johnny Cash spider was widespread but had long been considered as another species.",
+      "unused": null,
+      "hint": "had long been considered as 〜（長らく〜とみなされてきた）の完了形・受動態の語順を作る",
+      "translation": "彼らは、ジョニー・キャッシュ・スパイダーが広く分布しているが、長らく別の種とみなされてきたことを発見した。"
+    },
+    {
+      "source": "大工大2017公募 英語 問31",
+      "type": "並べ替え",
+      "words": [
+        "the location",
+        "spider in",
+        "of the",
+        "combined with"
+      ],
+      "answer": "Given the deep black color of the males, combined with the location of the spider in Folsom, California, the name popped into my head.",
+      "unused": null,
+      "hint": "combined with 〜（〜と相まって）の後ろに the location of the spider と続ける",
+      "translation": "オスの真っ黒な体色に加えて、そのクモがカリフォルニア州フォルサムに生息していることもあり、その名前が頭に浮かんだ。"
+    },
+    {
+      "source": "大工大2017一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "as",
+        "popular image",
+        "reverse",
+        "opposed to",
+        "their"
+      ],
+      "answer": "For instance, as opposed to their popular image, it is said that ninja did not traditionally rely just on weapons such as shuriken.",
+      "unused": "reverse",
+      "hint": "as opposed to 〜（〜とは対照的に）の決まり文句を固める。最後に残った語が不要語",
+      "translation": "例えば、一般的なイメージとは対照的に、忍者は伝統的に手裏剣のような武器だけに頼っていたわけではないと言われている。"
+    },
+    {
+      "source": "大工大2017一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "skillful",
+        "have",
+        "to be",
+        "trained",
+        "were"
+      ],
+      "answer": "In addition to their excellent physical prowess, they were trained to be skillful in the art of conversation and negotiation.",
+      "unused": "have",
+      "hint": "were trained to be 〜（〜になるよう訓練された）の受動態の形を作る",
+      "translation": "優れた身体能力に加えて、彼らは会話と交渉の技術に熟達するよう訓練されていた。"
+    },
+    {
+      "source": "大工大2017一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "much",
+        "learn",
+        "numerous",
+        "to",
+        "things"
+      ],
+      "answer": "Thus, modern people may have numerous things to learn from their skills and knowledge.",
+      "unused": "much",
+      "hint": "numerous things to learn（学ぶべき多くのこと）の形で、things の後ろに to learn を続ける",
+      "translation": "したがって、現代の人々は彼らの技術や知識から学ぶべきことが数多くあるかもしれない。"
+    },
+    {
+      "source": "大工大2017一般 前期A2日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "based",
+        "designed",
+        "on",
+        "are",
+        "by"
+      ],
+      "answer": "Originally, riders were expected not to walk or run on escalators, which are designed based on the assumption that people stand still and hold the handrails.",
+      "unused": "by",
+      "hint": "are designed based on 〜（〜に基づいて設計されている）の受動態の形を作る",
+      "translation": "もともと、利用者はエスカレーターの上を歩いたり走ったりしないことが想定されており、エスカレーターは人々がじっと立って手すりにつかまるという前提に基づいて設計されている。"
+    },
+    {
+      "source": "大工大2017一般 前期A2日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "back",
+        "to",
+        "dates",
+        "are",
+        "an escalator"
+      ],
+      "answer": "The practice of leaving one side open by keeping to either side of an escalator dates back to London during World War II.",
+      "unused": "are",
+      "hint": "date back to 〜（〜にさかのぼる）の熟語を、主語 The practice に対応する動詞 dates と結びつける",
+      "translation": "エスカレーターの片側を空けるためにどちらかの側に寄る習慣は、第二次世界大戦中のロンドンにさかのぼる。"
+    },
+    {
+      "source": "大工大2017一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "people",
+        "on",
+        "than",
+        "fewer",
+        "stand"
+      ],
+      "answer": "If fewer people stand on the very next step after the person ahead of them, safety will improve.",
+      "unused": "than",
+      "hint": "fewer people（より少ない人々）を主語にして、stand on 〜（〜の上に立つ）を続ける",
+      "translation": "もし、前の人のすぐ次の段に立つ人が少なければ、安全性は高まるだろう。"
+    },
+    {
+      "source": "大工大2017一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "have",
+        "started",
+        "to",
+        "being",
+        "believed"
+      ],
+      "answer": "The tradition is believed to have started in the Nara Period by upper-class people and then spread to all classes of society by the late Edo Period.",
+      "unused": "being",
+      "hint": "is believed to have started（〜し始めたと考えられている）で、完了不定詞 have＋過去分詞を使う",
+      "translation": "その伝統は奈良時代に上流階級の人々によって始められたと考えられており、その後、江戸時代後期までに社会のあらゆる階層に広まった。"
+    },
+    {
+      "source": "大工大2017一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "are",
+        "the people",
+        "contacting",
+        "charge",
+        "in"
+      ],
+      "answer": "by contacting the people in charge",
+      "unused": "are",
+      "hint": "the people in charge（担当者）の塊を作り、by contacting 〜（〜に連絡することによって）と続ける",
+      "translation": "担当者に連絡することによって（確認する）"
+    },
+    {
+      "source": "大工大2017一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "feel",
+        "making",
+        "to",
+        "other people",
+        "avoid"
+      ],
+      "answer": "avoid making other people feel uncomfortable",
+      "unused": "to",
+      "hint": "avoid 〜ing（〜するのを避ける）と make＋人＋feel（人に〜と感じさせる）を組み合わせる",
+      "translation": "他の人々を不快な気持ちにさせるのを避ける"
+    },
+    {
+      "source": "大工大2018公募 英語 問6",
+      "type": "並べ替え",
+      "words": [
+        "such",
+        "automatic",
+        "as",
+        "devices"
+      ],
+      "answer": "devices such as automatic emergency brakes",
+      "unused": null,
+      "hint": "such as 〜（〜のような）の塊を先に作り、その前に devices を置く",
+      "translation": "自動緊急ブレーキのような装置"
+    },
+    {
+      "source": "大工大2018公募 英語 問27",
+      "type": "並べ替え",
+      "words": [
+        "practice",
+        "without",
+        "users",
+        "allows",
+        "to"
+      ],
+      "answer": "allows users to practice without hesitation even at night",
+      "unused": null,
+      "hint": "allow＋目的語＋to do（〜が…できるようにする）の形を作る",
+      "translation": "夜でもためらうことなく練習できるようにする"
+    },
+    {
+      "source": "大工大2018一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "was",
+        "parts",
+        "the brain",
+        "which",
+        "of"
+      ],
+      "answer": "to determine which parts of the brain they were using",
+      "unused": "was",
+      "hint": "関係代名詞 which の後ろに parts of the brain（脳の部分）を続ける",
+      "translation": "彼らが脳のどの部分を使っていたのかを突き止めるため"
+    },
+    {
+      "source": "大工大2018一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "praised",
+        "what",
+        "were",
+        "they",
+        "being"
+      ],
+      "answer": "they were being praised",
+      "unused": "what",
+      "hint": "主語＋were being＋過去分詞で「〜されているところだ」の形を作る",
+      "translation": "彼らが褒められている（こと）"
+    },
+    {
+      "source": "大工大2018一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "socialized",
+        "with",
+        "humans",
+        "not",
+        "have"
+      ],
+      "answer": "have socialized with humans for thousands of years",
+      "unused": "not",
+      "hint": "have＋過去分詞（現在完了）と socialize with 〜（〜と付き合う）を組み合わせる",
+      "translation": "何千年もの間、人間と付き合ってきた"
+    },
+    {
+      "source": "大工大2018一般 前期A2日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "eat",
+        "not",
+        "remain",
+        "to",
+        "good"
+      ],
+      "answer": "food needs to remain good to eat throughout the voyage",
+      "unused": "not",
+      "hint": "remain（〜のままでいる）の後ろに good to eat（食べられる良い状態）を続ける",
+      "translation": "食べ物は航行の間ずっと、食べられる良い状態を保つ必要がある"
+    },
+    {
+      "source": "大工大2018一般 前期A2日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "storing",
+        "were",
+        "have",
+        "for",
+        "developed"
+      ],
+      "answer": "Later techniques were developed for storing food in sealed containers",
+      "unused": "have",
+      "hint": "were developed（開発された）の受動態に for storing（保存するために）を続ける",
+      "translation": "後になって、食べ物を密閉容器に保存するための技術が開発された"
+    },
+    {
+      "source": "大工大2018一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "weight and volume",
+        "when",
+        "traveling",
+        "that",
+        "on"
+      ],
+      "answer": "There are limitations on weight and volume when traveling in space",
+      "unused": "that",
+      "hint": "limitations on 〜（〜に関する制限）の形に when traveling をつなぐ",
+      "translation": "宇宙を旅行する際には、重量と容量に制限がある"
+    },
+    {
+      "source": "大工大2018一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "much",
+        "for",
+        "do",
+        "with",
+        "to"
+      ],
+      "answer": "much to do with",
+      "unused": "for",
+      "hint": "have much to do with 〜（〜と大いに関係がある）の熟語を丸ごと作る",
+      "translation": "（理由と）大いに関係がある"
+    },
+    {
+      "source": "大工大2018一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "them",
+        "which",
+        "feel",
+        "enjoys",
+        "makes"
+      ],
+      "answer": "which makes them feel comfortable",
+      "unused": "enjoys",
+      "hint": "make＋目的語＋動詞の原形（〜に…させる）で makes them feel の形を作る",
+      "translation": "それによって彼らが心地よく感じる"
+    },
+    {
+      "source": "大工大2018一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "fueled",
+        "is",
+        "the trend",
+        "being",
+        "has"
+      ],
+      "answer": "the trend is being fueled",
+      "unused": "has",
+      "hint": "主語＋is being＋過去分詞で「〜されているところだ」の形を作る",
+      "translation": "その傾向は加速されている"
+    },
+    {
+      "source": "大工大2018一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "where",
+        "friendly",
+        "are",
+        "who",
+        "people"
+      ],
+      "answer": "people who are friendly on a personal basis",
+      "unused": "where",
+      "hint": "people の後ろに関係代名詞 who の節を続ける",
+      "translation": "個人的に親しく付き合う人々は"
+    },
+    {
+      "source": "大工大2018一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "in",
+        "to",
+        "the Japanese",
+        "the way",
+        "from"
+      ],
+      "answer": "they are closer to the Japanese in the way they feel",
+      "unused": "from",
+      "hint": "closer to 〜（〜により近い）と in the way（〜の仕方において）を組み合わせる",
+      "translation": "彼らは感じ方の点で日本人により近い"
+    },
+    {
+      "source": "大工大2018一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "there",
+        "feeling",
+        "a",
+        "gives",
+        "it"
+      ],
+      "answer": "it gives a feeling that is too formal",
+      "unused": "there",
+      "hint": "主語 it の後ろに gives a feeling（印象を与える）の塊を置く",
+      "translation": "それはあまりに格式ばった印象を与える"
+    },
+    {
+      "source": "大工大2019公募 英語 問22",
+      "type": "並べ替え",
+      "words": [
+        "are",
+        "her",
+        "her parents",
+        "of",
+        "proud",
+        "very"
+      ],
+      "answer": "her parents are very proud of her",
+      "unused": null,
+      "hint": "be proud of 〜（〜を誇りに思う）の塊を作り、主語 her parents の直後に are を置く",
+      "translation": "彼女の両親は彼女をとても誇りに思っているに違いない。"
+    },
+    {
+      "source": "大工大2019一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "healthy",
+        "their walking distance",
+        "people",
+        "increase",
+        "have"
+      ],
+      "answer": "have people increase their walking distance",
+      "unused": "healthy",
+      "hint": "have＋人＋動詞の原形（人に〜させる）の形を作ると、残った語が不要語になる",
+      "translation": "人々に歩く距離を増やしてもらう"
+    },
+    {
+      "source": "大工大2019一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "to come",
+        "their offices",
+        "its employees",
+        "wear",
+        "to"
+      ],
+      "answer": "its employees to come to their offices",
+      "unused": "wear",
+      "hint": "allow＋目的語＋to do（〜が…するのを認める）の形を作る。目的語は its employees になる",
+      "translation": "自社の従業員がオフィスに来ること（を認める）"
+    },
+    {
+      "source": "大工大2019一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "and",
+        "where",
+        "the office",
+        "walking distances",
+        "indicating"
+      ],
+      "answer": "a map at the office indicating walking distances and the time it takes to get to nearby stations",
+      "unused": "where",
+      "hint": "at the office の後ろに indicating 〜（〜を示している）を続け、and で後ろの the time につなぐ",
+      "translation": "近くの駅までの歩行距離と所要時間を示した、オフィスにある地図"
+    },
+    {
+      "source": "大工大2019一般 前期A2日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "him",
+        "long",
+        "impressed",
+        "he",
+        "that"
+      ],
+      "answer": "so impressed him that he now operates his own shop",
+      "unused": "long",
+      "hint": "so 〜 that …（とても〜なので…）の構文に当てはめ、impressed him that he の順に並べる",
+      "translation": "（包丁が）彼にとても強い印象を与えたので、彼は今では自分の店を経営している"
+    },
+    {
+      "source": "大工大2019一般 前期A2日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "only",
+        "who",
+        "shop workers",
+        "under",
+        "spoke"
+      ],
+      "answer": "shop workers who spoke Japanese only",
+      "unused": "under",
+      "hint": "関係代名詞 who の節を作り、only は spoke Japanese の後ろに置く",
+      "translation": "日本語しか話さない店員たち"
+    },
+    {
+      "source": "大工大2019一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "they",
+        "influence",
+        "was",
+        "cooking",
+        "greatly"
+      ],
+      "answer": "how greatly they influence cooking",
+      "unused": "was",
+      "hint": "how の後ろは「副詞＋主語＋動詞」の順。greatly は動詞 influence の前に置く",
+      "translation": "それら（包丁）が料理にどれほど大きな影響を与えるか"
+    },
+    {
+      "source": "大工大2019一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "were",
+        "have",
+        "as",
+        "dreams",
+        "interpreted"
+      ],
+      "answer": "Some people have interpreted dreams as omens or warnings of something that will happen.",
+      "unused": "were",
+      "hint": "have＋過去分詞で現在完了を作り、interpret A as B（AをBと解釈する）の形にする",
+      "translation": "夢を、何かが起こる前兆や警告として解釈してきた人もいる。"
+    },
+    {
+      "source": "大工大2019一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "possible",
+        "to",
+        "explain",
+        "become",
+        "able"
+      ],
+      "answer": "become possible to explain dream symbols",
+      "unused": "able",
+      "hint": "become possible to do（〜できるようになる）の形を作る。possible と able は意味が重なる方に注意",
+      "translation": "夢の象徴を説明できるようになった"
+    },
+    {
+      "source": "大工大2019一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "on",
+        "interpret",
+        "based",
+        "judgments",
+        "making"
+      ],
+      "answer": "making judgments based on the analyses",
+      "unused": "interpret",
+      "hint": "make judgments（判断を下す）と based on 〜（〜に基づいて）の2つの塊をつなぐ",
+      "translation": "分析に基づいて判断を下しながら"
+    },
+    {
+      "source": "大工大2019一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "safe",
+        "generally",
+        "though",
+        "to",
+        "is",
+        "which"
+      ],
+      "answer": "which is generally safe to use",
+      "unused": "though",
+      "hint": "関係代名詞 which の後ろは「is＋副詞＋形容詞＋to do」の順に並べる",
+      "translation": "（それは）たいてい、ほぼ誰にでも安心して使える"
+    },
+    {
+      "source": "大工大2019一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "very",
+        "whether",
+        "we",
+        "vary",
+        "polite",
+        "are"
+      ],
+      "answer": "whether we are very polite",
+      "unused": "vary",
+      "hint": "whether の後ろは疑問文ではなく「主語＋be動詞＋very＋形容詞」の平叙文の語順にする",
+      "translation": "私たちがとても丁寧であるかどうか"
+    },
+    {
+      "source": "大工大2019一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "violently",
+        "that",
+        "swing",
+        "to",
+        "too",
+        "not"
+      ],
+      "answer": "not to swing too violently",
+      "unused": "that",
+      "hint": "be sure not to do（必ず〜しないようにする）の形を作り、too＋副詞で程度を加える",
+      "translation": "あまり激しく揺れ動かないように（すること）"
+    },
+    {
+      "source": "大工大2020公募 英語 問2",
+      "type": "不要語",
+      "words": [
+        "to",
+        "been",
+        "be",
+        "lower",
+        "found",
+        "find"
+      ],
+      "answer": "been found to be lower",
+      "unused": "find",
+      "hint": "has の後ろは been found to be 〜（〜であることが分かっている）の受動態の流れで組み立てる",
+      "translation": "全国平均より低いことが分かっている"
+    },
+    {
+      "source": "大工大2020公募 英語 問3",
+      "type": "不要語",
+      "words": [
+        "students",
+        "at",
+        "and",
+        "female",
+        "nor",
+        "male"
+      ],
+      "answer": "male and female students at",
+      "unused": "nor",
+      "hint": "male and female（男女両方）の塊を先に作り、students at both 〜 へつなぐ",
+      "translation": "小学校と中学校の両方における、男女両方の児童生徒"
+    },
+    {
+      "source": "大工大2020公募 英語 問4",
+      "type": "不要語",
+      "words": [
+        "used",
+        "devices",
+        "who",
+        "but",
+        "three hours",
+        "for"
+      ],
+      "answer": "who used devices for three hours",
+      "unused": "but",
+      "hint": "children の後ろに関係代名詞 who の節を続け、for＋時間の塊を作る",
+      "translation": "機器を3時間使った子どもたち"
+    },
+    {
+      "source": "大工大2020公募 英語 問5",
+      "type": "不要語",
+      "words": [
+        "the world",
+        "fields",
+        "they",
+        "in",
+        "around",
+        "sports-related"
+      ],
+      "answer": "in sports-related fields around the world",
+      "unused": "they",
+      "hint": "in 〜 fields（〜の分野に携わる人々）の塊に around the world を後ろからつなぐ",
+      "translation": "世界中のスポーツ関連分野に携わる人々"
+    },
+    {
+      "source": "大工大2020一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "actual dogs",
+        "as",
+        "were",
+        "if",
+        "they"
+      ],
+      "answer": "if they were actual dogs",
+      "unused": "as",
+      "hint": "直前の as とつなげて as if they were 〜（まるで〜であるかのように）の形を作る",
+      "translation": "まるで本物の犬であるかのように"
+    },
+    {
+      "source": "大工大2020一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "our family",
+        "made",
+        "than",
+        "happier",
+        "have"
+      ],
+      "answer": "have made our family happier",
+      "unused": "than",
+      "hint": "make＋目的語＋比較級（〜をより…にする）の形を have made から組み立てる",
+      "translation": "私たち家族をより幸せにしてくれた"
+    },
+    {
+      "source": "大工大2020一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "advantage",
+        "of",
+        "taking",
+        "they",
+        "its features"
+      ],
+      "answer": "taking advantage of its features",
+      "unused": "they",
+      "hint": "take advantage of 〜（〜を活用する）の熟語を taking の形で作る",
+      "translation": "その特徴を活かしながら"
+    },
+    {
+      "source": "大工大2020一般 前期A2日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "regional",
+        "have",
+        "characteristics",
+        "different",
+        "making"
+      ],
+      "answer": "have different regional characteristics",
+      "unused": "making",
+      "hint": "have の後ろは「形容詞＋名詞」の順で different regional characteristics の塊を作る",
+      "translation": "地域によって異なる特徴をもっている"
+    },
+    {
+      "source": "大工大2020一般 前期A2日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "whether",
+        "the left paw",
+        "either",
+        "the right paw",
+        "or"
+      ],
+      "answer": "either the right paw or the left paw",
+      "unused": "whether",
+      "hint": "either A or B（AかBのどちらか）の相関表現で2つの前足を並べる",
+      "translation": "右前足か左前足のどちらか"
+    },
+    {
+      "source": "大工大2020一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "other",
+        "items",
+        "than",
+        "hold",
+        "from"
+      ],
+      "answer": "hold items other than",
+      "unused": "from",
+      "hint": "other than 〜（〜以外の）の塊を作り、hold の目的語 items の後ろに置く",
+      "translation": "（小判）以外の物を持っている"
+    },
+    {
+      "source": "大工大2020一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "by",
+        "lenses",
+        "as",
+        "discarding",
+        "used"
+      ],
+      "answer": "by discarding used lenses",
+      "unused": "as",
+      "hint": "by 〜ing（〜することで）の塊を作り、used lenses（使用済みレンズ）を目的語にする",
+      "translation": "使用済みのレンズを捨てることで"
+    },
+    {
+      "source": "大工大2020一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "burden",
+        "depending",
+        "increasing",
+        "an",
+        "becoming"
+      ],
+      "answer": "becoming an increasing burden",
+      "unused": "depending",
+      "hint": "an の後ろは「形容詞＋名詞」の順で an increasing burden（増え続ける負担）の塊を作る",
+      "translation": "ますます大きな負担になりつつある"
+    },
+    {
+      "source": "大工大2020一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "any",
+        "with",
+        "consumers",
+        "provide",
+        "give"
+      ],
+      "answer": "provide consumers with any",
+      "unused": "give",
+      "hint": "provide 人 with 物（人に物を提供する）の形を作る。give は provide と役割が重なる",
+      "translation": "消費者に情報を一切提供する"
+    },
+    {
+      "source": "大工大2020一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "he",
+        "thinks",
+        "when",
+        "is",
+        "what",
+        "really"
+      ],
+      "answer": "what he really thinks is",
+      "unused": "when",
+      "hint": "what で始まる名詞節は「what＋主語＋動詞」の語順で組み立てる",
+      "translation": "彼が本当に考えていることは"
+    },
+    {
+      "source": "大工大2020一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "the",
+        "may",
+        "lie",
+        "be",
+        "concealing",
+        "truth"
+      ],
+      "answer": "may be concealing the truth",
+      "unused": "lie",
+      "hint": "may be 〜ing（〜しているかもしれない）の形で助動詞＋進行形の塊を作る",
+      "translation": "真実を隠しているかもしれない"
+    },
+    {
+      "source": "大工大2020一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "for",
+        "curing",
+        "people's",
+        "hurting",
+        "of",
+        "fear"
+      ],
+      "answer": "for fear of hurting people's",
+      "unused": "curing",
+      "hint": "for fear of 〜ing（〜するのを恐れて）の決まり文句を丸ごと作る",
+      "translation": "人々の気持ちを傷つけることを恐れて"
+    },
+    {
+      "source": "大工大2021公募 英語 問4",
+      "type": "並べ替え",
+      "words": [
+        "a",
+        "bus",
+        "deliver",
+        "goods",
+        "have",
+        "self-driving"
+      ],
+      "answer": "have a self-driving bus deliver goods",
+      "unused": null,
+      "hint": "have＋目的語＋動詞の原形（〜に…させる）の使役構文を骨格にする",
+      "translation": "自動運転バスに商品を配達させる"
+    },
+    {
+      "source": "大工大2021一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "by",
+        "learn",
+        "to",
+        "people",
+        "in"
+      ],
+      "answer": "The police station wants people to learn in a fun way about traffic signs",
+      "unused": "by",
+      "hint": "want＋人＋to do（人に〜してほしい）の形に当てはめると、残った語が不要語になる",
+      "translation": "その警察署は、人々に楽しいやり方で交通標識について学んでほしいと考えている"
+    },
+    {
+      "source": "大工大2021一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "fun",
+        "if",
+        "be",
+        "have",
+        "we"
+      ],
+      "answer": "I thought it would be fun if we offered them at the police station.",
+      "unused": "have",
+      "hint": "would be fun if 〜（〜したら楽しいだろう）の流れで、if の後ろは「主語＋動詞」にする",
+      "translation": "警察署でおみくじを出したら楽しいだろうと私は思った"
+    },
+    {
+      "source": "大工大2021一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "who",
+        "pick",
+        "of",
+        "those",
+        "what"
+      ],
+      "answer": "Many of those who pick fortune-telling slips are children",
+      "unused": "what",
+      "hint": "Many of those who 〜（〜する人の多く）の形を作ると、入りきらない語が不要語になる",
+      "translation": "おみくじを引く人の多くは子どもである"
+    },
+    {
+      "source": "大工大2021一般 前期A2日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "engages",
+        "that",
+        "a group",
+        "in activities",
+        "men"
+      ],
+      "answer": "a group that engages in activities to support women",
+      "unused": "men",
+      "hint": "a group that 〜（〜する団体）と、関係代名詞の節を後ろにつなぐ",
+      "translation": "女性を支援し社会の多様性を実現する活動に取り組む団体"
+    },
+    {
+      "source": "大工大2021一般 前期A2日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "responding",
+        "26 percent",
+        "followed",
+        "who",
+        "by"
+      ],
+      "answer": "followed by 26 percent who said they became significantly conscious of sexism",
+      "unused": "responding",
+      "hint": "followed by 〜（〜がそれに続く）の受け身の塊を先に作る",
+      "translation": "それに続く26％の人が、働き始めてから性差別を強く意識するようになったと述べた"
+    },
+    {
+      "source": "大工大2021一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "socially and economically",
+        "where",
+        "considered",
+        "making",
+        "they are"
+      ],
+      "answer": "a social structure where they are considered socially and economically superior to women",
+      "unused": "making",
+      "hint": "where の後ろに they are considered 〜（〜とみなされている）の受け身を続ける",
+      "translation": "（彼らが）女性より社会的・経済的に優位だとみなされている社会構造"
+    },
+    {
+      "source": "大工大2021一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "always",
+        "is",
+        "whether",
+        "widening",
+        "which"
+      ],
+      "answer": "a gap which is always widening",
+      "unused": "whether",
+      "hint": "which is 〜ing（〜し続けている）という関係代名詞＋進行形の形を作る",
+      "translation": "常に広がり続けている溝（隔たり）"
+    },
+    {
+      "source": "大工大2021一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "bodies",
+        "with",
+        "from",
+        "human",
+        "protecting"
+      ],
+      "answer": "protecting human bodies from viruses",
+      "unused": "with",
+      "hint": "protect A from B（BからAを守る）の決まり文句を使う",
+      "translation": "ウイルスから人体を守ること"
+    },
+    {
+      "source": "大工大2021一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "as",
+        "would",
+        "they",
+        "without",
+        "become"
+      ],
+      "answer": "as they would become unwanted distractions",
+      "unused": "without",
+      "hint": "as（〜だから）の後ろに「主語＋would＋動詞の原形」を続ける",
+      "translation": "それらが（集中を）妨げる邪魔なものになってしまうから"
+    },
+    {
+      "source": "大工大2021一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "in Japanese",
+        "meaning",
+        "which",
+        "breakable",
+        "means"
+      ],
+      "answer": "which means breakable in Japanese",
+      "unused": "meaning",
+      "hint": "which means 〜（〜という意味だ）の形を作る。meaning と means の重複に注意する",
+      "translation": "日本語で「割れる」という意味である"
+    },
+    {
+      "source": "大工大2021一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "just like",
+        "tiles",
+        "break",
+        "a karate performer",
+        "smashing"
+      ],
+      "answer": "smashing tiles just like a karate performer",
+      "unused": "break",
+      "hint": "just like 〜（〜のように）の前は、動名詞 smashing で受ける",
+      "translation": "空手の演武者のように瓦を割ること"
+    },
+    {
+      "source": "大工大2021一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "glad",
+        "to use",
+        "have become",
+        "hesitant",
+        "increasingly"
+      ],
+      "answer": "have become increasingly hesitant to use heavy roof tiles",
+      "unused": "glad",
+      "hint": "have become＋形容詞（〜になる）の形に increasingly（ますます）を差し込む",
+      "translation": "重い屋根瓦を使うことをますますためらうようになった"
+    },
+    {
+      "source": "大工大2022公募 英語 問18",
+      "type": "並べ替え",
+      "words": [
+        "a part of",
+        "be",
+        "want",
+        "the system",
+        "to",
+        "improved"
+      ],
+      "answer": "want a part of the system to be improved",
+      "unused": null,
+      "hint": "want＋目的語＋to do（〜に…してほしい）の形を骨格にする",
+      "translation": "システムの一部を改善してほしい"
+    },
+    {
+      "source": "大工大2022公募 英語 問24",
+      "type": "不要語",
+      "words": [
+        "of",
+        "as well",
+        "fish and eggs",
+        "production",
+        "as",
+        "too"
+      ],
+      "answer": "production of fish and eggs as well as vegetables",
+      "unused": "too",
+      "hint": "as well as（〜もまた）でつなぐ形を作ると、同じ意味を重ねる語が1つ余る",
+      "translation": "魚と卵、そして野菜の生産"
+    },
+    {
+      "source": "大工大2022一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "was",
+        "his or her own",
+        "which",
+        "considers",
+        "he or she"
+      ],
+      "answer": "the society which he or she considers his or her own",
+      "unused": "was",
+      "hint": "関係代名詞 which の後ろは「主語＋動詞＋目的語」の順に並べる",
+      "translation": "彼または彼女が自分自身のものと考える社会"
+    },
+    {
+      "source": "大工大2022一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "conflict",
+        "they",
+        "must be",
+        "managed",
+        "which"
+      ],
+      "answer": "sometimes causing conflict which must be managed",
+      "unused": "they",
+      "hint": "which must be managed（対処されなければならない）の受動態の塊を作る",
+      "translation": "時には、対処しなければならない対立を引き起こす"
+    },
+    {
+      "source": "大工大2022一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "to",
+        "be",
+        "be said",
+        "similar to",
+        "that"
+      ],
+      "answer": "Culture can be said to be similar to a tree",
+      "unused": "that",
+      "hint": "be said to do（〜と言える）の形に be similar to を続ける",
+      "translation": "文化は木に似ていると言える"
+    },
+    {
+      "source": "大工大2022一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "represented",
+        "that",
+        "wheat",
+        "tokens",
+        "whose"
+      ],
+      "answer": "tokens that represented wheat",
+      "unused": "whose",
+      "hint": "tokens を that 節で説明する形（tokens that represented 〜）を作る",
+      "translation": "小麦を表すトークン"
+    },
+    {
+      "source": "大工大2022一般 前期A2日目 英語 問30",
+      "type": "不要語",
+      "words": [
+        "made",
+        "the",
+        "breaking",
+        "clay envelope",
+        "without"
+      ],
+      "answer": "without breaking the clay envelope",
+      "unused": "made",
+      "hint": "without 〜ing（〜することなく）の後ろは動名詞 breaking で始める",
+      "translation": "粘土の封筒を壊すことなく"
+    },
+    {
+      "source": "大工大2022一般 前期A2日目 英語 問31",
+      "type": "不要語",
+      "words": [
+        "was",
+        "required",
+        "of",
+        "all the",
+        "information"
+      ],
+      "answer": "All the information required was actually already on the outside",
+      "unused": "of",
+      "hint": "all the information を主語にして、required は information を修飾すると考える",
+      "translation": "必要な情報はすべて、すでに外側にあった"
+    },
+    {
+      "source": "大工大2022一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "us",
+        "for",
+        "provide",
+        "food",
+        "with"
+      ],
+      "answer": "They provide us with food, shelter, and countless other benefits.",
+      "unused": "for",
+      "hint": "provide 人 with 物（人に物を与える）の形を先に作る",
+      "translation": "彼らは私たちに食べ物や住まい、その他数え切れないほどの恵みを与えてくれる。"
+    },
+    {
+      "source": "大工大2022一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "are",
+        "still",
+        "unknown",
+        "that",
+        "whose"
+      ],
+      "answer": "those that are still unknown",
+      "unused": "whose",
+      "hint": "those の後ろに関係代名詞 that で始まる節を続ける",
+      "translation": "まだ知られていないそれらのもの"
+    },
+    {
+      "source": "大工大2022一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "is",
+        "to grow",
+        "off",
+        "we can",
+        "do"
+      ],
+      "answer": "The least that we can do is to grow plants in our garden",
+      "unused": "off",
+      "hint": "the least that we can do is to do（私たちにできる最小限のことは〜することだ）の型を使う",
+      "translation": "私たちにできる最小限のことは、庭に植物を育てることだ"
+    },
+    {
+      "source": "大工大2022一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "in",
+        "reported",
+        "appear",
+        "was",
+        "to"
+      ],
+      "answer": "reported to appear in the sea every night",
+      "unused": "was",
+      "hint": "reported to appear（現れると伝えられた）の塊を作る",
+      "translation": "毎晩海に現れると伝えられた（もの）"
+    },
+    {
+      "source": "大工大2022一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "as",
+        "let",
+        "with",
+        "share",
+        "it"
+      ],
+      "answer": "share it with as many people as possible",
+      "unused": "let",
+      "hint": "share it with 〜（それを〜と共有する）と as many people as possible（できるだけ多くの人）を組み合わせる",
+      "translation": "できるだけ多くの人とそれを分かち合う"
+    },
+    {
+      "source": "大工大2022一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "help",
+        "the pandemic",
+        "stop",
+        "from",
+        "will"
+      ],
+      "answer": "will help stop the pandemic",
+      "unused": "from",
+      "hint": "will help stop 〜（〜を止める助けになる）で、help の後ろは動詞の原形にする",
+      "translation": "パンデミックを止める助けになるだろう"
+    },
+    {
+      "source": "大工大2023公募 英語 問6",
+      "type": "並べ替え",
+      "words": [
+        "even more",
+        "gardens",
+        "involve",
+        "other kinds of",
+        "than",
+        "work"
+      ],
+      "answer": "involve even more work than other kinds of gardens",
+      "unused": null,
+      "hint": "sometimes の後ろに動詞 involve を置き、even more work than 〜（〜よりもさらに多くの仕事）という比較の形を作る",
+      "translation": "他の種類の庭園よりもさらに多くの手間がかかる"
+    },
+    {
+      "source": "大工大2023公募 英語 問18",
+      "type": "並べ替え",
+      "words": [
+        "ready",
+        "out",
+        "getting",
+        "go",
+        "to"
+      ],
+      "answer": "getting ready to go out",
+      "unused": null,
+      "hint": "get ready to do（〜する準備をする）の塊を作り、go out（外出する）で締める",
+      "translation": "外出する準備をすること"
+    },
+    {
+      "source": "大工大2023公募 英語 問22",
+      "type": "並べ替え",
+      "words": [
+        "do",
+        "enables",
+        "many",
+        "to",
+        "us",
+        "Electricity"
+      ],
+      "answer": "Electricity enables us to do many things.",
+      "unused": null,
+      "hint": "enable＋人＋to do（人が〜できるようにする）の形で、主語は Electricity にする",
+      "translation": "電気があるおかげで、私たちはたくさんのことができる。"
+    },
+    {
+      "source": "大工大2023公募 英語 問30",
+      "type": "並べ替え",
+      "words": [
+        "as",
+        "the machine",
+        "the owner",
+        "himself",
+        "listed",
+        "of",
+        "Thaler"
+      ],
+      "answer": "Thaler listed himself as the owner of the machine.",
+      "unused": null,
+      "hint": "list oneself as 〜（自分を〜として登録する）の形を作り、as の後ろは the owner of the machine と続ける",
+      "translation": "セイラーは自分をその機械の所有者として登録した。"
+    },
+    {
+      "source": "大工大2023一般 前期A1日目 英語 問27",
+      "type": "不要語",
+      "words": [
+        "attempts",
+        "that",
+        "whose",
+        "use",
+        "to"
+      ],
+      "answer": "that attempts to use colors",
+      "unused": "whose",
+      "hint": "practice の後ろは関係代名詞 that で続け、attempt to do（〜しようとする）の形を作る。最後に残った語が不要語",
+      "translation": "色を使おうとする（実践・方法）"
+    },
+    {
+      "source": "大工大2023一般 前期A1日目 英語 問28",
+      "type": "不要語",
+      "words": [
+        "everyone",
+        "in",
+        "believes",
+        "not",
+        "all"
+      ],
+      "answer": "Not everyone believes in color therapy",
+      "unused": "all",
+      "hint": "Not everyone 〜（誰もが〜というわけではない）の部分否定を文頭に作り、believe in 〜（〜を信じる）で続ける",
+      "translation": "誰もがカラーセラピーを信じているわけではない"
+    },
+    {
+      "source": "大工大2023一般 前期A1日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "are",
+        "feel",
+        "you",
+        "make",
+        "comfortable"
+      ],
+      "answer": "what colors make you feel comfortable",
+      "unused": "are",
+      "hint": "make＋人＋feel＋形容詞（人を…な気分にさせる）の形を作る。なお what colors you feel are comfortable の語順も公式に正解とされた",
+      "translation": "どんな色があなたを心地よい気分にさせるか"
+    },
+    {
+      "source": "大工大2023一般 前期A2日目 英語 問29",
+      "type": "不要語",
+      "words": [
+        "as refined as",
+        "what",
+        "not",
+        "of",
+        "those"
+      ],
+      "answer": "not as refined as those of later Homo sapiens",
+      "unused": "what",
+      "hint": "not as 〜 as（〜ほど…でない）の形を作り、those of 〜（〜のもの）で受ける。最後に残った語が不要語",
+      "translation": "後代のホモ・サピエンスのものほど精巧ではなかった"
+    },
+    {
+      "source": "大工大2023一般 前期A2日目 英語 問30",
+      "type": "不要語",
+      "words": [
+        "for",
+        "a mystery",
+        "their disappearance",
+        "remains",
+        "considering"
+      ],
+      "answer": "The reason for their disappearance remains a mystery",
+      "unused": "considering",
+      "hint": "The reason for 〜（〜の理由）の後ろに、主語 their disappearance と動詞 remains を置く",
+      "translation": "彼らが消滅した理由は謎のままである"
+    },
+    {
+      "source": "大工大2023一般 前期A2日目 英語 問31",
+      "type": "不要語",
+      "words": [
+        "can cause",
+        "is rather",
+        "convincing proof",
+        "this",
+        "that"
+      ],
+      "answer": "This is rather convincing proof that the majority of Neanderthals probably died out",
+      "unused": "can cause",
+      "hint": "This is rather convincing proof that 〜（〜というかなり説得力のある証拠だ）の形を文頭から作る",
+      "translation": "これは、ネアンデルタール人の大多数が死に絶えたというかなり説得力のある証拠である"
+    },
+    {
+      "source": "大工大2023一般 前期B日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "consumed",
+        "health problems",
+        "that",
+        "causes",
+        "when"
+      ],
+      "answer": "which causes health problems when consumed by humans",
+      "unused": "that",
+      "hint": "which の後ろは動詞 causes から始め、when consumed（摂取されたとき）の省略形で締める",
+      "translation": "人間が摂取すると健康問題を引き起こす（寄生虫）"
+    },
+    {
+      "source": "大工大2023一般 前期B日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "the fish",
+        "in",
+        "so",
+        "would",
+        "that"
+      ],
+      "answer": "so that the fish would be exposed to pulsed power",
+      "unused": "in",
+      "hint": "so that＋主語＋would（〜するように）の形を作る",
+      "translation": "その魚が容器の中でパルス電力にさらされるように"
+    },
+    {
+      "source": "大工大2023一般 前期B日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "about",
+        "brings",
+        "serious",
+        "over",
+        "stomach pain"
+      ],
+      "answer": "brings about serious stomach pain",
+      "unused": "over",
+      "hint": "bring about（〜を引き起こす）の熟語を塊で作る",
+      "translation": "激しい腹痛を引き起こす"
+    },
+    {
+      "source": "大工大2023一般 後期D日程 英語 問27",
+      "type": "不要語",
+      "words": [
+        "of",
+        "in",
+        "on",
+        "support",
+        "sleeping"
+      ],
+      "answer": "in support of sleeping",
+      "unused": "on",
+      "hint": "in support of 〜（〜を支持して）の決まり文句を塊で作る",
+      "translation": "睡眠を支持する（動き）"
+    },
+    {
+      "source": "大工大2023一般 後期D日程 英語 問28",
+      "type": "不要語",
+      "words": [
+        "paid",
+        "work",
+        "part",
+        "of",
+        "number"
+      ],
+      "answer": "part of paid work time",
+      "unused": "number",
+      "hint": "part of 〜（〜の一部）の後ろに paid work（有給の仕事）をつなげ、後ろの time まで続ける",
+      "translation": "有給の勤務時間の一部"
+    },
+    {
+      "source": "大工大2023一般 後期D日程 英語 問29",
+      "type": "不要語",
+      "words": [
+        "that",
+        "is",
+        "what",
+        "it",
+        "issue"
+      ],
+      "answer": "such an important issue that it is addressed in the employee handbook",
+      "unused": "what",
+      "hint": "such an important issue that 〜（とても重要な問題なので〜）の構文を作る",
+      "translation": "従業員ハンドブックで取り上げられるほど重要な問題"
+    }
+  ]
+}

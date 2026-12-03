@@ -1,0 +1,5479 @@
+{
+ "drills": [
+  {
+   "source": "大工大2026公募 英語 問1",
+   "sentence": "Honoka answered all the questions ＿＿ on her first-term English test, so she got a perfect score.",
+   "choices": [
+    "friendly",
+    "reluctantly",
+    "correctly",
+    "unbelievably"
+   ],
+   "answer": "correctly",
+   "reason": "「すべての問題に答えたので満点だった」という文脈なので、答え方を表す副詞 correctly（正しく）が入る。他の副詞では満点という結果につながらない。"
+  },
+  {
+   "source": "大工大2026公募 英語 問2",
+   "sentence": "Ms. Aoki is a certified counselor and she loves helping people, ＿＿ sometimes it is hard for her to talk with some of them.",
+   "choices": [
+    "who",
+    "but",
+    "when",
+    "because"
+   ],
+   "answer": "but",
+   "reason": "前半は「人を助けるのが大好きだ」、後半は「人によっては話すのが難しいこともある」という反対の内容なので、逆接の but が入る。"
+  },
+  {
+   "source": "大工大2026公募 英語 問3",
+   "sentence": "Every morning, Ms. Yoshida wakes up early to ＿＿ the violin before she has breakfast.",
+   "choices": [
+    "practices",
+    "practicing",
+    "practiced",
+    "practice"
+   ],
+   "answer": "practice",
+   "reason": "to の後ろは不定詞なので、動詞の原形 practice が入る。practices や practicing、practiced は to の後ろには置けない。"
+  },
+  {
+   "source": "大工大2026公募 英語 問4",
+   "sentence": "She wants one ＿＿ is less than 1 kg.",
+   "choices": [
+    "where",
+    "that",
+    "who",
+    "when"
+   ],
+   "answer": "that",
+   "reason": "先行詞は one（＝ノートパソコン、物）で、後ろに is という動詞が続く主格の関係代名詞が必要なので that が入る。who は人に使う。"
+  },
+  {
+   "source": "大工大2026公募 英語 問5",
+   "sentence": "These days, ＿＿ and more people are interested in Japanese anime.",
+   "choices": [
+    "more",
+    "less",
+    "much",
+    "least"
+   ],
+   "answer": "more",
+   "reason": "more and more で「ますます多くの〜」という決まった言い方になる。後ろの and more とペアになる語を選ぶ。"
+  },
+  {
+   "source": "大工大2026公募 英語 問6",
+   "sentence": "After that, she felt a lot of pressure to make ＿＿ good movie.",
+   "choices": [
+    "very",
+    "enough",
+    "another",
+    "so"
+   ],
+   "answer": "another",
+   "reason": "後ろの good movie は単数名詞なので、「もう一つの（別の）」という意味で単数名詞を修飾できる another が入る。"
+  },
+  {
+   "source": "大工大2026公募 英語 問7",
+   "sentence": "She is proud ＿＿ herself.",
+   "choices": [
+    "near",
+    "beside",
+    "of",
+    "below"
+   ],
+   "answer": "of",
+   "reason": "be proud of 〜 で「〜を誇りに思う」という熟語なので of が入る。前置詞は形容詞とのセットで覚える。"
+  },
+  {
+   "source": "大工大2026公募 英語 問8",
+   "sentence": "This restaurant is famous ＿＿ its delicious Italian cuisine and affordable prices.",
+   "choices": [
+    "for",
+    "under",
+    "beneath",
+    "into"
+   ],
+   "answer": "for",
+   "reason": "be famous for 〜 で「〜で有名である」という熟語なので for が入る。「おいしいイタリア料理で有名」という意味になる。"
+  },
+  {
+   "source": "大工大2026公募 英語 問9",
+   "sentence": "The problem is ＿＿ limited to regional disparity.",
+   "choices": [
+    "much",
+    "not",
+    "very",
+    "well"
+   ],
+   "answer": "not",
+   "reason": "not limited to 〜 は「〜に限らない」という表現。後ろで「診療科の偏りもある」と続くので、「問題は地域の偏りだけではない」という意味になる not が入る。"
+  },
+  {
+   "source": "大工大2026公募 英語 問10",
+   "sentence": "Medical institutions can ＿＿ rely on some doctors working long hours as they did in the past.",
+   "choices": [
+    "well",
+    "surely",
+    "no longer",
+    "even more"
+   ],
+   "answer": "no longer",
+   "reason": "can no longer 〜 で「もはや〜できない」。文末の as they did in the past（以前のように）との対比から、今は長時間労働に頼れないことが分かる。"
+  },
+  {
+   "source": "大工大2026公募 英語 問11",
+   "sentence": "＿＿ on that knowledge, it is important to systematically allocate doctors.",
+   "choices": [
+    "Base",
+    "Basic",
+    "Basis",
+    "Based"
+   ],
+   "answer": "Based",
+   "reason": "「その知識に基づいて」という意味にするには Based on 〜 の形が必要で、文頭の分詞構文として Based が入る。Basic（形容詞）や Basis（名詞）では文が成り立たない。"
+  },
+  {
+   "source": "大工大2026公募 英語 問20",
+   "sentence": "＿＿",
+   "choices": [
+    "How cold is that?",
+    "What is it that is cold?",
+    "Where exactly is it cold?",
+    "Why is it so cold?"
+   ],
+   "answer": "How cold is that?",
+   "reason": "直前に教授が「とても寒くないといけない（super cold）」と言い、この後で「絶対零度近く」と答えているので、程度を聞く How cold is that? が自然な流れになる。"
+  },
+  {
+   "source": "大工大2026公募 英語 問22",
+   "sentence": "Now, he has many fans around the world ＿＿ discovered his designs on social media.",
+   "choices": [
+    "who",
+    "whose",
+    "which",
+    "where"
+   ],
+   "answer": "who",
+   "reason": "先行詞は fans（人）で、後ろに discovered という動詞が続く主格の関係代名詞が必要なので who が入る。which は物に使う。"
+  },
+  {
+   "source": "大工大2026公募 英語 問23",
+   "sentence": "The 38-year-old Lito said that in addition to helping him deal with his own issues, he hopes his art can give other people enjoyment ＿＿.",
+   "choices": [
+    "instead",
+    "in vain",
+    "at all",
+    "as well"
+   ],
+   "answer": "as well",
+   "reason": "「自分のためだけでなく、他の人にも楽しんでもらいたい」という文脈で、文末に置いて「〜もまた」を表す as well が入る。at all は否定文で使う表現なので合わない。"
+  },
+  {
+   "source": "大工大2026公募 英語 問24",
+   "sentence": "As he works ＿＿ and carefully, one leaf begins to take the shape of a frog carrying an umbrella.",
+   "choices": [
+    "slow",
+    "slowly",
+    "equal",
+    "equally"
+   ],
+   "answer": "slowly",
+   "reason": "works（作業する）という動詞を修飾するので副詞が必要で、後ろの carefully とも並ぶ形になる slowly が入る。slow は形容詞なので動詞は修飾できない。"
+  },
+  {
+   "source": "大工大2026公募 英語 問25",
+   "sentence": "Lito said he saw no reason to force ＿＿ to do things the same way as other people.",
+   "choices": [
+    "him",
+    "himself",
+    "them",
+    "themselves"
+   ],
+   "answer": "himself",
+   "reason": "force の目的語は主語である Lito 自身を指す。自分自身が目的語になるときは再帰代名詞を使うので himself が入る。him だと別人を指してしまう。"
+  },
+  {
+   "source": "大工大2025公募 英語 問1",
+   "sentence": "In response to the command, the robot ＿＿ its wings and took off into the sky.",
+   "choices": [
+    "spreader",
+    "spreads",
+    "spread",
+    "spreading"
+   ],
+   "answer": "spread",
+   "reason": "後ろの took off と and で結ばれているので、時制をそろえた過去形が必要。spread は原形・過去形・過去分詞が同じ形の動詞なので、spread が過去形として入る。"
+  },
+  {
+   "source": "大工大2025公募 英語 問2",
+   "sentence": "The company plans to ＿＿ potential clients at the upcoming technology conference.",
+   "choices": [
+    "speak",
+    "address",
+    "explain",
+    "deal"
+   ],
+   "answer": "address",
+   "reason": "address には動詞で「（人に）話しかける・働きかける」という意味があり、見込み客に働きかける場面に合う。speak は speak to 人、deal は deal with の形が必要で入らない。"
+  },
+  {
+   "source": "大工大2025公募 英語 問3",
+   "sentence": "The project manager ＿＿ the task to the most experienced engineer.",
+   "choices": [
+    "assigned",
+    "performed",
+    "completed",
+    "accomplished"
+   ],
+   "answer": "assigned",
+   "reason": "assign A to B で「AをBに割り当てる・任せる」という形。後ろが the task to the most experienced engineer なので assigned が合う。"
+  },
+  {
+   "source": "大工大2025公募 英語 問4",
+   "sentence": "The newly developed robotic arm is under ＿＿ for accuracy and precision in its movements.",
+   "choices": [
+    "information",
+    "infection",
+    "inspection",
+    "intention"
+   ],
+   "answer": "inspection",
+   "reason": "under inspection で「検査中」という慣用表現になる。under construction（工事中）と同じ under＋名詞の形。"
+  },
+  {
+   "source": "大工大2025公募 英語 問5",
+   "sentence": "Solving problems using programming languages is important in computer engineering, ＿＿ proficiency in coding.",
+   "choices": [
+    "require",
+    "requiring",
+    "required",
+    "requires"
+   ],
+   "answer": "requiring",
+   "reason": "前の文に続く分詞構文で、主語が「（技能を）必要とする」という能動の関係なので現在分詞 requiring が入る。required では受動の意味になってしまう。"
+  },
+  {
+   "source": "大工大2025公募 英語 問6",
+   "sentence": "But most of the current robot models that aim to look like people ＿＿ not too effective.",
+   "choices": [
+    "are",
+    "is",
+    "do",
+    "does"
+   ],
+   "answer": "are",
+   "reason": "主語は most of the current robot models で複数なので、be動詞は are になる。"
+  },
+  {
+   "source": "大工大2025公募 英語 問7",
+   "sentence": "But it aims to build robots that can perform more than one job to help take ＿＿ work from humans.",
+   "choices": [
+    "of",
+    "after",
+    "down",
+    "over"
+   ],
+   "answer": "over",
+   "reason": "take over 〜 で「〜を引き継ぐ」という意味。人手不足の仕事をロボットが人間から引き継ぐという文脈に合う。"
+  },
+  {
+   "source": "大工大2025公募 英語 問8",
+   "sentence": "Agility’s Digit robot caught Amazon’s attention ＿＿ it can walk and move in a way that would work well with the robots the company already uses.",
+   "choices": [
+    "so",
+    "because",
+    "before",
+    "unless"
+   ],
+   "answer": "because",
+   "reason": "後ろの部分は「注目を集めた理由」を述べているので because が入る。so は結果を導くので前後関係が逆になる。"
+  },
+  {
+   "source": "大工大2025公募 英語 問13",
+   "sentence": "The bears use so ＿＿ calories trying to eat that they end up losing weight and burning more energy than they take in.",
+   "choices": [
+    "little",
+    "many",
+    "much",
+    "few"
+   ],
+   "answer": "many",
+   "reason": "so 〜 that ... の形で「あまりに多くのカロリーを使うので、かえって体重が減ってしまう」という意味。calories は数えられる名詞なので many を使う。"
+  },
+  {
+   "source": "大工大2025公募 英語 問14",
+   "sentence": "So either way — eating different foods or sleeping a lot — ＿＿ not work.",
+   "choices": [
+    "do",
+    "are",
+    "is",
+    "does"
+   ],
+   "answer": "does",
+   "reason": "either way（どちらの方法でも）は単数として受けるため does not work になる。直前にある a lot は主語ではない。"
+  },
+  {
+   "source": "大工大2025公募 英語 問15",
+   "sentence": "Polar bears try to keep up their weight in the summer after a spring when they eat a lot and ＿＿ weight.",
+   "choices": [
+    "gain",
+    "destroy",
+    "lift",
+    "join"
+   ],
+   "answer": "gain",
+   "reason": "gain weight で「体重が増える」という決まった言い方。春にたくさん食べて体重を増やし、夏の間その体重を維持しようとする流れに合う。"
+  },
+  {
+   "source": "大工大2025公募 英語 問16",
+   "sentence": "Last September, when Arctic sea ice hit its yearly low, there was about 2.6 million km2 ＿＿ sea ice than the same time in 1979.",
+   "choices": [
+    "no",
+    "less",
+    "more",
+    "little"
+   ],
+   "answer": "less",
+   "reason": "後ろに than があるので比較級が必要。海氷が減っている話なので less（より少ない）が入り、less sea ice than 〜 の形になる。"
+  },
+  {
+   "source": "大工大2025公募 英語 問27",
+   "sentence": "In 1773, American colonists in Boston, Massachusetts, were angry at Britain ＿＿ adding more taxes to raise money.",
+   "choices": [
+    "to",
+    "with",
+    "for",
+    "into"
+   ],
+   "answer": "for",
+   "reason": "angry at 人 for 事 で「〜のことで人に腹を立てる」という形。増税した「ことで」怒ったので、理由を表す for が入る。"
+  },
+  {
+   "source": "大工大2025公募 英語 問28",
+   "sentence": "In a social media post, it promised “the good people of the U.K. that the ＿＿ notion of adding salt to Britain’s national drink is not official United States policy.”",
+   "choices": [
+    "unbreakable",
+    "unchangeable",
+    "unrecoverable",
+    "unthinkable"
+   ],
+   "answer": "unthinkable",
+   "reason": "大使館は「紅茶に塩を入れる」という考えが公式政策ではないと否定している。「考えられない・とんでもない」という意味の unthinkable が notion（考え）に合う。"
+  },
+  {
+   "source": "大工大2025公募 英語 問29",
+   "sentence": "Let us unite in our steeped solidarity and show the world that when it ＿＿ to tea, we stand as one.",
+   "choices": [
+    "goes",
+    "comes",
+    "has",
+    "leads"
+   ],
+   "answer": "comes",
+   "reason": "when it comes to 〜 で「〜のこととなると」という慣用表現。「紅茶のこととなると、私たちは一つだ」と続くのが自然。"
+  },
+  {
+   "source": "大工大2024公募 英語 問1",
+   "sentence": "The study was led by Laura V. Cuaya at Eotvos Lorand University in Budapest, ＿＿ moved to the city from Mexico a few years ago, bringing her dog Kun-kun with her.",
+   "choices": [
+    "where",
+    "when",
+    "which",
+    "who"
+   ],
+   "answer": "who",
+   "reason": "先行詞は人（Laura V. Cuaya）で、後ろにその人の動作が続いているので、関係代名詞 who が入る。which は物、where は場所、when は時を指す。"
+  },
+  {
+   "source": "大工大2024公募 英語 問2",
+   "sentence": "When comparing brain responses, researchers found distinctive activity patterns in dogs’ primary auditory cortex of the brain, ＿＿ that they can distinguish between speech and nonspeech.",
+   "choices": [
+    "indicate",
+    "indicating",
+    "indicated",
+    "will indicate"
+   ],
+   "answer": "indicating",
+   "reason": "完成した主文の後ろにカンマで続ける形なので、「〜ということを示しながら」という分詞構文 indicating が入る。indicated（過去形）では文が2つに割れてしまう。"
+  },
+  {
+   "source": "大工大2024公募 英語 問7",
+   "sentence": "＿＿",
+   "choices": [
+    "Do you believe that parkour is the future?",
+    "Do you have any information packs?",
+    "Do you have any activities for kids?",
+    "Do you believe in equal rights for children?"
+   ],
+   "answer": "Do you have any activities for kids?",
+   "reason": "係員の答えが「その通りです。子どもや若者向けの配慮が活動の大きな部分です」という内容なので、質問は子ども向けの活動があるかどうかを聞く文になる。"
+  },
+  {
+   "source": "大工大2024公募 英語 問8",
+   "sentence": "＿＿",
+   "choices": [
+    "Do we need any special equipment?",
+    "Would you say that parkour is a natural activity?",
+    "What kind of person would enjoy this sport?",
+    "Do we need to be healthy to take part?"
+   ],
+   "answer": "Do we need any special equipment?",
+   "reason": "係員が「絶対に違います。必要なのはスポーツ用の服と靴だけです」と答えているので、特別な道具が必要かどうかを聞く質問が合う。"
+  },
+  {
+   "source": "大工大2024公募 英語 問9",
+   "sentence": "＿＿",
+   "choices": [
+    "Do you believe parkour is environmentally friendly?",
+    "Are there any family membership plans?",
+    "Do you accept people with a sense of adventure?",
+    "Are there training rooms for families?"
+   ],
+   "answer": "Are there any family membership plans?",
+   "reason": "係員が家族全員に割引のある「Clan Membership」という家族会員プランを紹介しているので、家族向けの会員プランがあるかを聞く質問が合う。"
+  },
+  {
+   "source": "大工大2024公募 英語 問10",
+   "sentence": "Recently, there have been some incidents in the news of serious injury and death associated with extreme sports including parkour. My question is: ＿＿",
+   "choices": [
+    "Why are safety measures typically undertaken?",
+    "When do you usually recommend users undergo training?",
+    "Which do you recommend, martial arts or parkour?",
+    "How safe is parkour, exactly?"
+   ],
+   "answer": "How safe is parkour, exactly?",
+   "reason": "訪問者が重大事故のニュースに触れた上で質問し、係員が「安全が最優先事項です」と安全性を強調して答えているので、安全性をたずねる質問が合う。"
+  },
+  {
+   "source": "大工大2024公募 英語 問13",
+   "sentence": "Successful engineering requires ＿＿ knowledge of various subjects, including but not limited to computers.",
+   "choices": [
+    "several",
+    "comprehensive",
+    "countless",
+    "numerous"
+   ],
+   "answer": "comprehensive",
+   "reason": "knowledge は数えられない名詞なので、several・countless・numerous のような数を表す語は使えない。「包括的な」という意味の comprehensive が入る。"
+  },
+  {
+   "source": "大工大2024公募 英語 問14",
+   "sentence": "The survey results show that ＿＿ half of the respondents prefer smartphones to laptops.",
+   "choices": [
+    "more",
+    "best",
+    "much",
+    "over"
+   ],
+   "answer": "over",
+   "reason": "over half で「半分を超える」という決まった言い方になる。more や much は half の前に置けない。"
+  },
+  {
+   "source": "大工大2024公募 英語 問15",
+   "sentence": "A ＿＿ understanding of how artificial intelligence works is not always easy.",
+   "choices": [
+    "clarify",
+    "clear",
+    "clarity",
+    "clearly"
+   ],
+   "answer": "clear",
+   "reason": "後ろの understanding は名詞なので、それを修飾できるのは形容詞。clear（明確な）が入り、clarify は動詞、clarity は名詞、clearly は副詞で合わない。"
+  },
+  {
+   "source": "大工大2024公募 英語 問16",
+   "sentence": "The system developed last year has the fastest processing speed ＿＿ achieved.",
+   "choices": [
+    "ever",
+    "once",
+    "far",
+    "quite"
+   ],
+   "answer": "ever",
+   "reason": "最上級 the fastest を強める ever（これまでに）が入り、ever achieved で「今までに達成された中で」という定番の組み合わせになる。"
+  },
+  {
+   "source": "大工大2024公募 英語 問17",
+   "sentence": "John prefers to stay indoors and read, ＿＿ his brother enjoys spending time outdoors playing sports.",
+   "choices": [
+    "whereas",
+    "until",
+    "even",
+    "if"
+   ],
+   "answer": "whereas",
+   "reason": "前半は「家で読書を好む」、後半は「屋外でスポーツを楽しむ」と対照的な内容が並んでいるので、対比を表す whereas（一方で）が入る。"
+  },
+  {
+   "source": "大工大2024公募 英語 問18",
+   "sentence": "The research team ＿＿ the tool’s accuracy in identifying the mammals was close to 100 percent.",
+   "choices": [
+    "find",
+    "finding",
+    "found",
+    "founded"
+   ],
+   "answer": "found",
+   "reason": "「精度がほぼ100％だと分かった」という過去の事実を表すので、found（〜だと分かった）の過去形が入る。founded は「設立した」で意味が合わない。"
+  },
+  {
+   "source": "大工大2024公募 英語 問19",
+   "sentence": "The researchers are working on increasing the size of their database to make it ＿＿ to other scientists.",
+   "choices": [
+    "invisible",
+    "true",
+    "possible",
+    "available"
+   ],
+   "answer": "available",
+   "reason": "make it available to 〜 で「〜がそれを利用できるようにする」という形になるので、「利用できる」という意味の available が入る。"
+  },
+  {
+   "source": "大工大2024公募 英語 問20",
+   "sentence": "Berger was not involved ＿＿ the SealNet research.",
+   "choices": [
+    "in",
+    "on",
+    "to",
+    "of"
+   ],
+   "answer": "in",
+   "reason": "be involved in 〜 は「〜に関わっている」という決まった言い方で、前置詞は in を使う。"
+  },
+  {
+   "source": "大工大2024公募 英語 問26",
+   "sentence": "At age 91 and after almost 50 years of service, she is ＿＿ on board and does not miss a single trip.",
+   "choices": [
+    "still",
+    "never",
+    "since",
+    "then"
+   ],
+   "answer": "still",
+   "reason": "「91歳で、ほぼ50年の勤務の後も今なお船上にいて、航海を一度も欠かさない」という流れなので、「今もなお」の still が入る。never では後ろの does not miss と意味が重なってしまう。"
+  },
+  {
+   "source": "大工大2023公募 英語 問2",
+   "sentence": "Japanese garden design in the U.S. has moved beyond the commonly known features such ＿＿ special lights, called lanterns, and imported Japanese cherry and maple trees.",
+   "choices": [
+    "many",
+    "some",
+    "as",
+    "that"
+   ],
+   "answer": "as",
+   "reason": "such as 〜 は「〜のような」と例を挙げる決まった形。提灯や輸入された桜・カエデが例として続いている。"
+  },
+  {
+   "source": "大工大2023公募 英語 問4",
+   "sentence": "One way they do that is by caring for their gardens ＿＿.",
+   "choices": [
+    "often",
+    "hardly",
+    "highly",
+    "rarely"
+   ],
+   "answer": "often",
+   "reason": "「環境を大切にする方法の一つ」が庭の手入れをすることなので、頻度を表す often（よく）が入る。hardly や rarely では「する方法の一つ」と矛盾する。"
+  },
+  {
+   "source": "大工大2023公募 英語 問8",
+   "sentence": "Two ＿＿ of tracks were discovered in 1976 and 1978.",
+   "choices": [
+    "pieces",
+    "sets",
+    "classes",
+    "ways"
+   ],
+   "answer": "sets",
+   "reason": "「2組の足跡」は two sets of tracks という言い方をする。set は「組・一そろい」を表す語。"
+  },
+  {
+   "source": "大工大2023公募 英語 問9",
+   "sentence": "That is because the set of footprints ＿＿ in 1978, also from the area, show a different way of walking.",
+   "choices": [
+    "was discovered",
+    "has discovered",
+    "had discovered",
+    "discovered"
+   ],
+   "answer": "discovered",
+   "reason": "後ろの show が文の動詞なので、空所は footprints を後ろから修飾する過去分詞 discovered（1978年に発見された）になる。was discovered にすると動詞が2つになってしまう。"
+  },
+  {
+   "source": "大工大2023公募 英語 問10",
+   "sentence": "Changes in the bones of the hips, spine, feet and legs permitted human ancestors ＿＿ upright.",
+   "choices": [
+    "to walk",
+    "walk",
+    "walking",
+    "will walk"
+   ],
+   "answer": "to walk",
+   "reason": "permit ＋人＋ to ＋動詞の原形で「人が〜できるようにする」という形。to walk upright で「直立して歩く」になる。"
+  },
+  {
+   "source": "大工大2023公募 英語 問15",
+   "sentence": "＿＿ melonpan can be purchased at many Japanese bakeries, making them at home can be far more time consuming and that’s where melonpan toast comes in.",
+   "choices": [
+    "Therefore",
+    "However",
+    "While",
+    "Whenever"
+   ],
+   "answer": "While",
+   "reason": "「パン屋で買える一方で、家で作るとずっと手間がかかる」という対比の文なので、文頭には While（〜だけれども）が入る。"
+  },
+  {
+   "source": "大工大2023公募 英語 問16",
+   "sentence": "She first shared her melonpan toast on her food blog in October 2020, but the recipe really went viral later on TikTok, ＿＿ it has over 650,000 views.",
+   "choices": [
+    "which",
+    "where",
+    "who",
+    "what"
+   ],
+   "answer": "where",
+   "reason": "先行詞の TikTok を場所のように扱い、後ろに完全な文が続くので関係副詞 where を使う。「そのTikTokで65万回以上見られている」という意味になる。"
+  },
+  {
+   "source": "大工大2023公募 英語 問19",
+   "sentence": "＿＿ from the oven. ＿＿ immediately.",
+   "choices": [
+    "Serve ― Remove",
+    "Give ― Take",
+    "Remove ― Serve",
+    "Take ― Give"
+   ],
+   "answer": "Remove ― Serve",
+   "reason": "焼き上がった後の手順は、トースターから「取り出して（Remove）」、すぐに「出す（Serve）」という流れになる。この組み合わせだけが手順として自然。"
+  },
+  {
+   "source": "大工大2023公募 英語 問27",
+   "sentence": "That agency said it denied the requests because under current patent laws, “a machine does not qualify as an ＿＿.”",
+   "choices": [
+    "inventor",
+    "invention",
+    "instructive",
+    "innovation"
+   ],
+   "answer": "inventor",
+   "reason": "qualify as an inventor は「発明者として認められる」という意味。機械は発明者にはなれないという特許法の話に合う。"
+  },
+  {
+   "source": "大工大2023公募 英語 問28",
+   "sentence": "He said this could prevent “people ＿＿ claiming credit for work they haven’t done.”",
+   "choices": [
+    "of",
+    "in",
+    "to",
+    "from"
+   ],
+   "answer": "from",
+   "reason": "prevent ＋人＋ from ＋〜ing は「人が〜するのを防ぐ・妨げる」という決まった形。前置詞は from を使う。"
+  },
+  {
+   "source": "大工大2022公募 英語 問1",
+   "sentence": "But the government’s target did not ＿＿ much attention until 2012, when the second Cabinet of Prime Minister Shinzo Abe was inaugurated.",
+   "choices": [
+    "draw",
+    "pull",
+    "do",
+    "calculate"
+   ],
+   "answer": "draw",
+   "reason": "draw attention は「注目を集める」という決まった組み合わせ。did not draw much attention で「あまり注目されなかった」という意味になる。"
+  },
+  {
+   "source": "大工大2022公募 英語 問2",
+   "sentence": "The Abe administration made women’s advancement a ＿＿ of its growth strategy.",
+   "choices": [
+    "defect",
+    "sale",
+    "pillar",
+    "worry"
+   ],
+   "answer": "pillar",
+   "reason": "a pillar of 〜 は「〜の柱」という意味。女性の活躍を成長戦略の柱に位置づけたという文意になる。"
+  },
+  {
+   "source": "大工大2022公募 英語 問3",
+   "sentence": "“Japan has not been able to break away from the ‘Showa model,’ which relies on women for household chores and ＿＿, as there is still widespread belief in society in the division of gender roles.",
+   "choices": [
+    "work",
+    "art",
+    "beauty",
+    "childcare"
+   ],
+   "answer": "childcare",
+   "reason": "household chores（家事）と並んで家庭で女性に頼ってきた役割は childcare（育児）。後ろの「性別による役割分担」という話とも合う。"
+  },
+  {
+   "source": "大工大2022公募 英語 問14",
+   "sentence": "Though more than 24,000 audible traffic signals, which emit sounds to let people with poor vision know when the light is green, have been installed nationwide, more than 80% of them are disabled at night due to noise ＿＿ from neighbors and other reasons, Mainichi Shimbun reporting has revealed.",
+   "choices": [
+    "pollution",
+    "reduction",
+    "complaints",
+    "emissions"
+   ],
+   "answer": "complaints",
+   "reason": "noise complaints は「騒音への苦情」という決まった組み合わせ。近所の人からの苦情のために夜間は音を止めているという文意になる。"
+  },
+  {
+   "source": "大工大2022公募 英語 問15",
+   "sentence": "According to the National Police Agency, at least 136 such signals had been installed in five prefectures — Miyagi, Chiba, Shizuoka, Saitama and Fukuoka — by fiscal 2020, which ends this month, and national funds have been set ＿＿ to install about 150 more in big cities in fiscal 2021.",
+   "choices": [
+    "out",
+    "off",
+    "against",
+    "aside"
+   ],
+   "answer": "aside",
+   "reason": "set aside は「（お金などを）取っておく・確保する」という熟語。設置のための資金が確保されたという意味になる。"
+  },
+  {
+   "source": "大工大2022公募 英語 問21",
+   "sentence": "The common misconception is that there’s ＿＿ space for farming in Singapore because we are land scarce.",
+   "choices": [
+    "enough",
+    "few",
+    "much",
+    "no"
+   ],
+   "answer": "no",
+   "reason": "後ろに「土地が乏しいから」とあるので、誤解の内容は「農業をする空間が全くない」こと。there’s no space が入る。"
+  },
+  {
+   "source": "大工大2022公募 英語 問23",
+   "sentence": "Farming was once ＿＿ in the country, but dwindled dramatically as Singapore developed into a financial hub packed with high-rises.",
+   "choices": [
+    "rare",
+    "common",
+    "unusual",
+    "strange"
+   ],
+   "answer": "common",
+   "reason": "後ろの but dwindled（激減した）と対照になるのは「かつては普通にあった」という意味の common。珍しかったものが減ったという話ではない。"
+  },
+  {
+   "source": "大工大2022公募 英語 問28",
+   "sentence": "Whether you arrive at 9:21 or 9:22 or even 9:45, you will still be within a range of what is considered ＿＿ on time, and neither you nor the supplier will think much of it.",
+   "choices": [
+    "surprisingly",
+    "exactly",
+    "acceptably",
+    "doubtfully"
+   ],
+   "answer": "acceptably",
+   "reason": "「許容できる範囲で時間通りとみなされる」という意味なので acceptably（許容できるくらいに）が入る。9時45分でもよいという話なので exactly は合わない。"
+  },
+  {
+   "source": "大工大2022公募 英語 問29",
+   "sentence": "On the other hand, if you live in France or northern Italy, chances are you ＿＿ feel the need to make the call, since being six or seven minutes late is within the realm of “basically on time.”",
+   "choices": [
+    "should",
+    "didn’t",
+    "will",
+    "won’t"
+   ],
+   "answer": "won’t",
+   "reason": "6〜7分の遅刻は「ほぼ時間通り」の範囲内なので、電話をする必要は感じないはず。chances are you won’t 〜 で「たぶん〜しないだろう」という意味になる。"
+  },
+  {
+   "source": "大工大2022公募 英語 問30",
+   "sentence": "And understanding the subtle, often unexpressed assumptions about time that control behaviors and expectations in various cultures can be quite ＿＿.",
+   "choices": [
+    "evaluating",
+    "influencing",
+    "challenging",
+    "recommending"
+   ],
+   "answer": "challenging",
+   "reason": "「文化ごとの時間の前提を理解するのはかなり難しい」という意味になる challenging（骨の折れる）が合う。can be quite challenging はよく使う形。"
+  },
+  {
+   "source": "大工大2021公募 英語 問1",
+   "sentence": "Local governments will be able to make proposals from April and promising programs are to be selected ＿＿ about June.",
+   "choices": [
+    "by",
+    "for",
+    "on",
+    "with"
+   ],
+   "answer": "by",
+   "reason": "「6月ごろまでに選ばれる」という期限を表すのは by。by about June で「6月ごろまでに」という締め切りになる。"
+  },
+  {
+   "source": "大工大2021公募 英語 問2",
+   "sentence": "So far, the main purposes of self-driving experiments have been to reduce traffic congestion in urban areas or ＿＿ means of transportation for elderly people in regional areas.",
+   "choices": [
+    "are provided",
+    "provides",
+    "to provide",
+    "to be provided"
+   ],
+   "answer": "to provide",
+   "reason": "前の to reduce と or で並列につながる形なので to ＋動詞の原形になる。目的は「交通手段を提供すること」なので to provide が入る。"
+  },
+  {
+   "source": "大工大2021公募 英語 問3",
+   "sentence": "Some municipalities are conducting independent experiments with a view to ＿＿ the use of self-driving services.",
+   "choices": [
+    "expanding",
+    "stopping",
+    "producing",
+    "reducing"
+   ],
+   "answer": "expanding",
+   "reason": "with a view to 〜 は「〜するために」という表現で、後ろは動名詞になる。実験の目的は自動運転サービスの利用を広げることなので expanding が合う。"
+  },
+  {
+   "source": "大工大2021公募 英語 問26",
+   "sentence": "It really sounds like something your grandmother would say, ＿＿?",
+   "choices": [
+    "wouldn’t it",
+    "isn’t it",
+    "wasn’t it",
+    "doesn’t it"
+   ],
+   "answer": "doesn’t it",
+   "reason": "付加疑問は主文の動詞に合わせる。主文は It sounds… と現在形の一般動詞なので、doesn’t it になる。"
+  },
+  {
+   "source": "大工大2021公募 英語 問31",
+   "sentence": "Exports of miso are rising ＿＿, however, with washoku, representing traditional Japanese cuisine, added to UNESCO’s Intangible Cultural Heritage list in 2013.",
+   "choices": [
+    "steadily",
+    "international",
+    "restricted",
+    "limitless",
+    "reluctantly",
+    "disorderly",
+    "domestically"
+   ],
+   "answer": "steadily",
+   "reason": "rising と結びつく副詞は steadily（着実に）。「輸出は着実に増えている」という意味になる。"
+  },
+  {
+   "source": "大工大2021公募 英語 問32",
+   "sentence": "“There are ＿＿ possibilities abroad,” Marukome’s department head said.",
+   "choices": [
+    "steadily",
+    "international",
+    "restricted",
+    "limitless",
+    "reluctantly",
+    "disorderly",
+    "domestically"
+   ],
+   "answer": "limitless",
+   "reason": "limitless possibilities は「無限の可能性」という決まった組み合わせ。海外に大きな可能性があるという文意に合う。"
+  },
+  {
+   "source": "大工大2020公募 英語 問1",
+   "sentence": "Among male students in particular, the ＿＿ increased from 32.8 percent to 38.1 percent for fifth-grade students and from 31.5 percent to 35.7 percent for second-year students.",
+   "choices": [
+    "width",
+    "length",
+    "figures",
+    "weight"
+   ],
+   "answer": "figures",
+   "reason": "パーセントで示された値が増えたことを言う文なので、主語は「数値」を表す figures が合う。"
+  },
+  {
+   "source": "大工大2020公募 英語 問17",
+   "sentence": "The request, made at a meeting of a panel of experts at the ministry, reflects the heavy burden placed on broadcasters stemming from updates to facilities and other forms of investment at a time when radio stations’ advertising revenues are ＿＿ as the number of listeners falls.",
+   "choices": [
+    "diminishing",
+    "rising",
+    "glowing",
+    "increasing"
+   ],
+   "answer": "diminishing",
+   "reason": "聴取者の数が減っている（falls）ので、広告収入も「減っている」という diminishing が合う。"
+  },
+  {
+   "source": "大工大2020公募 英語 問18",
+   "sentence": "Specifically, the broadcasters’ association proposed a test that would ＿＿ AM broadcasting in limited areas, possibly in 2023.",
+   "choices": [
+    "start",
+    "halt",
+    "impress",
+    "examine"
+   ],
+   "answer": "halt",
+   "reason": "一部地域でAM放送を止めて試す計画なので、「止める」という halt が入る。後ろで義務化の終了を求めるともつながる。"
+  },
+  {
+   "source": "大工大2020公募 英語 問19",
+   "sentence": "Some members of the panel, which is tasked with discussing ways to strengthen commercial broadcasters’ operating foundations, agreed with the idea of ending AM broadcasting, while others were cautious, citing ＿＿ that FM radio waves have difficulty reaching mountainous areas.",
+   "choices": [
+    "believes",
+    "worry",
+    "concerns",
+    "opinion"
+   ],
+   "answer": "concerns",
+   "reason": "citing の後ろで心配の内容を that 節で続けているので、「懸念」という意味の名詞 concerns が入る。"
+  },
+  {
+   "source": "大工大2020公募 英語 問21",
+   "sentence": "It’s something like a convenience store, and almost as convenient if it ＿＿ closed at night.",
+   "choices": [
+    "aren’t",
+    "weren’t",
+    "is",
+    "will be"
+   ],
+   "answer": "weren’t",
+   "reason": "仮定法の文。「夜に閉まらなければ、コンビニとほぼ同じくらい便利なのに（実際は夜に閉まってしまう）」という現実と反対の仮定を表すので、if 節では it weren’t closed の形になる。"
+  },
+  {
+   "source": "大工大2019公募 英語 問1",
+   "sentence": "In Japan, pedestrian crossings in areas with ＿＿ foot traffic often have a “press to cross” button that will change the traffic lights only when pedestrians want to cross the road.",
+   "choices": [
+    "light",
+    "weak",
+    "brilliant",
+    "sharp"
+   ],
+   "answer": "light",
+   "reason": "light traffic は「交通量・人通りが少ない」という決まった言い方。light が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問2",
+   "sentence": "Also, as the older, common pedestrian buttons generally required a ＿＿ touch for activation, requests from the physically challenged have been received, asking for crossing buttons that can be pressed more easily.",
+   "choices": [
+    "gentle",
+    "soft",
+    "big",
+    "strong"
+   ],
+   "answer": "strong",
+   "reason": "文の後ろで「もっと簡単に押せるボタン」が求められていることから、古いボタンは強いタッチが必要だったと分かる。strong が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問3",
+   "sentence": "The ＿＿ pedestrian crossing button has a touch panel that can be activated by a light touch.",
+   "choices": [
+    "former",
+    "late",
+    "new",
+    "past"
+   ],
+   "answer": "new",
+   "reason": "タッチパネルを備えて軽く触れて使えるのは、新しく導入されたボタンの説明なので new が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問4",
+   "sentence": "The panel has a diagram, ＿＿ how the switch works.",
+   "choices": [
+    "that illustrated",
+    "illustrate",
+    "illustrated",
+    "illustrating"
+   ],
+   "answer": "illustrating",
+   "reason": "diagram を後ろから説明する現在分詞 illustrating（〜を示している）が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問7",
+   "sentence": "Due to the wind, it felt much colder but it was ＿＿.",
+   "choices": [
+    "bearable",
+    "impossible",
+    "intolerable",
+    "reasonable"
+   ],
+   "answer": "bearable",
+   "reason": "but の前は「もっと寒く感じた」で、後ろはそれでも我慢できたという内容なので、bearable（耐えられる）が合う。"
+  },
+  {
+   "source": "大工大2019公募 英語 問8",
+   "sentence": "It was so good ＿＿ I asked Uljala if I could try it one more time.",
+   "choices": [
+    "because",
+    "that",
+    "if",
+    "when"
+   ],
+   "answer": "that",
+   "reason": "so＋形容詞＋that 〜 は「とても〜なので…」という形。that が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問9",
+   "sentence": "The second time was as good as or even better ＿＿ the first.",
+   "choices": [
+    "as",
+    "that",
+    "before",
+    "than"
+   ],
+   "answer": "than",
+   "reason": "better は比較級なので、比べる相手の前には than を置く。than が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問14",
+   "sentence": "I’d like to climb that mountain and I know you want to go to see the sights ＿＿ town.",
+   "choices": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "answer": "in",
+   "reason": "「町で観光する」は see the sights in town と言う。in が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問15",
+   "sentence": "Let’s go to town ＿＿.",
+   "choices": [
+    "again",
+    "another time",
+    "instead",
+    "tomorrow"
+   ],
+   "answer": "instead",
+   "reason": "雨の危険がある山登りの代わりに町へ行く提案なので、instead（代わりに）が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問16",
+   "sentence": "＿＿",
+   "choices": [
+    "Don’t blame me.",
+    "Don’t talk to me.",
+    "It depends.",
+    "It’s up to you."
+   ],
+   "answer": "It’s up to you.",
+   "reason": "直前で「どこでもかまわない」と言っているので、相手に決めてもらう It’s up to you. が合う。"
+  },
+  {
+   "source": "大工大2019公募 英語 問19",
+   "sentence": "They’re hoping they can further develop it so it can ＿＿ signs of abnormal breathing or heart rate.",
+   "choices": [
+    "detect",
+    "protect",
+    "write",
+    "heal"
+   ],
+   "answer": "detect",
+   "reason": "異常な呼吸や心拍の「兆しを見つける」ので detect が合う。他の動詞では意味が通らない。"
+  },
+  {
+   "source": "大工大2019公募 英語 問20",
+   "sentence": "I ＿＿ it when they hook me up to a machine.",
+   "choices": [
+    "defend",
+    "don’t mind",
+    "hate",
+    "look forward to"
+   ],
+   "answer": "hate",
+   "reason": "後ろで夫が「本当に嫌いなんだね」と言っているので、hate（嫌いだ）が入る。"
+  },
+  {
+   "source": "大工大2019公募 英語 問28",
+   "sentence": "Most of them come as ＿＿, not as part of a tour group, and every day, about 100 foreigners stand in line to rent a kimono even before the museum opens.",
+   "choices": [
+    "individuals",
+    "exchange students",
+    "workers",
+    "tour conductors"
+   ],
+   "answer": "individuals",
+   "reason": "後ろに not as part of a tour group（団体旅行ではない）とあるので、その反対の individuals（個人客）が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問1",
+   "sentence": "New passenger car models will have to be equipped with a safety belt reminder system for all seats ＿＿ new transport ministry rules.",
+   "choices": [
+    "in",
+    "on",
+    "with",
+    "under"
+   ],
+   "answer": "under",
+   "reason": "「新しい規則のもとで」は under 〜 rules と言う。under が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問2",
+   "sentence": "The ministry is planning to revise ＿＿ rules, based on the Road Transport Vehicle Law, as early as June.",
+   "choices": [
+    "ones",
+    "one",
+    "its",
+    "it"
+   ],
+   "answer": "its",
+   "reason": "空所は The ministry（省）自身の規則を指すので、所有を表す its が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問3",
+   "sentence": "Of the 35 fatalities who were thrown ＿＿ of their cars from their rear seats, 32, or more than 90 percent, were not wearing a seat belt.",
+   "choices": [
+    "out",
+    "over",
+    "in",
+    "under"
+   ],
+   "answer": "out",
+   "reason": "「車の外へ投げ出される」は thrown out of 〜 という決まった組み合わせ。out が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問4",
+   "sentence": "＿＿ trucks and buses have so far been exempt from regulations regarding seat belt reminder systems, new models to be released in and after September 2020 will be required to have a similar system that covers the driver’s seat and the front passenger seat.",
+   "choices": [
+    "However",
+    "While",
+    "But",
+    "Then"
+   ],
+   "answer": "While",
+   "reason": "While は「〜である一方で」と2つの内容を対比する接続詞。前半（これまで免除されてきた）と後半（新型車では義務づけられる）の対比を1文でつなぐので While が入る。But はこのように文頭で従属節を導く使い方はできない。"
+  },
+  {
+   "source": "大工大2018公募 英語 問8",
+   "sentence": "I was going to get a haircut ＿＿ home anyway.",
+   "choices": [
+    "on the way",
+    "in the way to",
+    "in the middle of way",
+    "on the way to"
+   ],
+   "answer": "on the way",
+   "reason": "home は副詞なので to はいらない。「帰る途中で」は on the way home と言う。on the way が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問9",
+   "sentence": "Will you remind me ＿＿ it tomorrow morning?",
+   "choices": [
+    "at",
+    "about",
+    "around",
+    "for"
+   ],
+   "answer": "about",
+   "reason": "remind 人 about 物事で「人に物事を思い出させる」という形になる。about が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問10",
+   "sentence": "＿＿ three months ideally.",
+   "choices": [
+    "In",
+    "By",
+    "From",
+    "For"
+   ],
+   "answer": "In",
+   "reason": "次の予約を「3か月後に」入れる話なので、In three months と言う。In が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問11",
+   "sentence": "＿＿ do you like better, science or math?",
+   "choices": [
+    "Who",
+    "What",
+    "How",
+    "Which"
+   ],
+   "answer": "Which",
+   "reason": "science と math の2つのうちどちらが好きか聞くときは Which を使う。Which が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問12",
+   "sentence": "＿＿ a week do you practice?",
+   "choices": [
+    "How frequent",
+    "How many times",
+    "How about",
+    "How much"
+   ],
+   "answer": "How many times",
+   "reason": "答えが Twice（2回）なので、回数を聞く How many times 〜 a week の形にする。How many times が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問13",
+   "sentence": "My main subject is math and that is what I teach ＿＿ of the time but sometimes I cover for teachers in other subjects.",
+   "choices": [
+    "least",
+    "less",
+    "more",
+    "most"
+   ],
+   "answer": "most",
+   "reason": "most of the time は「たいてい・ほとんどの時間」という決まった言い方。most が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問14",
+   "sentence": "Then I have to find out how to get there and speedily prepare ＿＿ class.",
+   "choices": [
+    "at",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": "for",
+   "reason": "「授業の準備をする」は prepare for class と言う。for が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問15",
+   "sentence": "It feels like I’m starting early at six o’clock when I get my assignment even ＿＿ I’m not getting paid for that.",
+   "choices": [
+    "because",
+    "so",
+    "though",
+    "with"
+   ],
+   "answer": "though",
+   "reason": "even though は「〜なのに」という譲歩の形で、ここでは even の後ろに though が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問16",
+   "sentence": "＿＿ do you like about your job?",
+   "choices": [
+    "How",
+    "What",
+    "Which",
+    "Why"
+   ],
+   "answer": "What",
+   "reason": "「仕事の何が好きか」と内容そのものを聞いているので What が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問23",
+   "sentence": "Their prices are ＿＿ reasonable, they are easy to learn and one may conveniently dial down the volume.",
+   "choices": [
+    "comparison",
+    "compare",
+    "comparative",
+    "comparatively"
+   ],
+   "answer": "comparatively",
+   "reason": "reasonable という形容詞を説明するのは副詞なので、「比較的」という意味の comparatively が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問24",
+   "sentence": "Most electronic musical instruments generate synthetic sounds by sensing the motions of player’s fingers via in-built sensors ＿＿, for example, under piano keyboards or saxophone keypads.",
+   "choices": [
+    "location",
+    "located",
+    "locates",
+    "locate"
+   ],
+   "answer": "located",
+   "reason": "sensors を後ろから説明する形で、「置かれている」という受け身の意味の過去分詞 located が入る。"
+  },
+  {
+   "source": "大工大2018公募 英語 問25",
+   "sentence": "Electronic instruments are more affordable and more ＿＿ than their acoustic counterparts.",
+   "choices": [
+    "large",
+    "wide",
+    "compact",
+    "tight"
+   ],
+   "answer": "compact",
+   "reason": "この後で大きさや重さが小さいことが長所として述べられる楽器なので、「コンパクトな」という compact が合う。"
+  },
+  {
+   "source": "大工大2017公募 英語 問1",
+   "sentence": "Disgusting ＿＿ they may be, cockroaches have the remarkable ability to compress their bodies down to one-quarter their normal size, yet still run at lightning speed.",
+   "choices": [
+    "as",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "as",
+   "reason": "「気持ち悪いけれども」という譲歩は、形容詞＋as＋主語＋動詞の形で表す。as が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問2",
+   "sentence": "All ＿＿, the prototype probably cost less than $100, Jayaram said.",
+   "choices": [
+    "tell",
+    "told",
+    "tells",
+    "telling"
+   ],
+   "answer": "told",
+   "reason": "all told は「合計すると・全部で」という決まった言い方。told が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問3",
+   "sentence": "With nothing in its way, the American cockroach can travel 50 body lengths in a second, ＿＿ would be the equivalent of a human running more than 140 miles per hour (225 kilometers per hour), Full said.",
+   "choices": [
+    "that",
+    "when",
+    "what",
+    "which"
+   ],
+   "answer": "which",
+   "reason": "前の内容を受けて「それは〜ということになる」と続ける関係代名詞は which。which が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問7",
+   "sentence": "＿＿ Who shall we invite?",
+   "choices": [
+    "Yes, that looks good!",
+    "Congratulations!",
+    "Yes, that’s good enough.",
+    "Good idea!"
+   ],
+   "answer": "Good idea!",
+   "reason": "パーティーを開く提案への賛成の返事なので、「いい考えだね」という Good idea! が合う。"
+  },
+  {
+   "source": "大工大2017公募 英語 問8",
+   "sentence": "＿＿ Tom, Danny, Hugh, Erick, Don and Neil?",
+   "choices": [
+    "How are",
+    "What are they like",
+    "How about",
+    "What about them"
+   ],
+   "answer": "How about",
+   "reason": "人の名前を並べて「〜はどう？」と提案する形は How about 〜。How about が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問9",
+   "sentence": "＿＿ nine including Alex and us.",
+   "choices": [
+    "That makes",
+    "It’s making",
+    "It must add up",
+    "That adds up"
+   ],
+   "answer": "That makes",
+   "reason": "人数を数えて「全部で9人になる」は That makes nine と言う。That makes が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問10",
+   "sentence": "Hello. ＿＿ four tickets for a taiko performance in July.",
+   "choices": [
+    "I’ve been wanting",
+    "I’d like to reserve",
+    "I want a reservation",
+    "I’d like to sell"
+   ],
+   "answer": "I’d like to reserve",
+   "reason": "店でチケットを予約したいときの言い方は I’d like to reserve 〜。I’d like to reserve が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問11",
+   "sentence": "＿＿",
+   "choices": [
+    "Which would you prefer?",
+    "What about you?",
+    "Which do you like to?",
+    "How would you like?"
+   ],
+   "answer": "Which would you prefer?",
+   "reason": "7月4日と5日の2つの日程が示されたので、どちらがよいか聞く Which would you prefer? が合う。"
+  },
+  {
+   "source": "大工大2017公募 英語 問12",
+   "sentence": "＿＿ I’d prefer July 4.",
+   "choices": [
+    "In case",
+    "In that case",
+    "As for the case",
+    "For that case"
+   ],
+   "answer": "In that case",
+   "reason": "前の説明を受けて「その場合は」という意味の In that case が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問13",
+   "sentence": "You know, ＿＿ my train and I had to take a taxi.",
+   "choices": [
+    "I was missed",
+    "I missed",
+    "I’ve been missing",
+    "I’d been missing"
+   ],
+   "answer": "I missed",
+   "reason": "電車に乗り遅れたのは自分なので、I missed my train と能動で言う。I missed が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問14",
+   "sentence": "＿＿ for you here since 5 p.m.",
+   "choices": [
+    "I’d waited",
+    "I’m waiting",
+    "I’ve been waiting",
+    "I wait"
+   ],
+   "answer": "I’ve been waiting",
+   "reason": "5時から今までずっと待ち続けているので、現在完了進行形の I’ve been waiting が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問15",
+   "sentence": "＿＿ 8 p.m.!",
+   "choices": [
+    "It’s been",
+    "It was already",
+    "It’ll be",
+    "It’s already"
+   ],
+   "answer": "It’s already",
+   "reason": "5時から待っていて「もう8時だ」と言う場面なので、It’s already が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問16",
+   "sentence": "Mr. Thomas, ＿＿ to discuss my grade?",
+   "choices": [
+    "do I make",
+    "can you make",
+    "can I make an appointment",
+    "do you make to reserve"
+   ],
+   "answer": "can I make an appointment",
+   "reason": "面談の約束を取りたいので、can I make an appointment to 〜（予約できますか）が合う。"
+  },
+  {
+   "source": "大工大2017公募 英語 問17",
+   "sentence": "＿＿ to make it Wednesday from 11 a.m.?",
+   "choices": [
+    "Would it be possible",
+    "Would you",
+    "Would it do",
+    "Would you have"
+   ],
+   "answer": "Would it be possible",
+   "reason": "「〜することは可能ですか」は Would it be possible to 〜 という丁寧な形にする。Would it be possible が入る。"
+  },
+  {
+   "source": "大工大2017公募 英語 問18",
+   "sentence": "Can you make it 9 a.m. ＿＿?",
+   "choices": [
+    "to replace",
+    "in place of",
+    "to change",
+    "instead"
+   ],
+   "answer": "instead",
+   "reason": "11時の代わりに9時はどうかと聞いているので、文末で「代わりに」という意味の instead を使う。instead が入る。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問1",
+   "sentence": "Helsinki is definitely on my bucket list. ＿＿? I’m not used to freezing temperatures!",
+   "choices": [
+    "Do you think Helsinki is more fun than Barcelona",
+    "What can I buy at the Christmas market",
+    "But isn’t Helsinki really cold in December",
+    "What kind of food do they eat in Helsinki"
+   ],
+   "answer": "But isn’t Helsinki really cold in December",
+   "reason": "直後に「凍るような寒さには慣れていない」と続いているので、ヘルシンキの寒さを心配する「でも、ヘルシンキって12月は本当に寒いんじゃない？」が自然につながる。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問2",
+   "sentence": "I’ll ＿＿ some places to stay and send you some options.",
+   "choices": [
+    "put off",
+    "hand in",
+    "check out",
+    "take after"
+   ],
+   "answer": "check out",
+   "reason": "check out には「調べる・確認する」という意味がある。「宿泊先をいくつか調べて、候補を送るね」という流れに合う。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問3",
+   "sentence": "Marie is concerned that Barcelona will be too ＿＿ and Helsinki will be too ＿＿.",
+   "choices": [
+    "expensive ― dull",
+    "unique ― far",
+    "quiet ― extreme",
+    "crowded ― cold"
+   ],
+   "answer": "crowded ― cold",
+   "reason": "バルセロナは特別イベントで混雑しそうなこと、ヘルシンキは極寒が心配されている。よって crowded ― cold の組み合わせになる。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問17",
+   "sentence": "The oil prevents the noodles ＿＿ sticking to each other.",
+   "choices": [
+    "in",
+    "on",
+    "at",
+    "from"
+   ],
+   "answer": "from",
+   "reason": "prevent A from doing で「Aが〜するのを防ぐ」という形になる。ここではツバキ油が麺同士のくっつきを防ぐ、という意味である。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問18",
+   "sentence": "In 2024, the town participated for the first time in a nationwide udon promotional event where the section officials served Goto udon at reasonable price to show its ＿＿.",
+   "choices": [
+    "appeal",
+    "fault",
+    "anxiety",
+    "disgust"
+   ],
+   "answer": "appeal",
+   "reason": "全国うどんイベントで手頃な価格で五島うどんを提供し、その「魅力」を示す、という販売促進の文脈なので appeal（魅力）が入る。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問19",
+   "sentence": "I want to work so that young people will have an awareness of Goto udon and it will continue to ＿＿.",
+   "choices": [
+    "survival",
+    "survive",
+    "survivor",
+    "survived"
+   ],
+   "answer": "survive",
+   "reason": "continue to の後ろには動詞の原形が来るので、「存続する」という意味の survive が入る。survival と survivor は名詞、survived は過去形で形が合わない。"
+  },
+  {
+   "source": "大工大2026一般 前期A1 英語 問24",
+   "sentence": "Although our local governments are in ＿＿ parts of Japan, I hope we can promote our noodles ＿＿ someday.",
+   "choices": [
+    "different ― separately",
+    "the same ― separately",
+    "different ― together",
+    "the same ― together"
+   ],
+   "answer": "different ― together",
+   "reason": "喜多方市（福島県）と新上五島町（長崎県）は日本の異なる地域にある自治体同士で、「いつか一緒に麺をPRできれば」という希望を述べている。Although の譲歩の文脈とも合う組み合わせである。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問1",
+   "sentence": "Did you have a teacher that ＿＿ you?",
+   "choices": [
+    "influence",
+    "influences",
+    "influenced",
+    "have influenced"
+   ],
+   "answer": "influenced",
+   "reason": "直前の Did you have a teacher が過去の話なので、関係代名詞の後の動詞も過去形 influenced にそろえる。高校時代の先生が影響を与えた、という流れに合うのは過去形だけである。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問2",
+   "sentence": "Well, she was so ＿＿.",
+   "choices": [
+    "interest",
+    "interesting",
+    "interested",
+    "interestingly"
+   ],
+   "answer": "interesting",
+   "reason": "空所は先生の人柄を表す形容詞が入る。「とても面白い（魅力的な）先生だった」という意味の interesting が合う。interested は「（先生自身が）興味を持っている」という意味になり不自然である。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問3",
+   "sentence": "How about you? ＿＿?",
+   "choices": [
+    "What do you want to do in the future",
+    "Who do you want to be like in the future",
+    "Why do you want to work in the future",
+    "Where do you want to go in the future"
+   ],
+   "answer": "What do you want to do in the future",
+   "reason": "この後に Ren が「高校か中学校の先生になりたい」と将来の夢を答えているので、質問は「将来何をしたいか」を尋ねる文が合う。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問11",
+   "sentence": "There was a large ＿＿ in the theater.",
+   "choices": [
+    "people",
+    "audience",
+    "customers",
+    "persons"
+   ],
+   "answer": "audience",
+   "reason": "劇場の「観客」は集合名詞 audience を使い、a large audience という形で言える。people は a large とは結びつかず、customers は店の客、persons は硬い表現でここには合わない。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問12",
+   "sentence": "The dress she bought was ＿＿ cheap.",
+   "choices": [
+    "surprisingly",
+    "surprising",
+    "surprisedly",
+    "surprised"
+   ],
+   "answer": "surprisingly",
+   "reason": "形容詞 cheap を修飾するのは副詞なので、surprisingly（驚くほど）が入る。surprisedly という単語は存在せず、surprised は人を主語にする形容詞である。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問13",
+   "sentence": "You ＿＿ because you have worked hard for about five hours without a break.",
+   "choices": [
+    "cannot be tired",
+    "won’t be tired",
+    "may not be tired",
+    "must be tired"
+   ],
+   "answer": "must be tired",
+   "reason": "5時間も休みなく働いたのだから、「疲れているにちがいない」と強く推量する must be tired が合う。cannot be tired（疲れているはずがない）では理由の文と矛盾する。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問14",
+   "sentence": "Your dog, Rocky, ＿＿ me of the dog I ＿＿ to have.",
+   "choices": [
+    "reminds ― used",
+    "reminds ― was used",
+    "remembers ― used",
+    "remembers ― was used"
+   ],
+   "answer": "reminds ― used",
+   "reason": "remind A of B で「AにBを思い出させる」という意味になる。後ろは used to have で「（昔）飼っていた」となり、「君の犬ロッキーを見ると、昔飼っていた犬を思い出す」という文が完成する。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問15",
+   "sentence": "Online shopping is convenient for ＿＿ who have busy schedules and ＿＿ to go to stores.",
+   "choices": [
+    "them ― no time",
+    "them ― timing",
+    "those ― no time",
+    "those ― timing"
+   ],
+   "answer": "those ― no time",
+   "reason": "「忙しい予定の人々」は those who 〜 で表す。後ろは have no time to go to stores（店に行く時間がない）と続くので、those と no time の組み合わせが正しい。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問16",
+   "sentence": "＿＿ on a hill, the hotel has the finest view of Lake Biwa that I have ＿＿.",
+   "choices": [
+    "Locating ― ever saw",
+    "Locating ― ever seen",
+    "Located ― ever saw",
+    "Located ― ever seen"
+   ],
+   "answer": "Located ― ever seen",
+   "reason": "ホテルは丘の上に「位置している（＝置かれている）」ので、受け身の意味の過去分詞 Located が合う。後ろは最上級 the finest view に続く現在完了 have ever seen（今まで見た中で）が入る。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問17",
+   "sentence": "This painting, ＿＿ I paid $50 two years ago, is ＿＿ $2,000 now.",
+   "choices": [
+    "which ― worth",
+    "which ― worthy",
+    "for which ― worth",
+    "for which ― worthy"
+   ],
+   "answer": "for which ― worth",
+   "reason": "pay $50 for 〜（〜に50ドル払う）の for が関係代名詞 which の前に出て for which になる。値段の価値は be worth 〜（〜の価値がある）で表すので、worth が正しい。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問18",
+   "sentence": "The rice balls, which are typically ＿＿ in dried seaweed and ＿＿ with a variety of tasty fillings, continue to sell well, even as the overall consumption of rice, the staple food of Japan, is on the decline.",
+   "choices": [
+    "wrapped ― stuffed",
+    "wrapping ― stuffed",
+    "wrapped ― stuffing",
+    "wrapping ― stuffing"
+   ],
+   "answer": "wrapped ― stuffed",
+   "reason": "おにぎりは海苔に「包まれ」、具が「詰められている」ものなので、どちらも受け身の過去分詞 wrapped / stuffed が並列する形になる。wrapping や stuffing の形では文が完成しない。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問20",
+   "sentence": "The word onigiri is ＿＿ the verb “nigiru,” which means “to press” by hand.",
+   "choices": [
+    "removed from",
+    "eaten by",
+    "derived from",
+    "stood by"
+   ],
+   "answer": "derived from",
+   "reason": "「〜に由来する」は be derived from 〜 という形である。onigiri という言葉が動詞 nigiru（握る）から来ている、という語源の説明なので derived from が合う。"
+  },
+  {
+   "source": "大工大2026一般 前期A2 英語 問22",
+   "sentence": "I hope to work with people who love onigiri and share our values, ＿＿ they are specialty shops or convenience stores, so we can help preserve our rice-eating culture and onigiri.",
+   "choices": [
+    "where",
+    "when",
+    "what",
+    "whether"
+   ],
+   "answer": "whether",
+   "reason": "「専門店であろうとコンビニであろうと」という意味になるよう、whether A or B の whether が入る。後ろに or があるのが目印になる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問1",
+   "sentence": "So, ＿＿",
+   "choices": [
+    "what are you going to do here today?",
+    "how was the food on the plane?",
+    "did you have any trouble finding the apartment?",
+    "are you tired from your workout?"
+   ],
+   "answer": "what are you going to do here today?",
+   "reason": "Andy が「今日はここで何をするの？」と聞いたからこそ、Maria は「疲れているから今日は休みたい」と今日の予定を答えている。前後のやり取りがかみ合うのはこの選択肢だけである。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問2",
+   "sentence": "I know you’d rather ＿＿, but they’ll have something you can eat.",
+   "choices": [
+    "visit Tokyo",
+    "fly first-class",
+    "experience regional cuisine",
+    "go by bus"
+   ],
+   "answer": "experience regional cuisine",
+   "reason": "後ろに「でもコンビニにも食べられる物はあるよ」と続くので、本当はもっと別の食事をしたかったという内容が入る。「郷土料理を味わいたい」を入れるのが自然である。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問11",
+   "sentence": "When traveling abroad, it is important to follow safety guidelines, and you should be ＿＿ of local laws and customs.",
+   "choices": [
+    "aware",
+    "bored",
+    "capable",
+    "critical"
+   ],
+   "answer": "aware",
+   "reason": "be aware of で「〜を意識している・知っている」という意味になり、現地の法律や習慣を知っておくべきだという文脈に合う。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問12",
+   "sentence": "She has lived in the city for many years, so she is ＿＿ to the noise and crowded streets.",
+   "choices": [
+    "dedicated",
+    "adjust",
+    "used",
+    "devote"
+   ],
+   "answer": "used",
+   "reason": "be used to 〜 で「〜に慣れている」という意味である。長年住んでいるので騒音や混雑に慣れている、という流れになる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問13",
+   "sentence": "The project was ＿＿ no means easy, but the team managed to complete it on time.",
+   "choices": [
+    "of",
+    "by",
+    "at",
+    "over"
+   ],
+   "answer": "by",
+   "reason": "by no means で「決して〜ない」という強い否定の熟語である。「決して簡単ではなかったが」という文意になる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問14",
+   "sentence": "As the fashion industry grows and trends change, brands constantly introduce new designs to ＿＿ with each other.",
+   "choices": [
+    "give",
+    "confuse",
+    "resemble",
+    "compete"
+   ],
+   "answer": "compete",
+   "reason": "ブランド同士が新しいデザインを出し合うのは、互いに競争するためである。compete with で「〜と競争する」となる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問15",
+   "sentence": "The team wants to achieve success, so they ＿＿ an effort to collaborate effectively.",
+   "choices": [
+    "stand",
+    "make",
+    "run",
+    "cut"
+   ],
+   "answer": "make",
+   "reason": "make an effort で「努力する」という熟語である。effort と結びつく動詞は make と決まっている。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問16",
+   "sentence": "While its structure and purpose may seem unclear to some, it offers valuable opportunities for individuals to connect ＿＿ others and enrich their lives.",
+   "choices": [
+    "of",
+    "at",
+    "with",
+    "as"
+   ],
+   "answer": "with",
+   "reason": "connect with 〜 で「〜とつながる」という意味である。人々が他者とつながる機会を提供する、という文の流れに合う。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問17",
+   "sentence": "Recognizing the value of social education in strengthening the social infrastructure further emphasized its ＿＿ in society.",
+   "choices": [
+    "importantly",
+    "importance",
+    "importation",
+    "imported"
+   ],
+   "answer": "importance",
+   "reason": "直前が所有格 its なので、後ろには名詞が必要である。importance（重要性）が入り、「その重要性がさらに強調された」となる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問18",
+   "sentence": "Established in 2020 with support from Masuda City, Yuta-Lab ＿＿ a significant role by providing “third spaces,” which are places outside of home, school, or the workplace, where people can gather.",
+   "choices": [
+    "throws",
+    "affects",
+    "conducts",
+    "plays"
+   ],
+   "answer": "plays",
+   "reason": "play a role で「役割を果たす」という熟語である。Yuta-Lab が重要な役割を果たしている、という内容になる。"
+  },
+  {
+   "source": "大工大2026一般 前期B 英語 問19",
+   "sentence": "Motivated by their initial success, the group organized a second festival independently, demonstrating their ＿＿ organizational abilities.",
+   "choices": [
+    "growing",
+    "failing",
+    "ignoring",
+    "disappearing"
+   ],
+   "answer": "growing",
+   "reason": "1回目の成功に刺激を受け、2回目は自分たちだけで開催できたので、組織力が「伸びている」ところを見せたことになる。growing が合う。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問1",
+   "sentence": "Well, I like the people in the club and they do a lot of useful and ＿＿ things.",
+   "choices": [
+    "fascinate",
+    "fascinating",
+    "fascinated",
+    "fascinatingly"
+   ],
+   "answer": "fascinating",
+   "reason": "空所の後ろの things（こと）を修飾する語が入る。クラブの活動は人を「魅了する」側なので、現在分詞 fascinating（魅力的な）が正しい。fascinated は「魅了された」という受け身の意味になり合わない。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問2",
+   "sentence": "He’s a great teacher and gives us a lot of support and good advice. ＿＿",
+   "choices": [
+    "I’m sure he needs your advice",
+    "I’m sure you don’t need support",
+    "I’m not so sure about him",
+    "I’m sure you’ll like him a lot"
+   ],
+   "answer": "I’m sure you’ll like him a lot",
+   "reason": "直前で村山先生はすばらしい先生で、支援や良い助言をくれるとほめられている。その流れを受けて「きっと先生のことを気に入るよ」と相手にすすめる文が自然な締めになる。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問9",
+   "sentence": "For a shiny metallic surface, the light is not absorbed ＿＿, and it gets reflected.",
+   "choices": [
+    "hardly",
+    "either",
+    "both",
+    "too"
+   ],
+   "answer": "either",
+   "reason": "否定文で「〜もまた…ない」を表すのは either である。光沢のある表面も光を吸収しない、という流れになる。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問10",
+   "sentence": "Since more energy is reflected from ＿＿, it absorbs less energy than ＿＿.",
+   "choices": [
+    "the shiny can ― the black painted can",
+    "the light colored can ― the shiny metallic can",
+    "the dark metallic can ― the dark and dull colored can",
+    "the black painted can ― the lighter colored can"
+   ],
+   "answer": "the shiny can ― the black painted can",
+   "reason": "光沢のある缶は光を反射するのでエネルギーの吸収が少なく、黒い缶は光と熱をほぼ完全に吸収する。「より多く反射される光沢のある缶」が「黒く塗った缶」より吸収が少ない、という組み合わせになる。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問13",
+   "sentence": "Five of the 15 books were ＿＿ the list last week, but have entered it this week.",
+   "choices": [
+    "up to",
+    "not on",
+    "across from",
+    "out with"
+   ],
+   "answer": "not on",
+   "reason": "後ろに「今週リストに入った」とあるので、先週はリストに載っていなかったはずである。were not on the list（リストに載っていなかった）が入る。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問15",
+   "sentence": "This week’s third-ranked book is written by a ＿＿ of authors.",
+   "choices": [
+    "twice",
+    "double",
+    "second",
+    "pair"
+   ],
+   "answer": "pair",
+   "reason": "「2人組」は a pair of authors の pair で表す。twice や double では「2人組」という意味にならない。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問16",
+   "sentence": "Last week, Misleading Mary was ranked below The Sister Cried, but the former book has ＿＿ up over the latter this week.",
+   "choices": [
+    "declined",
+    "dropped",
+    "jumped",
+    "fell"
+   ],
+   "answer": "jumped",
+   "reason": "先週14位から今週4位へ順位が上がり、6位の本を追い越した。「跳ね上がった」という意味の jumped が合う。declined・dropped・fell はいずれも下がる意味である。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問18",
+   "sentence": "Perhaps the number 7 is just lucky because of superstition more than anything else — a belief passed on from generation to generation until it finally becomes widely ＿＿.",
+   "choices": [
+    "accept",
+    "to accept",
+    "accepting",
+    "accepted"
+   ],
+   "answer": "accepted",
+   "reason": "「広く受け入れられるようになる」という受け身の文である。becomes の後ろには過去分詞 accepted が入り、widely はその間に挟まれた副詞である。"
+  },
+  {
+   "source": "大工大2026一般 後期D 英語 問25",
+   "sentence": "The golden poison frog is small, at most only five centimeters ＿＿ length.",
+   "choices": [
+    "at",
+    "from",
+    "in",
+    "on"
+   ],
+   "answer": "in",
+   "reason": "大きさや寸法を表すときは in length のように in＋名詞の形を使う。「体長は最大でも5センチほど」という意味になる。"
+  },
+  {
+   "source": "大工大2025一般 前期A1 英語 問1",
+   "sentence": "Terminal 1 is quite crowded, isn’t it? ＿＿",
+   "choices": [
+    "Are you traveling somewhere interesting?",
+    "You’d better hurry if you don’t want to be late.",
+    "Can I have a large black coffee?",
+    "Did you lose something?"
+   ],
+   "answer": "Are you traveling somewhere interesting?",
+   "reason": "空所の後ろで Thomas が自分の行き先（ニューヨークへ出張で戻る）を答えているので、直前では行き先を尋ねる質問がされているはず。「面白いところへ旅行するの？」が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期A1 英語 問16",
+   "sentence": "Sushi chefs, in particular, enjoy considerably higher incomes than they ＿＿ at home.",
+   "choices": [
+    "doing",
+    "do",
+    "are",
+    "have been"
+   ],
+   "answer": "do",
+   "reason": "前の「高い収入を得る」という動詞の繰り返しを避ける代動詞が入る。主語 they に対して一般動詞を受けるのは do で、「国内で得るよりも」という意味になる。"
+  },
+  {
+   "source": "大工大2025一般 前期A1 英語 問17",
+   "sentence": "After graduating ＿＿ university, she worked at a major shoe sales company.",
+   "choices": [
+    "in",
+    "with",
+    "from",
+    "by"
+   ],
+   "answer": "from",
+   "reason": "「大学を卒業する」は graduate from 〜 という決まった形を使う。from が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期A1 英語 問18",
+   "sentence": "Agriculture, Forestry and Fisheries Ministry data show that there were 159,000 such outlets as of 2021, more than six times as ＿＿ as in 2006.",
+   "choices": [
+    "much",
+    "many",
+    "well",
+    "more"
+   ],
+   "answer": "many",
+   "reason": "比べられているのは日本食レストランの「数」で、数えられるものの数の比較なので as many as を使う。「2006年の6倍以上の数」という意味になる。"
+  },
+  {
+   "source": "大工大2025一般 前期A1 英語 問22",
+   "sentence": "In contrast to the popularity of ＿＿ employment, restaurants in Japan are suffering from a shortage of ＿＿.",
+   "choices": [
+    "domestic / employers",
+    "domestic / employees",
+    "overseas / employers",
+    "overseas / employees"
+   ],
+   "answer": "overseas / employees",
+   "reason": "前半は海外就職の人気との対比なので overseas、後半で国内の店が不足に苦しんでいるのは働く人なので employees。ペアは overseas / employees になる。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問1",
+   "sentence": "He’s OK. Actually, he’s found a new job, so ＿＿.",
+   "choices": [
+    "he’s quite happy at the moment",
+    "he’s been feeling very ill recently",
+    "he doesn’t like listening to music",
+    "he’s extremely disappointed and bored"
+   ],
+   "answer": "he’s quite happy at the moment",
+   "reason": "新しい仕事が見つかったという話の流れで、後ろでも「うれしそうで幸せそうだ」と説明されている。「今はとても幸せだ」という内容が合う。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問2",
+   "sentence": "Oh, ＿＿!",
+   "choices": [
+    "she loves music, too",
+    "she sounds very unkind",
+    "that was really nice of her",
+    "I’m sure he’s going to enjoy working with her"
+   ],
+   "answer": "that was really nice of her",
+   "reason": "直前に、本屋の店長が Daigo にパン屋の求人を教えて応募を勧めてくれたという親切な行動が語られている。その感想として「本当に親切だった」が自然につながる。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問11",
+   "sentence": "Something is wrong with this scanner. I’m afraid it ＿＿.",
+   "choices": [
+    "must to repair",
+    "must repairing",
+    "needs to repair",
+    "needs repairing"
+   ],
+   "answer": "needs repairing",
+   "reason": "主語のスキャナーは「修理される」側。need ＋ 動詞の-ing形は「〜される必要がある」という意味で、needs repairing は needs to be repaired と同じ意味になる。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問12",
+   "sentence": "Jack, you ＿＿ tell Alice how much your new watch cost.",
+   "choices": [
+    "had not better",
+    "had better not",
+    "had not better to",
+    "had better not to"
+   ],
+   "answer": "had better not",
+   "reason": "「〜しないほうがよい」は had better not ＋ 動詞の原形で表す。not は better の後ろに置き、後ろに to は付けない。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問13",
+   "sentence": "Why don’t you write down my phone number before you ＿＿?",
+   "choices": [
+    "forget",
+    "don’t forget",
+    "will forget",
+    "won’t forget"
+   ],
+   "answer": "forget",
+   "reason": "before の後ろは時を表す節なので、未来のことでも will を使わず現在形で表す。forget が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問14",
+   "sentence": "＿＿ with her sister, Emily is easy to ＿＿.",
+   "choices": [
+    "Comparing / talking",
+    "Comparing / talk to",
+    "Compared / talking",
+    "Compared / talk to"
+   ],
+   "answer": "Compared / talk to",
+   "reason": "Emily は「比べられる」側なので Compared with 〜 を使う。また「話しやすい人」は easy to talk to の形にする。ペアは Compared / talk to。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問15",
+   "sentence": "I get my dentist ＿＿ my teeth ＿＿.",
+   "choices": [
+    "check / every three months",
+    "check / three months each",
+    "to check / every three months",
+    "to check / three months each"
+   ],
+   "answer": "to check / every three months",
+   "reason": "「人に〜してもらう」は get ＋ 人 ＋ to ＋ 動詞の原形の形にする。頻度は every three months（3か月ごとに）と表す。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問16",
+   "sentence": "He was in ＿＿ a hurry that he left his smartphone ＿＿.",
+   "choices": [
+    "such / behind",
+    "such / back",
+    "so / behind",
+    "so / back"
+   ],
+   "answer": "such / behind",
+   "reason": "「あわてていたので〜した」は in such a hurry that 〜 の形。「置き忘れる・置いていく」は leave 〜 behind を使う。ペアは such / behind。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問17",
+   "sentence": "Oliver ＿＿ read the first page of the book when he ＿＿ reading it.",
+   "choices": [
+    "has hardly / got tired of",
+    "has hardly / fed up with",
+    "had hardly / got tired of",
+    "had hardly / fed up with"
+   ],
+   "answer": "had hardly / got tired of",
+   "reason": "「〜するかしないかのうちに…した」は had hardly ＋ 過去分詞 〜 when … の形で過去完了を使う。「飽きる」は got tired of で表す。ペアは had hardly / got tired of。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問19",
+   "sentence": "The actor is ＿＿ a rising number of wealthy Chinese tourists who visit Japan primarily for medical services.",
+   "choices": [
+    "among",
+    "between",
+    "under",
+    "through"
+   ],
+   "answer": "among",
+   "reason": "be among 〜 で「〜のうちの1人（1つ）である」という意味になる。彼女は医療目的で来日する裕福な中国人観光客が増える中、その1人だという文脈に合う。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問20",
+   "sentence": "The number ＿＿ during the pandemic but is now steadily climbing back.",
+   "choices": [
+    "fall",
+    "dropped",
+    "down",
+    "rose"
+   ],
+   "answer": "dropped",
+   "reason": "パンデミックの間は患者数が減り、今は回復しつつあるという流れ。過去の出来事なので過去形の dropped（減った）が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問21",
+   "sentence": "We ensure swift service and utmost privacy from check-in to departure, as patients want to avoid ＿＿ others.",
+   "choices": [
+    "to encounter",
+    "to be encountered",
+    "encountering",
+    "being encountered"
+   ],
+   "answer": "encountering",
+   "reason": "avoid の後ろには動名詞が来る。患者はクリニックで他の人と「出会う」ことを避けたいので、能動の encountering が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期A2 英語 問26",
+   "sentence": "In recent years, the consumption style of Chinese visitors to Japan has been changing, as they have started placing ＿＿ emphasis on experiences ＿＿ shopping.",
+   "choices": [
+    "not so much / as",
+    "not so much / rather than",
+    "more / as",
+    "more / rather than"
+   ],
+   "answer": "more / rather than",
+   "reason": "「買い物よりも体験に重点を置くようになった」という文脈なので、more emphasis on experiences rather than shopping（買い物よりもむしろ体験を重視する）の形が合う。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問1",
+   "sentence": "We’ve got to seriously think about some energy-saving strategies we can ＿＿ to decrease our electricity usage.",
+   "choices": [
+    "give away",
+    "carry out",
+    "break down",
+    "turn off"
+   ],
+   "answer": "carry out",
+   "reason": "電気使用量を減らすために「実行できる」省エネ戦略という文脈なので、「実行する」という意味の carry out が入る。他の句動詞では意味が通らない。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "How much do they cost?",
+    "What kind of functions do they have?",
+    "When did you see those advertisements?",
+    "What’s the best model?"
+   ],
+   "answer": "What kind of functions do they have?",
+   "reason": "空所の次に来る Linda の発言が、スリープモードなどの機能を具体的に説明している。機能の説明が来るのは、その前に機能について尋ねる質問があったからだと分かる。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問11",
+   "sentence": "The word ka-i-ka ＿＿ three meanings: “open shelves” to indicate the storage rooms, “enlightenment” to promote art, and “flowering” of artists’ talent.",
+   "choices": [
+    "consists",
+    "contains",
+    "collects",
+    "completes"
+   ],
+   "answer": "contains",
+   "reason": "ka-i-ka という言葉が3つの意味を「含んでいる」という文なので contains が入る。consists は of とセットで使う語で、この形では使えない。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問12",
+   "sentence": "The first floor is open to the public, while works in the basement are ＿＿ to hotel guests only.",
+   "choices": [
+    "necessary",
+    "essential",
+    "careless",
+    "accessible"
+   ],
+   "answer": "accessible",
+   "reason": "1階は一般公開、地下の作品は宿泊客だけが「見られる」という内容。「利用・観覧できる」という意味の accessible が only と結びついて意味が通る。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問16",
+   "sentence": "These cooperatives, primarily located in mountainous areas and ＿＿ remote islands, provide new residents with work by dispatching them to different workplaces seasonally, such as brewing sake in winter or working at local inns in summer.",
+   "choices": [
+    "within",
+    "among",
+    "below",
+    "on"
+   ],
+   "answer": "on",
+   "reason": "「島の上にある」という位置関係は前置詞 on で表す。on remote islands（離島に）が自然な表現になる。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問17",
+   "sentence": "As a special measure, these cooperatives are exempt from central governmental ＿＿ and can dispatch employees with just a notification, avoiding the usual legal requirements for temporary staffing services.",
+   "choices": [
+    "approve",
+    "approving",
+    "approval",
+    "approver"
+   ],
+   "answer": "approval",
+   "reason": "central governmental という形容詞句の後ろには名詞が続く必要がある。「承認」という名詞 approval が入って「政府の承認を免除される」という意味になる。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問18",
+   "sentence": "We want more people to maintain their ＿＿ with our town after visiting or living here, in addition to attracting new residents.",
+   "choices": [
+    "standards",
+    "records",
+    "ties",
+    "rights"
+   ],
+   "answer": "ties",
+   "reason": "maintain one's ties with 〜 で「〜とのつながりを保つ」という決まった言い方になる。「絆・つながり」を意味する ties が入る。"
+  },
+  {
+   "source": "大工大2025一般 前期B 英語 問19",
+   "sentence": "On November 20, Koya Shimizu from Gunma Prefecture and Kunihiko Tada from Yamanobe, Yamagata Prefecture, were working at Sakuragawa Sake Brewing Co., labeling sake bottles and ＿＿ containers for shipment.",
+   "choices": [
+    "cleaning",
+    "clean",
+    "cleans",
+    "being cleaned"
+   ],
+   "answer": "cleaning",
+   "reason": "labeling sake bottles and 〜 containers と、and の前にある動名詞 labeling と形をそろえる必要がある。「出荷用の容器を洗っている」という意味で cleaning が並列する。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問1",
+   "sentence": "＿＿",
+   "choices": [
+    "Actually, are you sure that was Santa Claus?",
+    "It took him a long time to fly from Finland.",
+    "I saw Santa at the entrance of this theater.",
+    "How long have you believed in Santa?"
+   ],
+   "answer": "Actually, are you sure that was Santa Claus?",
+   "reason": "空所の直後で Jacob が「サンタの衣装を着てはいたけど、怪物みたいだった」と答えている。まず「本当にあれはサンタだったの？」と疑う文を入れると会話が自然につながる。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "Where was the screen you were looking for?",
+    "Did you go to the toilet during the show?",
+    "Was there a long line for snacks?",
+    "How did you find a staff member?"
+   ],
+   "answer": "Was there a long line for snacks?",
+   "reason": "空所の後ろで Jacob が「No, there wasn't.」と答えているので、there was 〜? の形で答えられる疑問文が入る。お菓子を買いに行った話の流れから「お菓子売り場に長い列はあった？」が合う。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問11",
+   "sentence": "The Japan Tourism Agency has announced that the total amount of spending by foreign tourists in 2023 exceeded the ¥5 trillion mark for the first time, reaching the goal ＿＿ by the government the previous year.",
+   "choices": [
+    "set",
+    "sets",
+    "setting",
+    "to set"
+   ],
+   "answer": "set",
+   "reason": "「前年に政府によって設定された目標」という受動の意味になるので、goal の後ろには過去分詞の set が入る（the goal set by the government）。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問12",
+   "sentence": "According to an executive at a major travel company, because wealthy travelers have high expectations for services, it is necessary to provide them with ＿＿ that they can only enjoy in Japan.",
+   "choices": [
+    "signs",
+    "fees",
+    "experiences",
+    "visitors"
+   ],
+   "answer": "experiences",
+   "reason": "富裕層の期待に応えるには「日本でしか楽しめないもの」を提供する必要があるという文脈で、本文全体が「モノ消費から体験消費へ」の流れを述べている。provide them with の後ろには experiences が合う。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問17",
+   "sentence": "Some owners are reluctant to demolish or part with homes that are filled ＿＿ memories.",
+   "choices": [
+    "with",
+    "on",
+    "about",
+    "into"
+   ],
+   "answer": "with",
+   "reason": "homes filled with memories で「思い出の詰まった家」という意味になる。be filled with 〜（〜でいっぱいである）の形を使う。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問18",
+   "sentence": "Wormann, who has traveled across Europe, the United States and Asia, naturally believed that buying a home in a major foreign city would be ＿＿.",
+   "choices": [
+    "empty",
+    "large",
+    "small",
+    "expensive"
+   ],
+   "answer": "expensive",
+   "reason": "大都市で家を買うのは当然「高い」ものだと思っていたが、実際は東京の人気エリアの家を約1,000万円で買えた、という対比の文。空所には expensive が合う。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問19",
+   "sentence": "He often uses his home to ＿＿ friends on weekends.",
+   "choices": [
+    "entertain",
+    "entertainer",
+    "entertained",
+    "entertainment"
+   ],
+   "answer": "entertain",
+   "reason": "use his home to 〜 の to の後ろは動詞の原形が入る。「週末に友人をもてなす」という意味になる entertain が正解。"
+  },
+  {
+   "source": "大工大2025一般 後期D 英語 問24",
+   "sentence": "Breaking down preconceived notions, such as ‘a vacant house doesn’t look ＿＿’ or ‘it won’t ＿＿ anyway,’ might be a step toward solving the vacant house problem.",
+   "choices": [
+    "good / buy",
+    "bad / buy",
+    "good / sell",
+    "bad / sell"
+   ],
+   "answer": "good / sell",
+   "reason": "「空き家は見た目が良くない（doesn't look good）」「どうせ売れない（won't sell anyway）」という先入観を壊すことが解決への一歩だ、という文。組み合わせは good / sell。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問1",
+   "sentence": "＿＿?",
+   "choices": [
+    "Are you excited to see them",
+    "Don’t you think it’s time we make a plan for their visit here",
+    "Do you want to complete your task",
+    "Have you finished all the work you need to do"
+   ],
+   "answer": "Don’t you think it’s time we make a plan for their visit here",
+   "reason": "直後の Norman の「じゃあ、それをやろう（let's do that）」は提案への同意なので、空所には訪問の計画を立てることを提案する文が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問2",
+   "sentence": "＿＿, so we should plan some easy things to do around Kansai.",
+   "choices": [
+    "They often enjoy the outdoors",
+    "After that, my parents will return to the US",
+    "I think they will be very tired when they arrive",
+    "I hope my parents will be comfortable in our house"
+   ],
+   "answer": "I think they will be very tired when they arrive",
+   "reason": "後ろに「関西では無理のない予定を組もう」という結論が続くので、その理由になる「到着したときはとても疲れているはずだ」が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問11",
+   "sentence": "With book sales continuing to ＿＿, bookstores have been disappearing from streets across the country — a serious situation that could rob people of places to interact with books.",
+   "choices": [
+    "cancel",
+    "break",
+    "limit",
+    "decrease"
+   ],
+   "answer": "decrease",
+   "reason": "後半で「書店が街から姿を消している」という結果が述べられているので、原因は本の売り上げが「減り続ける」ことになる。decrease（減少する）が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問17",
+   "sentence": "Even though tourist numbers dropped due to the coronavirus pandemic, there have been some signs of ＿＿.",
+   "choices": [
+    "recovery",
+    "discovery",
+    "development",
+    "experiment"
+   ],
+   "answer": "recovery",
+   "reason": "観光客数が dropped（落ち込んだ）のと反対方向の動きが来る文脈なので、「回復」を表す recovery が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問18",
+   "sentence": "Among the opinions received, desirable gifts included “a thing that makes me happy if someone gives it to me,” “something that can ＿＿ in everyday life” and “something priced between ¥1,000 and ¥2,000.”",
+   "choices": [
+    "use",
+    "be used",
+    "to use",
+    "be using"
+   ],
+   "answer": "be used",
+   "reason": "something は「使われる」側なので、can の後ろには受け身の be used が続く。「日常で使うことができるもの」という意味になる。"
+  },
+  {
+   "source": "大工大2024一般 前期A1 英語 問19",
+   "sentence": "The students also went to events in the ward and sold them ＿＿ person.",
+   "choices": [
+    "to",
+    "with",
+    "in",
+    "of"
+   ],
+   "answer": "in",
+   "reason": "in person は「直接・対面で」という熟語。オンライン販売と対比して、イベントで直接売ったことを表す in が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問1",
+   "sentence": "＿＿?",
+   "choices": [
+    "What about the mother cat",
+    "Where were they before Golden Week",
+    "Which kitten is your favorite",
+    "How long have you had them"
+   ],
+   "answer": "What about the mother cat",
+   "reason": "空所の直後で Narumi が「母猫が現れなかった」と説明しているので、Kelly が尋ねたのは母猫のことだと分かる。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問2",
+   "sentence": "That’s what I was ＿＿.",
+   "choices": [
+    "hoping to",
+    "afraid of",
+    "ready for",
+    "busy with"
+   ],
+   "answer": "afraid of",
+   "reason": "That's what I was afraid of. は「それが心配だった」という決まった表現で、前の「世話しなければ死んでいたかもしれない」という発言への返事になる。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問11",
+   "sentence": "The meeting lasted four and a half hours before we ＿＿ an agreement.",
+   "choices": [
+    "reached",
+    "came",
+    "led",
+    "arrived",
+    "rose"
+   ],
+   "answer": "reached",
+   "reason": "reach an agreement は「合意に達する」という決まった組み合わせ。come や arrive は agreement の前に前置詞が必要で、この形では使えない。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問12",
+   "sentence": "＿＿ Mary opened a file from an unknown person via email, her computer went down.",
+   "choices": [
+    "Due to",
+    "During",
+    "In spite of",
+    "Till",
+    "Once"
+   ],
+   "answer": "Once",
+   "reason": "空所の後ろは主語＋動詞のある文なので、前置詞の Due to などは続けることができない。「〜するとすぐに」という接続詞 Once が入り、意味も合う。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問13",
+   "sentence": "I would like to know ＿＿ Mark mastered three foreign languages in a month.",
+   "choices": [
+    "the way how",
+    "the way which",
+    "the way by which",
+    "how",
+    "in which"
+   ],
+   "answer": "how",
+   "reason": "「どのようにして習得したかを知りたい」は know how 〜 の形で表す。the way と how は意味が重なるので一緒には使えない。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問14",
+   "sentence": "＿＿ what to say, Ken just said, “Thank you,” with his eyes ＿＿ down at the table.",
+   "choices": [
+    "Not knowing / looking",
+    "Not knowing / looked",
+    "Never known / looking",
+    "Never known / looked"
+   ],
+   "answer": "Not knowing / looking",
+   "reason": "分詞構文の否定は Not knowing what to say（何と言えばいいか分からず）。with his eyes looking down は「目を伏せたまま」という付帯状況で、現在分詞を使う。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問15",
+   "sentence": "I ＿＿ all the classes this year ＿＿ that I might not graduate together with you.",
+   "choices": [
+    "attended at / for fear",
+    "attended at / to fear",
+    "attended / for fear",
+    "attended / to fear"
+   ],
+   "answer": "attended / for fear",
+   "reason": "attend は前置詞なしで目的語を取る他動詞。for fear that 〜 は「〜するといけないので」という決まった形で、卒業できないことを心配する文意に合う。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問16",
+   "sentence": "I don’t know what Luth does ＿＿, but I’m sure it has something ＿＿ computers.",
+   "choices": [
+    "in a work / by doing of",
+    "in a work / to do with",
+    "for a living / by doing of",
+    "for a living / to do with"
+   ],
+   "answer": "for a living / to do with",
+   "reason": "do 〜 for a living は「〜で生計を立てる」、have something to do with 〜 は「〜と関係がある」という熟語の組み合わせになる。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問17",
+   "sentence": "If I had studied ＿＿ when I was young, I ＿＿ an easier life now.",
+   "choices": [
+    "computing / might have",
+    "computing / have had",
+    "to compute / might have",
+    "to compute / have had"
+   ],
+   "answer": "computing / might have",
+   "reason": "study の目的語には科目を表す computing が入る。過去の仮定が現在の結果につながる混合型仮定法で、might have an easier life now（今もっと楽な生活を送れただろうに）となる。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問18",
+   "sentence": "What is the secret ＿＿ yaki-imo’s enduring appeal?",
+   "choices": [
+    "among",
+    "behind",
+    "through",
+    "over"
+   ],
+   "answer": "behind",
+   "reason": "the secret behind 〜 は「〜の背後にある秘密・理由」という表現。焼き芋の人気が長く続く理由を問う文脈に合う。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問19",
+   "sentence": "With the expansion of fast food restaurants and convenience stores, however, cheap and appealing snacks became more accessible, and the popularity of yaki-imo ＿＿ once more.",
+   "choices": [
+    "declined",
+    "rose",
+    "stayed",
+    "increased"
+   ],
+   "answer": "declined",
+   "reason": "競合する安くて魅力的な軽食が手に入りやすくなったので、焼き芋の人気は再び衰えたはず。次に自動オーブンの登場が転機として続くことからも declined が合う。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問20",
+   "sentence": "Currently, ＿＿ its stores sell the baked sweet potatoes.",
+   "choices": [
+    "the most",
+    "almost of",
+    "all most of",
+    "almost all of"
+   ],
+   "answer": "almost all of",
+   "reason": "「そのチェーンのほぼ全ての店」は almost all of ＋名詞の形で表す。almost of や all most of は文法的に成り立たない。"
+  },
+  {
+   "source": "大工大2024一般 前期A2 英語 問24",
+   "sentence": "In the past, the leading yaki-imo varieties ＿＿ flaky, but recently, rich and creamy varieties ＿＿ the hearts of consumers.",
+   "choices": [
+    "used to being / have been winning",
+    "used to being / had been won",
+    "used to be / have been winning",
+    "used to be / had been won"
+   ],
+   "answer": "used to be / have been winning",
+   "reason": "「以前の品種はホクホクしていた」は used to be ＋形容詞の形。「消費者の心をつかみ続けている」は現在完了進行形 have been winning で、受け身の had been won では意味が通らない。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問1",
+   "sentence": "I was ＿＿ them!",
+   "choices": [
+    "opposed to",
+    "contributed to",
+    "in love with",
+    "sure about"
+   ],
+   "answer": "in love with",
+   "reason": "Jack は電車のおもちゃをたくさん集めて家中に線路の世界を作っていたと語っているので、「〜が大好きで夢中」という意味の in love with が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "You had a big family!",
+    "Your home must have been huge!",
+    "Your parents were so strict!",
+    "You had such a vivid imagination!"
+   ],
+   "answer": "Your home must have been huge!",
+   "reason": "Jack は「自分の部屋は小さかったけれど、家全体を使わせてもらった」と言っている。部屋が小さいのに家中で遊べたという話への反応として、「家が大きかったんだね」が自然につながる。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問11",
+   "sentence": "Separate statistics have shown that people walk fewer steps in the countryside than in urban areas, where they move around more often ＿＿ means of public transportation than in private cars.",
+   "choices": [
+    "on",
+    "by",
+    "at",
+    "in"
+   ],
+   "answer": "by",
+   "reason": "by means of 〜 は「〜という手段で」という決まった言い方。公共交通機関という手段で移動することを表す by が入る。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問12",
+   "sentence": "Combined, the results show a typical scene of urban consumer ＿＿: people caught in a sudden downpour are apt to buy a cheap umbrella at a convenience store.",
+   "choices": [
+    "behave",
+    "behaves",
+    "behaved",
+    "behavior"
+   ],
+   "answer": "behavior",
+   "reason": "of の後ろには名詞が必要で、選択肢の中で名詞は behavior だけ。scene of consumer behavior で「消費者の行動の光景」という意味になる。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問16",
+   "sentence": "Seven research institutes, including Tohoku University, worked with Yonezawa City’s board of education to reproduce her whole body through such methods ＿＿ DNA analysis and *forensic facial reconstruction.",
+   "choices": [
+    "over",
+    "of",
+    "as",
+    "in"
+   ],
+   "answer": "as",
+   "reason": "such 〜 as ... は「...のような〜」という形で、後ろに DNA analysis などの具体例が続くときに as を使う。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問17",
+   "sentence": "Himiko’s bones were found in a box-shaped stone coffin in the No. 137 Totsukayama grave, built from the latter half of the fifth century, ＿＿ a long-tooth comb and a small knife.",
+   "choices": [
+    "along with",
+    "due to",
+    "more than",
+    "up to"
+   ],
+   "answer": "along with",
+   "reason": "棺の中から骨が長い歯の櫛と小刀「と一緒に」見つかったという文脈なので、along with（〜と一緒に）が合う。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問18",
+   "sentence": "The bones of a man ＿＿ 50 or older were unearthed there.",
+   "choices": [
+    "age",
+    "to age",
+    "aged",
+    "aging"
+   ],
+   "answer": "aged",
+   "reason": "a man aged 50 or older で「50歳以上の男性」という意味になる。年齢を表すときは aged（〜の年齢の）を使う決まった表現。"
+  },
+  {
+   "source": "大工大2024一般 前期B 英語 問19",
+   "sentence": "The National Museum of Nature and Science in Tokyo was commissioned to ＿＿ her nuclear DNA.",
+   "choices": [
+    "destroy",
+    "analyze",
+    "ignore",
+    "erase"
+   ],
+   "answer": "analyze",
+   "reason": "国立科学博物館が彼女の核DNAについて依頼されたのは「分析する」こと。commissioned to analyze で文意が通る。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問1",
+   "sentence": "＿＿",
+   "choices": [
+    "I wish I had invited you",
+    "Thank you for inviting me",
+    "We should go sometime",
+    "You’re welcome to come with me"
+   ],
+   "answer": "Thank you for inviting me",
+   "reason": "直後に「あなたが誘ってくれなければ、家でテレビを見て過ごしていた」と続くので、誘ってくれたことへの感謝を述べる文が入る。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問2",
+   "sentence": "You’re right. ＿＿.",
+   "choices": [
+    "We should save that one for this afternoon",
+    "Let’s skip it for now",
+    "I hadn’t thought about that",
+    "I’m glad we’re so near the entrance"
+   ],
+   "answer": "I hadn’t thought about that",
+   "reason": "直前で相手の指摘に「その通りだ」と同意しているので、自分では思いつかなかったという受け入れる反応が続くのが自然。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問6",
+   "sentence": "To this end, each ride ＿＿ to last three hours, not including a 30-minute break at roughly the halfway point.",
+   "choices": [
+    "is designed",
+    "designs",
+    "is designing",
+    "were designed"
+   ],
+   "answer": "is designed",
+   "reason": "主語の each ride は単数で、ポスターの案内文なので時制は現在形。「3時間続くように設計されている」という受け身の is designed が入る。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問11",
+   "sentence": "Electric heaters are installed on the exteriors, but snow that accumulates on such detailed parts as the steel frame has to be ＿＿ by hand.",
+   "choices": [
+    "removed",
+    "parked",
+    "installed",
+    "created"
+   ],
+   "answer": "removed",
+   "reason": "鉄骨などの細かい部分に積もった雪は手作業で取り除かなければならないという文脈で、by hand（手作業で）と結びつく removed が適切。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問19",
+   "sentence": "He received photos of the grandfather’s life in Kobe, which showed the Lyons house ＿＿ the Guggenheim House.",
+   "choices": [
+    "except for",
+    "owing to",
+    "instead of",
+    "equipped with"
+   ],
+   "answer": "instead of",
+   "reason": "写真に写っていたのはグッゲンハイム邸ではなくライオンス邸だったという文脈で、「〜ではなく」を表す instead of が合う。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問20",
+   "sentence": "“I do not want to insist strongly ＿＿ what the house should be called,” he said.",
+   "choices": [
+    "that",
+    "as",
+    "from",
+    "on"
+   ],
+   "answer": "on",
+   "reason": "insist on 〜 は「〜を強く主張する」という熟語。動詞と前置詞の組み合わせで on が決まる。"
+  },
+  {
+   "source": "大工大2024一般 後期D 英語 問21",
+   "sentence": "“I will hold a huge name transfer ceremony and rename it if the owner of the Lyons house ＿＿ it.”",
+   "choices": [
+    "desire",
+    "desires",
+    "to desire",
+    "desiring"
+   ],
+   "answer": "desires",
+   "reason": "if 節の主語 the owner of the Lyons house は3人称単数で、直説法の文なので時制は現在のまま。3人称単数現在の desires が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問1",
+   "sentence": "But your Japanese is really good. ＿＿",
+   "choices": [
+    "I’m sure you’ll pass it.",
+    "Maybe it’s too hard for you.",
+    "You’re just a beginner.",
+    "You must be nervous."
+   ],
+   "answer": "I’m sure you’ll pass it.",
+   "reason": "Paulは試験まで4週間しかないと不安そうに話しているので、Misaは励ましの言葉をかけるはず。「きっと合格するよ」が自然な励ましになる。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問2",
+   "sentence": "Well, my language exchange group meets every Wednesday. This week we’re going bowling together. ＿＿",
+   "choices": [
+    "How about changing the day of the week you study Japanese?",
+    "I think you should participate in the bowling competition.",
+    "Why don’t you come along and practice your listening?",
+    "You can practice various languages other than English and Japanese."
+   ],
+   "answer": "Why don’t you come along and practice your listening?",
+   "reason": "Paulはリスニングの練習不足を心配していたので、Misaは「一緒に来てリスニングの練習をしたら」と誘うのが流れに合う。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問11",
+   "sentence": "The profit is generated from the ＿＿ between the price at which the nighttime bakery workers buy unsold bread from the bakeries participating in the project and the selling price of the bread at the nighttime bakeries.",
+   "choices": [
+    "income",
+    "loss",
+    "difference",
+    "distance"
+   ],
+   "answer": "difference",
+   "reason": "利益は「買う値段」と「売る値段」の差から生まれる。the difference between A and B（AとBの差）という決まった言い方になる。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問16",
+   "sentence": "For visually impaired people, the sense of touch is an important means of ＿＿ things, and the aim is to include it in art appreciation.",
+   "choices": [
+    "perceiving",
+    "perceived",
+    "perceive",
+    "being perceived"
+   ],
+   "answer": "perceiving",
+   "reason": "means of の of は前置詞なので、後ろは動名詞にする。means of perceiving things で「物を知覚する手段」という意味になる。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問17",
+   "sentence": "It is common for museums and art galleries to have signs everywhere saying, “Please do not touch the artworks,” but this special exhibition featured artworks that could be touched and enjoyed by anyone, ＿＿ whether they had a visual impairment.",
+   "choices": [
+    "as of",
+    "because of",
+    "instead of",
+    "regardless of"
+   ],
+   "answer": "regardless of",
+   "reason": "「視覚障がいがあるかどうかに関係なく、誰でも触れる」が文の内容。regardless of 〜（〜に関係なく）が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問18",
+   "sentence": "The special exhibition was scheduled to be held in autumn of 2020, but was postponed for a year ＿＿ the virus.",
+   "choices": [
+    "so that",
+    "due to",
+    "far from",
+    "for all"
+   ],
+   "answer": "due to",
+   "reason": "延期の理由はウイルスなので、「〜のために・〜のせいで」という原因を表す due to が入る。後ろは名詞 the virus だけなので接続詞は使えない。"
+  },
+  {
+   "source": "大工大2023一般 前期A1 英語 問20",
+   "sentence": "However, organizers decided to go ahead after they set up lots of hand sanitizer dispensers, improved ventilation, ＿＿ the number of visitors and generally took all possible measures to ＿＿ infection.",
+   "choices": [
+    "limited ― promote",
+    "limited ― prevent",
+    "increased ― promote",
+    "increased ― prevent"
+   ],
+   "answer": "limited ― prevent",
+   "reason": "感染対策なので、来場者数は「制限し（limited）」、感染は「防ぐ（prevent）」が正しい組み合わせ。消毒液の設置や換気と同じ方向の対策になる。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問1",
+   "sentence": "Maybe that’s what we should do before we go sightseeing. ＿＿?",
+   "choices": [
+    "What attractions do you want to see today",
+    "How many museums are there in the city",
+    "Do you have any ideas for what we can get",
+    "Would you like to visit a museum first"
+   ],
+   "answer": "Do you have any ideas for what we can get",
+   "reason": "Kenは「着いたらまず食事をしよう」と提案した直後なので、次は「何を食べるかアイデアある？」と聞くのが自然。Lukeもそのあと食事の選択肢を挙げている。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問2",
+   "sentence": "＿＿. That way the food will be ready when you wake up and I’ve finished my shower.",
+   "choices": [
+    "A nap is the best way to deal with travel",
+    "Oh, I prefer not to order delivery food",
+    "Maybe it’s better for you to search before you take a nap",
+    "I’d rather go sightseeing first"
+   ],
+   "answer": "Maybe it’s better for you to search before you take a nap",
+   "reason": "Kenは「昼寝のあとに店を調べる」と言ったが、後ろの「そうすれば起きたときに食事が用意できている」という話は、先に調べて注文しておくことが前提。「昼寝の前に調べたほうがいい」が合う。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問6",
+   "sentence": "However, we were wondering whether you might consider accepting ＿＿.",
+   "choices": [
+    "a position other than market researcher in our Brisbane office",
+    "an alternative position in one of our overseas offices",
+    "a position as a translator in one of our Asian offices",
+    "a position as an Asian market researcher in our Sydney office"
+   ],
+   "answer": "an alternative position in one of our overseas offices",
+   "reason": "後の段落で、アジア各地に開く海外オフィスの研究職を募集していると説明されている。不採用の代わりに提案されているのは、その海外オフィスの別の職である。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問11",
+   "sentence": "It might be better for us to wait till Kevin ＿＿.",
+   "choices": [
+    "will come",
+    "would come",
+    "comes",
+    "had come",
+    "came"
+   ],
+   "answer": "comes",
+   "reason": "till（〜まで）のような時を表す言葉の後ろでは、未来のことでも will を使わず現在形にする。comes が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問12",
+   "sentence": "＿＿ you have any questions, please do not hesitate to contact us.",
+   "choices": [
+    "What if",
+    "If should",
+    "Without",
+    "Were",
+    "Should"
+   ],
+   "answer": "Should",
+   "reason": "「万一ご質問があれば」という丁寧な仮定の文で、if を省略した倒置の形。Should you have any questions は Should が文頭に来る決まった形である。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問13",
+   "sentence": "The audience was ＿＿, as usual about 5,000 people.",
+   "choices": [
+    "many",
+    "much",
+    "large",
+    "lot",
+    "plenty"
+   ],
+   "answer": "large",
+   "reason": "観客の数が約5,000人と多いことを言うので、audience のような人の集まりの大きさには large を使う。a large audience（大勢の観客）という言い方になる。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問14",
+   "sentence": "Ms. Clark is a leader of our project ＿＿ is in charge of ＿＿ a new vacuum cleaner.",
+   "choices": [
+    "whether ― develop",
+    "who ― develop",
+    "whether ― developing",
+    "who ― developing"
+   ],
+   "answer": "who ― developing",
+   "reason": "先行詞は人（Ms. Clark）で主語の働きをするので関係代名詞は who。be in charge of の of は前置詞なので、後ろは動名詞 developing にする。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問15",
+   "sentence": "It was not ＿＿ 11 o’clock in the morning ＿＿ Robert crawled out of bed.",
+   "choices": [
+    "until ― after",
+    "long ― after",
+    "until ― that",
+    "long ― that"
+   ],
+   "answer": "until ― that",
+   "reason": "「午前11時になってようやくベッドから出た」という意味にするには、It was not until 〜 that …（〜して初めて…した）の強調の形を使う。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問16",
+   "sentence": "＿＿ the president nor her plan ＿＿ very popular with some of the employees.",
+   "choices": [
+    "Either ― were",
+    "Neither ― were",
+    "Either ― was",
+    "Neither ― was"
+   ],
+   "answer": "Neither ― was",
+   "reason": "nor と組み合わさるのは Neither（Neither A nor B＝AもBも〜ない）。動詞は近い方の主語 her plan（単数）に合わせて was にする。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問17",
+   "sentence": "Other things ＿＿ equal, the person who exercises regularly ＿＿ better in physical fitness tests.",
+   "choices": [
+    "to be ― performs",
+    "being ― performs",
+    "to be ― performing",
+    "being ― performing"
+   ],
+   "answer": "being ― performs",
+   "reason": "Other things being equal は「他の条件が同じなら」という決まった言い方で、being を使う。後ろの主文の動詞は performs（三人称単数の現在形）が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問19",
+   "sentence": "It even ＿＿ the Innovation Award recognizing notable products in each field.",
+   "choices": [
+    "win",
+    "wins",
+    "won",
+    "is winning"
+   ],
+   "answer": "won",
+   "reason": "文全体は2021年の出来事を語る過去の話なので、動詞も過去形にする。win の過去形 won が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問20",
+   "sentence": "Developed by a Tokyo-based baby tech company, the AI was exposed to the cries of over 200,000 babies from 150 countries to make it possible for the device to ＿＿ the estimates.",
+   "choices": [
+    "come up with",
+    "get along with",
+    "make use of",
+    "take care of"
+   ],
+   "answer": "come up with",
+   "reason": "たくさんの泣き声を学習させた目的は、赤ちゃんの状態の「推定を生み出す」こと。come up with（思いつく・生み出す）が estimates と合う。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問21",
+   "sentence": "It supports a wide ＿＿ of fields such as pregnancy, childbirth, and infancy, and there are many devices and apps that can be linked to smartphones and the internet.",
+   "choices": [
+    "space",
+    "range",
+    "gap",
+    "distance"
+   ],
+   "answer": "range",
+   "reason": "a wide range of 〜 は「幅広い範囲の〜」という決まった言い方。妊娠・出産・乳児期など幅広い分野を支える、という内容に合う。"
+  },
+  {
+   "source": "大工大2023一般 前期A2 英語 問26",
+   "sentence": "Since there is deep-rooted sense that ＿＿ time with your baby is considered affection, there are psychological barriers such as feelings of guilt about ＿＿ time using baby tech.",
+   "choices": [
+    "spending ― saving",
+    "spending ― losing",
+    "changing ― saving",
+    "changing ― losing"
+   ],
+   "answer": "spending ― saving",
+   "reason": "「赤ちゃんと過ごす時間（spending time）が愛情だと考えられている」一方で、ベビーテックで「時間を節約すること（saving time）」に罪悪感がある、という対比の文である。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "What was the easiest part of the test for you?",
+    "Was there anything else that caused your score to be reduced?",
+    "Did your instructor have any positive feedback for you?",
+    "Why do you find it difficult to use your imagination?"
+   ],
+   "answer": "Was there anything else that caused your score to be reduced?",
+   "reason": "このあと George は Sカーブでの失敗という別の減点理由を話し始める。だから Jerry は「他に減点されたことは？」と聞いたはずである。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問5",
+   "sentence": "For the next time he takes the driving test, Jerry suggests to George that he should ＿＿.",
+   "choices": [
+    "try to imagine that he is alone in the car.",
+    "practice daily breathing techniques to reduce stress.",
+    "pay closer attention to the various posted traffic signs.",
+    "consult with the driving instructor."
+   ],
+   "answer": "pay closer attention to the various posted traffic signs.",
+   "reason": "George は標識の見落としで失敗し、Jerry は「標識にもっと注意して」と助言していた。要約文にはその助言の内容が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問11",
+   "sentence": "Experiences in childhood ＿＿ crucial for laterality development.",
+   "choices": [
+    "appear",
+    "appearing",
+    "to appear",
+    "appearance"
+   ],
+   "answer": "appear",
+   "reason": "主語 Experiences（複数）の動詞が空所で、「〜であるように見える」という意味の appear が形容詞 crucial につながる。複数形の主語なので原形 appear が入る。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問12",
+   "sentence": "As it was unknown whether that kind of laterality can be obtained at any growth stage, the scientists hatched and raised fish with their food provided for them up to a certain age, so that 4-month-old and 8-month-old young fish and 12-month-old adults could then be made to hunt ＿＿ their own for the first time to observe their behavioral patterns.",
+   "choices": [
+    "by",
+    "in",
+    "on",
+    "for"
+   ],
+   "answer": "on",
+   "reason": "on one’s own は「自力で・自分だけで」という決まった言い方。餌を与えられて育った魚が初めて自分で狩りをさせられた、という内容に合う。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問16",
+   "sentence": "A number of businesses have begun new projects to ＿＿ the looming challenge.",
+   "choices": [
+    "cope with",
+    "deal for",
+    "insist on",
+    "contribute to"
+   ],
+   "answer": "cope with",
+   "reason": "cope with 〜 は「〜に対処する」という熟語で、迫っている課題（the looming challenge）に取り組むという内容に合う。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問17",
+   "sentence": "It disassembles the remainder ＿＿ materials of different types, such as resin and copper.",
+   "choices": [
+    "up",
+    "into",
+    "between",
+    "during"
+   ],
+   "answer": "into",
+   "reason": "disassemble 〜 into … は「〜を…に分解する」という言い方。残りの部分を樹脂や銅など種類の違う素材に分解する、という内容になる。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問18",
+   "sentence": "The government’s New Energy and Industrial Technology Development Organization (NEDO) has estimated that the ＿＿ of solar panels falling into disuse in a single year will peak sometime around 2036 at 170,000 to 280,000 tons.",
+   "choices": [
+    "power",
+    "export",
+    "prediction",
+    "volume"
+   ],
+   "answer": "volume",
+   "reason": "後ろに 170,000 to 280,000 tons（トン数）があるので、空所には「量」を表す volume が入る。the volume of 〜 で「〜の量」になる。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問19",
+   "sentence": "Used panels above and beyond processing capabilities ＿＿ to landfills.",
+   "choices": [
+    "will assign",
+    "will be assigning",
+    "will be assigned",
+    "will be assign"
+   ],
+   "answer": "will be assigned",
+   "reason": "主語のパネルは処理能力を超えた分が埋立地へ「送られる」側なので、受け身の形にする。will be assigned が文法的に正しい受け身の未来形である。"
+  },
+  {
+   "source": "大工大2023一般 前期B 英語 問22",
+   "sentence": "There is the option of reusing them, but ＿＿ buyers would want panels of older models that come with ＿＿ power generation efficiency.",
+   "choices": [
+    "few ― poorer",
+    "few ― greater",
+    "any ― poorer",
+    "any ― greater"
+   ],
+   "answer": "few ― poorer",
+   "reason": "but の前が再利用の話で、後はそれが難しい理由が来る。「発電効率がより低い（poorer）旧型を欲しがる買い手はほとんどいない（few）」という組み合わせになる。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問2",
+   "sentence": "＿＿. Well, that project leader used to be in my department, and she is pretty demanding.",
+   "choices": [
+    "No problem.",
+    "No thanks.",
+    "Not bad at all.",
+    "Not to mention."
+   ],
+   "answer": "No problem.",
+   "reason": "Katy が「誘ってくれてありがとう」と言った直後なので、Jack の返事はお礼への応答になる。「どういたしまして」という意味の No problem. が合う。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問7",
+   "sentence": "He discovered that the “smartphone zombies” ＿＿ how the other participants walked, and suggested that anticipating human movement helps groups of people cooperate and make decisions.",
+   "choices": [
+    "affected",
+    "directed",
+    "effected",
+    "reflected"
+   ],
+   "answer": "affected",
+   "reason": "スマホを見ながら歩く人が、他の参加者の歩き方に「影響を与えた」という内容。affect（影響を与える）の過去形 affected が入る。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問8",
+   "sentence": "Every kid knows that moving your body can help you see things ＿＿.",
+   "choices": [
+    "closely",
+    "differently",
+    "easily",
+    "shortly"
+   ],
+   "answer": "differently",
+   "reason": "この研究の題は「かがむと見え方が変わる」で、体を動かすと物が「違って」見えるという話。differently（違って・異なるように）が入る。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問9",
+   "sentence": "Hajime Kimata, who runs an allergy clinic in Osaka, discovered that extensive kissing with a fellow human being can ＿＿ allergic reactions.",
+   "choices": [
+    "cause",
+    "protect",
+    "recover",
+    "reduce"
+   ],
+   "answer": "reduce",
+   "reason": "見出しに「キスは花粉症を防ぐ」とあり、キスでアレルギー反応が「減る」という研究。reduce（減らす）が入る。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問10",
+   "sentence": "In other words, they make joints work ＿＿.",
+   "choices": [
+    "hard",
+    "slippery",
+    "smoothly",
+    "together"
+   ],
+   "answer": "smoothly",
+   "reason": "バナナの皮に含まれるゲルが関節にもあり、関節が「滑らかに」動く助けになるという話。work smoothly（滑らかに働く）になる。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問11",
+   "sentence": "Apparently, the SpeechJammer’s echo effect ＿＿ the speaker and causes them to clam up immediately.",
+   "choices": [
+    "amuses",
+    "disturbs",
+    "vibrates",
+    "pushes"
+   ],
+   "answer": "disturbs",
+   "reason": "自分の声が遅れて聞こえると話し手は「混乱して」黙ってしまうという仕組み。disturbs（かき乱す・混乱させる）が内容に合う。"
+  },
+  {
+   "source": "大工大2023一般 後期D 英語 問13",
+   "sentence": "Since the “Grand Millionaire” tends to have stronger cards than the other players, he/she is more likely to maintain his/her ＿＿.",
+   "choices": [
+    "domination",
+    "destination",
+    "discrimination",
+    "duration"
+   ],
+   "answer": "domination",
+   "reason": "強いカードを持ち続ける大富豪は、ゲームでの「優位・支配」を保ちやすいという内容。maintain his/her domination（優位を保つ）になる。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問1",
+   "sentence": "＿＿, so nothing has changed since then.",
+   "choices": [
+    "But these days I am completely fine with snakes",
+    "I’ve grown up and learned to love snakes",
+    "Snakes have become my favorite animal",
+    "Even now I’m terrified of snakes"
+   ],
+   "answer": "Even now I’m terrified of snakes",
+   "reason": "後ろが「だから何も変わっていない」なので、今も昔と同じ状態のはず。小学生の頃ヘビが怖かったのだから、「今でもヘビが怖い」が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問11",
+   "sentence": "He said many of his customers come back because they are ＿＿ with the cuts and other services ＿＿ there.",
+   "choices": [
+    "pleased ― provided",
+    "pleased ― providing",
+    "pleasing ― provided",
+    "pleasing ― providing"
+   ],
+   "answer": "pleased ― provided",
+   "reason": "人はサービスに「満足する」側なので pleased、サービスは「提供される」側なので過去分詞の provided。be pleased with 〜（〜に満足する）の形になる。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問16",
+   "sentence": "Microchips inserted under the skin are currently limited to such tasks ＿＿ opening doors and paying for small items, like drinks.",
+   "choices": [
+    "in",
+    "on",
+    "as",
+    "to"
+   ],
+   "answer": "as",
+   "reason": "「〜のような仕事」という例示は such 〜 as ... の形で表す。such tasks as opening doors ... で「ドアを開けることのような仕事」になる。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問17",
+   "sentence": "Humans are moving in a direction toward mutating into cyborgs to ＿＿ capabilities beyond their normal limits.",
+   "choices": [
+    "acquire",
+    "deny",
+    "confine",
+    "reduce"
+   ],
+   "answer": "acquire",
+   "reason": "to は目的（〜するために）で、後ろは「通常の限界を超えた能力」。サイボーグ化の目的は能力を「手に入れる」ことなので acquire が合う。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問18",
+   "sentence": "However, people are allowed ＿＿ self-injections for insulin and other purposes, so self-insertion of microchips is acceptable.",
+   "choices": [
+    "give",
+    "giving",
+    "given",
+    "to give"
+   ],
+   "answer": "to give",
+   "reason": "be allowed to do は「〜することが許されている」という決まった形。to give（自分で注射する）が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A1 英語 問23",
+   "sentence": "However, such a move ＿＿ be accepted in Japan because Confucian values state that you ＿＿ harm the body given to you by your parents.",
+   "choices": [
+    "may ― must",
+    "may ― must not",
+    "may not ― must",
+    "may not ― must not"
+   ],
+   "answer": "may not ― must not",
+   "reason": "儒教の価値観が理由で受け入れられない話なので前半は may not（〜ないかもしれない）。親からもらった体については「傷つけてはならない」ので must not が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問1",
+   "sentence": "＿＿",
+   "choices": [
+    "You must have the wrong number.",
+    "May I have your phone number?",
+    "There is no one by that name here.",
+    "Can you say that again, please?"
+   ],
+   "answer": "Can you say that again, please?",
+   "reason": "犬が吠えていて最初のあいさつが聞き取れなかった場面。後ろで Jason が名乗り直しているので、「もう一度言ってください」と頼んだはずだと分かる。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "That’s fine. I’m not a fan of spicy food anyway.",
+    "I can’t seem to find your online menu.",
+    "How many flavors of sauce do you have?",
+    "What time do you expect the next truck?"
+   ],
+   "answer": "That’s fine. I’m not a fan of spicy food anyway.",
+   "reason": "激辛（3つの炎）のソースが品切れだと聞いた直後の発言で、後ろでは辛さ控えめのソースで注文している。「辛い物は好きではないから大丈夫」が流れに合う。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問11",
+   "sentence": "James demanded that his name ＿＿ to the list.",
+   "choices": [
+    "add",
+    "added",
+    "be added",
+    "adding",
+    "adds"
+   ],
+   "answer": "be added",
+   "reason": "demand that ... の後ろでは動詞は原形にする決まり（仮定法）。名前は「加えられる」側なので受け身の原形 be added が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問12",
+   "sentence": "There are many similarities between your body and ＿＿ of a chimpanzee.",
+   "choices": [
+    "bodies",
+    "theirs",
+    "those",
+    "that",
+    "these"
+   ],
+   "answer": "that",
+   "reason": "比べているのは単数の your body。繰り返しを避ける言い方は that of 〜（〜の体）で、単数を受ける that が入る。those は複数用。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問13",
+   "sentence": "William insists ＿＿ starting his own company after finishing the undergraduate degree.",
+   "choices": [
+    "him on",
+    "on him",
+    "him in",
+    "in him",
+    "that"
+   ],
+   "answer": "on him",
+   "reason": "insist on 〜（〜を強く主張する）の on が先に来て、その後ろに「彼が会社を始めること」という意味の him starting ... が続く形。on him が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問14",
+   "sentence": "As ＿＿ as my sister is concerned, slow and steady ＿＿ the race.",
+   "choices": [
+    "far ― wins",
+    "far ― loss",
+    "long ― wins",
+    "long ― loss"
+   ],
+   "answer": "far ― wins",
+   "reason": "as far as 〜 is concerned は「〜に関する限り」という決まり文句。後ろはことわざ slow and steady wins the race（ゆっくり着実な者が勝つ）なので wins が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問15",
+   "sentence": "We ＿＿ no sooner arrived at home ＿＿ we heard a cry for help.",
+   "choices": [
+    "have ― than",
+    "have ― after",
+    "had ― than",
+    "had ― after"
+   ],
+   "answer": "had ― than",
+   "reason": "no sooner ... than 〜 は「〜するとすぐに…」という決まった組み合わせで、no sooner の前は had＋過去分詞の形にする。had ― than が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問16",
+   "sentence": "The problem is not so ＿＿ educational ＿＿ social.",
+   "choices": [
+    "much ― than",
+    "much ― as",
+    "more ― than",
+    "more ― as"
+   ],
+   "answer": "much ― as",
+   "reason": "not so much A as B は「AというよりむしろB」という決まった形。educational より social だと言っているので much ― as が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問17",
+   "sentence": "Aya never decides ＿＿ without ＿＿ her mother.",
+   "choices": [
+    "nothing ― to consult",
+    "nothing ― consulting",
+    "anything ― to consult",
+    "anything ― consulting"
+   ],
+   "answer": "anything ― consulting",
+   "reason": "never のような否定の文では something ではなく anything を使う。without の後ろは動名詞にするので consulting（相談すること）が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問20",
+   "sentence": "Since 2011, he has held about 15 cooking classes a month, teaching cooking tips such as thoroughly wiping off the blood and water to ＿＿ the fish smell and using bones to make the broth, on top of teaching knife skills.",
+   "choices": [
+    "get rid of",
+    "keep hold of",
+    "take advantage of",
+    "make use of"
+   ],
+   "answer": "get rid of",
+   "reason": "血や水を拭き取る目的は魚のにおいを「取り除く」こと。get rid of 〜（〜を取り除く）が意味に合う。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問21",
+   "sentence": "It used to be mostly women in their 40s, but amid the pandemic, men in their 30s have also begun attending classes, as they spend more time in the kitchen or go fishing in ＿＿ to be outside.",
+   "choices": [
+    "the absence",
+    "the past",
+    "an effort",
+    "a trap"
+   ],
+   "answer": "an effort",
+   "reason": "in an effort to do は「〜しようと努めて」という決まりの言い方。外に出ようとして釣りに行く、という流れに合う。"
+  },
+  {
+   "source": "大工大2022一般 前期A2 英語 問22",
+   "sentence": "However, the annual seafood consumption per person has been ＿＿ a downward trend since peaking in fiscal 2001 at 40.2 kilograms, and in fiscal 2018, it was 23.9 kilograms, according to the Agriculture, Forestry and Fisheries Ministry.",
+   "choices": [
+    "on",
+    "between",
+    "from",
+    "along"
+   ],
+   "answer": "on",
+   "reason": "「下向きの傾向にある」は be on a downward trend という決まった言い方。前置詞は on を使う。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問2",
+   "sentence": "＿＿",
+   "choices": [
+    "What else do you need to do",
+    "Are there a lot of rooms in your new house",
+    "Do you need to hire a moving company to pack your belongings into boxes",
+    "Why are you going to move to such a big house"
+   ],
+   "answer": "What else do you need to do",
+   "reason": "Steve が「電話を数回かけるだけ」と言ったのを受けて、後ろでは窓の採寸など他の作業が次々に出てくる。「他に何をする必要があるの？」と聞いたはずだと分かる。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問11",
+   "sentence": "Those with glaucoma suffer ＿＿ partial vision loss, poor eyesight and can even become blind because of intraocular pressure and other variables that can damage the optic nerve.",
+   "choices": [
+    "by",
+    "among",
+    "from",
+    "for"
+   ],
+   "answer": "from",
+   "reason": "「〜（病気や症状）に苦しむ」は suffer from 〜 という決まった形。前置詞は from を使う。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問12",
+   "sentence": "The research ＿＿ published in an online version of a U.S. medical journal on November 6.",
+   "choices": [
+    "had",
+    "was",
+    "has",
+    "are"
+   ],
+   "answer": "was",
+   "reason": "研究は「発表される」側なので受け身にする。主語 The research は単数で、過去の出来事なので was published が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問16",
+   "sentence": "She helped him realize he does not need to be macho to be a man or follow outdated dating scripts that dictate he must pay ＿＿ dinner.",
+   "choices": [
+    "with",
+    "for",
+    "of",
+    "from"
+   ],
+   "answer": "for",
+   "reason": "「〜の代金を払う」は pay for 〜 という決まった形。夕食代を払うので for が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問17",
+   "sentence": "She is a self-declared feminist who challenged the gender stereotypes he learned growing up in Japan, which itself is a poor performer when it ＿＿ to gender equality.",
+   "choices": [
+    "says",
+    "works",
+    "comes",
+    "goes"
+   ],
+   "answer": "comes",
+   "reason": "when it comes to 〜 は「〜のことになると」という決まり文句。動詞は comes が入る。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問18",
+   "sentence": "＿＿ the option for men to take their wife’s surname, 96 percent of Japanese women assume their husband’s name.",
+   "choices": [
+    "Because",
+    "However",
+    "Once",
+    "Despite"
+   ],
+   "answer": "Despite",
+   "reason": "空所の後ろは「妻の姓を選ぶ選択肢」という名詞のかたまりだけ。名詞の前に置けるのは前置詞の Despite（〜にもかかわらず）だけ。"
+  },
+  {
+   "source": "大工大2022一般 前期B 英語 問24",
+   "sentence": "Like when I recently heard that my colleague who is becoming a father next month saw what I did and decided to take time off to ＿＿ his newborn, that makes me happy.",
+   "choices": [
+    "put off",
+    "take over",
+    "carry out",
+    "look after"
+   ],
+   "answer": "look after",
+   "reason": "赤ちゃんのために休みを取る目的は赤ちゃんの「世話をする」こと。look after（〜の世話をする）が意味に合う。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問7",
+   "sentence": "Black holes are extremely massive space objects ＿＿ gravity is so powerful that not even light escapes.",
+   "choices": [
+    "which",
+    "whose",
+    "when",
+    "what"
+   ],
+   "answer": "whose",
+   "reason": "後ろの gravity（重力）は space objects のもの。「その重力がとても強い」という持ち主の関係を表すのは whose。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問8",
+   "sentence": "Researchers found that new observations of Cygnus X-1 showed it is 21 ＿＿ our sun’s mass.",
+   "choices": [
+    "circles",
+    "rounds",
+    "doubles",
+    "times"
+   ],
+   "answer": "times",
+   "reason": "「太陽の質量の21倍」は 21 times our sun’s mass と、times を使って表す決まりの言い方。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問15",
+   "sentence": "Extinction of wildlife species is a serious problem for the entire ＿＿.",
+   "choices": [
+    "ecosystem",
+    "industry",
+    "nation",
+    "population"
+   ],
+   "answer": "ecosystem",
+   "reason": "野生生物の絶滅が問題になる相手は自然全体の仕組み、つまり ecosystem（生態系）。entire ecosystem で「生態系全体」になる。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問20",
+   "sentence": "Analysts say that it is important to re-imagine how cities are designed and built so that planners can ＿＿ to the challenges posed by increasing urbanization and climate change.",
+   "choices": [
+    "respond",
+    "reserve",
+    "resemble",
+    "respect"
+   ],
+   "answer": "respond",
+   "reason": "「課題に対応する」は respond to the challenges という決まった組み合わせ。respond が入る。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問21",
+   "sentence": "If properly designed, urban green spaces even small ones can lower ＿＿ air temperatures, boost bio-diversity, and provide a whole range of health and social benefits.",
+   "choices": [
+    "surround",
+    "surrounded",
+    "surrounding",
+    "to surround"
+   ],
+   "answer": "surrounding",
+   "reason": "空所は名詞 air temperatures を説明する位置。「周囲の気温」は surrounding air temperatures と、形容詞の働きをする surrounding で表す。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問22",
+   "sentence": "In the 20th century, the average temperature in six large cities in Japan including Tokyo and Nagoya, increased by 2-3 degrees Celsius, compared to a global ＿＿ of 0.6 degrees.",
+   "choices": [
+    "effect",
+    "warming",
+    "standard",
+    "average"
+   ],
+   "answer": "average",
+   "reason": "前半の平均気温（2〜3度上昇）と比べているのは世界全体の「平均」。a global average of 0.6 degrees（世界平均0.6度）が合う。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問24",
+   "sentence": "The ＿＿ breeze felt when walking through a city park on a hot summer’s night is an example of radiation ＿＿ in action.",
+   "choices": [
+    "warm ― cooling",
+    "warm ― warming",
+    "cool ― cooling",
+    "cool ― warming"
+   ],
+   "answer": "cool ― cooling",
+   "reason": "公園で感じるそよ風は「涼しい」風で、それは radiation cooling（放射冷却）が働いている例だと説明されている。cool ― cooling のペアになる。"
+  },
+  {
+   "source": "大工大2022一般 後期D 英語 問30",
+   "sentence": "They ＿＿ possess animal features, ＿＿ some resemble inanimate objects such as an umbrella.",
+   "choices": [
+    "always ― without",
+    "often ― but",
+    "seldom ― except",
+    "never ― or"
+   ],
+   "answer": "often ― but",
+   "reason": "前半「動物の特徴を持つことが多い」と後半「傘のような無生物に似ているものもいる」は対比の関係。often（しばしば）と逆接の but のペアが合う。"
+  },
+  {
+   "answer": "What kind of food do you like to get there?",
+   "choices": [
+    "Can we find a convenience store to buy some snacks?",
+    "What kind of food do you like to get there?",
+    "How do we find some place to take a rest?",
+    "Why do you stick to sitting on a bench there?"
+   ],
+   "reason": "直後に Sharon が「食べやすい物が好きで、串に刺さった物なら何でもいい」と自分の好みを答えているので、Tyler は「そこでどんな食べ物が好き？」と聞いたはず。",
+   "sentence": "That sounds great! ＿＿",
+   "source": "大工大2021一般 前期A1 英語 問2"
+  },
+  {
+   "answer": "use the stairs",
+   "choices": [
+    "stop by the counter",
+    "use the stairs",
+    "bring your ID card with you",
+    "buy some drinks beforehand"
+   ],
+   "reason": "エレベーターが2階に止まらないので、2階にあるラウンジへ行くには階段を使うしかない。",
+   "sentence": "When coming to the Study Lounge, please ＿＿, as the elevator in the main lobby does not stop at the second floor.",
+   "source": "大工大2021一般 前期A1 英語 問7"
+  },
+  {
+   "answer": "not to be wrapped",
+   "choices": [
+    "wrap",
+    "be wrapped",
+    "not to wrap",
+    "not to be wrapped"
+   ],
+   "reason": "後ろに「バーコードや値札を付けられない」とあるので、焼きたてパンは包まれていないことが多いという意味になる。パンは「包まれる」側なので受け身にし、tend not to be wrapped（包まれない傾向がある）の形にする。",
+   "sentence": "As products like freshly baked bread tend ＿＿, making it impossible to attach barcodes or price tags to them, it often takes time for cashiers to determine the sum, causing long lines.",
+   "source": "大工大2021一般 前期A1 英語 問16"
+  },
+  {
+   "answer": "if",
+   "choices": [
+    "if",
+    "though",
+    "as",
+    "while"
+   ],
+   "reason": "ask の後ろで「〜かどうか」を表すには if（whether）を使う。「作れるかどうか聞かれた」という内容になる。",
+   "sentence": "For that reason, when the president, who formerly worked at a large electronics corporation, was asked ＿＿ his company could create a device to quickly scan products at bakeries, he jumped at the offer.",
+   "source": "大工大2021一般 前期A1 英語 問17"
+  },
+  {
+   "answer": "to",
+   "choices": [
+    "for",
+    "in",
+    "to",
+    "from"
+   ],
+   "reason": "lead 人 to 〜 は「人を〜（という決定）に導く」という形で、前置詞は to を使う。",
+   "sentence": "Another factor that led him ＿＿ the decision is the fact that his company had accumulated know-how on image identification technology, as it had developed a camera-mounted system to check whether textiles made of Banshu-ori fabric — a local specialty in Hyogo Prefecture — are properly woven in accordance with design drawings.",
+   "source": "大工大2021一般 前期A1 英語 問18"
+  },
+  {
+   "answer": "many / large",
+   "choices": [
+    "many / large",
+    "much / large",
+    "many / small",
+    "much / small"
+   ],
+   "reason": "types は数えられる名詞なので as many as を使う。後ろは「大勢の客」なので a large number of customers の形になる。",
+   "sentence": "At large bakeries that sell as ＿＿ as 100 types of products, the system allows even new part-timers to quickly handle a ＿＿ number of customers.",
+   "source": "大工大2021一般 前期A1 英語 問20"
+  },
+  {
+   "answer": "quite far away from",
+   "choices": [
+    "much further than",
+    "in the same neighborhood as",
+    "quite far away from",
+    "extremely close to"
+   ],
+   "reason": "Kazuki は会社の近くに引っ越したいと考えているので、今の家は新しい会社からかなり離れているはず。「かなり離れて」という意味の quite far away from が合う。",
+   "sentence": "Your present home seems to be ＿＿ your new company’s office.",
+   "source": "大工大2021一般 前期A2 英語 問1"
+  },
+  {
+   "answer": "Why don’t you live around the city center?",
+   "choices": [
+    "Why don’t you live around the city center?",
+    "You can afford to buy an eco-friendly car, can’t you?",
+    "Is the air in Osaka cleaner than in the past?",
+    "Which do you prefer, Osaka or Tokyo?"
+   ],
+   "reason": "後ろで Kazuki が「東京より安いけど空気の質が心配」と、中心部に住まない理由を説明しているので、Sarah は「中心部に住んだら？」と勧めたはず。",
+   "sentence": "I heard the rent is generally quite reasonable in the city. ＿＿",
+   "source": "大工大2021一般 前期A2 英語 問2"
+  },
+  {
+   "answer": "facing",
+   "choices": [
+    "face",
+    "faced",
+    "are facing",
+    "facing"
+   ],
+   "reason": "文の動詞は後ろの mean なので、空所は difficulties を説明する分詞にする。「自治体が直面している財政難」という意味の facing が入る。",
+   "sentence": "Financial difficulties ＿＿ local governments mean that almost 80 percent of the repairs have yet to be carried out.",
+   "source": "大工大2021一般 前期A2 英語 問11"
+  },
+  {
+   "answer": "place",
+   "choices": [
+    "action",
+    "part",
+    "place",
+    "care"
+   ],
+   "reason": "take place は「行われる」という熟語。防災の日に全国でプログラムが「行われる」という意味になる。",
+   "sentence": "A bathhouse in Osaka’s Abeno Ward carried out a training session for evacuations on September 1, which is known as Disaster Prevention Day, when many anti-disaster programs take ＿＿ throughout the nation.",
+   "source": "大工大2021一般 前期A2 英語 問16"
+  },
+  {
+   "answer": "survived",
+   "choices": [
+    "to survive",
+    "survived",
+    "surviving",
+    "survivors"
+   ],
+   "reason": "that の後ろには動詞が必要で、地震は過去の出来事なので過去形の survived（災害を生き延びた）が入る。",
+   "sentence": "Immediately following the Great Hanshin Earthquake, public bathhouses that ＿＿ the disaster in Kobe were made open to residents.",
+   "source": "大工大2021一般 前期A2 英語 問17"
+  },
+  {
+   "answer": "to",
+   "choices": [
+    "from",
+    "to",
+    "with",
+    "beyond"
+   ],
+   "reason": "accessible to 〜 は「〜が利用できる」という決まった組み合わせで、前置詞は to を使う。",
+   "sentence": "The prefectural government has started discussions to conclude an agreement with a group comprising 371 bathhouses in the prefecture to make bathhouses accessible ＿＿ residents for free during emergencies.",
+   "source": "大工大2021一般 前期A2 英語 問18"
+  },
+  {
+   "answer": "cuts / protected their head",
+   "choices": [
+    "gains / drank water",
+    "gains / protected their head",
+    "cuts / drank water",
+    "cuts / protected their head"
+   ],
+   "reason": "地震で電気が止まることは cuts power と表す。洗面器は頭を守るために使う物なので、後ろは protected their head（頭を守った）が合う。",
+   "sentence": "Based on the assumption that an earthquake ＿＿ power, about 60 elementary school children and others living nearby ＿＿ with bath pails as he lit up the bathroom with a headlamp.",
+   "source": "大工大2021一般 前期A2 英語 問21"
+  },
+  {
+   "answer": "How long is that bus ride",
+   "choices": [
+    "How long do you have to take the 7 train",
+    "How far is the party location from your house",
+    "How long is that bus ride",
+    "How long do you intend to stay at the party for"
+   ],
+   "reason": "後ろで Nick が「渋滞がなければ約40分」と所要時間を答えているので、Anne はバスに乗っている時間を聞いたはず。",
+   "sentence": "I see. ＿＿?",
+   "source": "大工大2021一般 前期B 英語 問2"
+  },
+  {
+   "answer": "thereby reducing the number of ticket colors to two",
+   "choices": [
+    "thereby reducing the number of ticket colors to two",
+    "which increases the number of ticket categories",
+    "basically maintaining the current number of ticket colors",
+    "essentially abandoning the color system altogether"
+   ],
+   "reason": "チケットは4色あり、そのうち2色を廃止するので、結果として色の数は2つに減る。他の選択肢は「増える・維持する・全部やめる」で、2色だけ廃止する内容と合わない。",
+   "sentence": "Additionally, we have decided to completely do away with two colors of tickets, ＿＿.",
+   "source": "大工大2021一般 前期B 英語 問7"
+  },
+  {
+   "answer": "failure",
+   "choices": [
+    "discourage",
+    "failure",
+    "miss",
+    "interrupt"
+   ],
+   "reason": "in case of の後ろには名詞が来る。「携帯電話の故障に備えて」という意味になる failure（故障）が合う。",
+   "sentence": "Write down important phone numbers to include in your emergency kit in case of cellphone ＿＿.",
+   "source": "大工大2021一般 前期B 英語 問13"
+  },
+  {
+   "answer": "to automate",
+   "choices": [
+    "automating",
+    "automate",
+    "automation",
+    "to automate"
+   ],
+   "reason": "allow＋目的語＋to do は「〜が…できるようにする」という形。stores の後ろなので to automate が入る。",
+   "sentence": "Cashless payments will also allow stores ＿＿ sales estimates and banks to cut back on costly automated teller machine networks.",
+   "source": "大工大2021一般 前期B 英語 問16"
+  },
+  {
+   "answer": "whom",
+   "choices": [
+    "which",
+    "whom",
+    "where",
+    "what"
+   ],
+   "reason": "先行詞は人（the elderly）で、of の後ろには目的格の whom を使う。some of whom で「そのうちの一部は」という意味になる。",
+   "sentence": "That proportion rises with the elderly, some of ＿＿ stick to using cash as a way to prevent wasteful spending.",
+   "source": "大工大2021一般 前期B 英語 問17"
+  },
+  {
+   "answer": "with",
+   "choices": [
+    "with",
+    "on",
+    "at",
+    "for"
+   ],
+   "reason": "be familiar with 〜 は「〜に慣れている・詳しい」という決まった組み合わせで、前置詞は with を使う。",
+   "sentence": "It’s easy to use for young people, but elderly people are not familiar ＿＿ it.",
+   "source": "大工大2021一般 前期B 英語 問18"
+  },
+  {
+   "answer": "Did you inquire at your local train station?",
+   "choices": [
+    "Could you be more specific about when you lost it?",
+    "Did you inquire at your local train station?",
+    "You kept the bag with you at all times, didn’t you?",
+    "Are you sure you didn’t leave your bag at home?"
+   ],
+   "reason": "後ろで John が「I did（聞いたよ）, but they said ...」と答えているので、係員は「最寄りの駅に問い合わせましたか」と yes / no で答えられる質問をしたはず。",
+   "sentence": "I see. ＿＿",
+   "source": "大工大2021一般 後期D 英語 問2"
+  },
+  {
+   "answer": "such an exciting adventure",
+   "choices": [
+    "not necessary any more",
+    "similar to urban living",
+    "such an exciting adventure",
+    "an extremely dangerous activity"
+   ],
+   "reason": "後ろに「みんなに大自然を体験してほしい」とあるので、キャンプは前向きに評価されているはず。「とてもわくわくする冒険」が合う。",
+   "sentence": "Camping is ＿＿, so Eades Pines wants everyone to be able to experience the great outdoors.",
+   "source": "大工大2021一般 後期D 英語 問7"
+  },
+  {
+   "answer": "securing",
+   "choices": [
+    "lacking",
+    "reducing",
+    "securing",
+    "excluding"
+   ],
+   "reason": "difficulty of 〜ing の形で、「後継者を確保することの難しさ」が減少の要因だという内容になる。secure（確保する）の動名詞 securing が合う。",
+   "sentence": "As most dairy farming households are family-run businesses, labor shortages and the difficulty of ＿＿ successors are major factors behind the decline.",
+   "source": "大工大2021一般 後期D 英語 問13"
+  },
+  {
+   "answer": "during",
+   "choices": [
+    "when",
+    "during",
+    "since",
+    "till"
+   ],
+   "reason": "空所の後ろは名詞（their short lifetimes）なので、期間を表す前置詞 during（〜の間）が入る。when や since は後ろに文が必要。",
+   "sentence": "Adult cicadas live for only about a month before they die, but they certainly make their presence felt ＿＿ their short lifetimes.",
+   "source": "大工大2021一般 後期D 英語 問16"
+  },
+  {
+   "answer": "were not",
+   "choices": [
+    "were",
+    "had been",
+    "were not",
+    "had not been"
+   ],
+   "reason": "後ろが would feel と仮定法の形になっていて、「もしセミがいなかったら寂しいだろう」という実際とは反対の意味になるので、否定の were not が入る。",
+   "sentence": "But if they ＿＿ there, it would feel kind of lonely.",
+   "source": "大工大2021一般 後期D 英語 問17"
+  },
+  {
+   "answer": "in terms of",
+   "choices": [
+    "on top of",
+    "in terms of",
+    "on behalf of",
+    "in charge of"
+   ],
+   "reason": "in terms of 〜 は「〜の点で」という意味。形・大きさ・色などの点で種ごとに違う、という内容に合う。",
+   "sentence": "Each species varies ＿＿ shape, size, color, call, habitat, behavior, what time of year they emerge and what type of trees they suck sap from.",
+   "source": "大工大2021一般 後期D 英語 問18"
+  },
+  {
+   "answer": "The call / the way",
+   "choices": [
+    "The call / the reason",
+    "The call / the way",
+    "The word / the reason",
+    "The word / the way"
+   ],
+   "reason": "鳴き声（call）そのものは同じでも、聞こえ方（the way people hear it）は地域によって違う、という直後の説明と合う組み合わせ。",
+   "sentence": "＿＿ is the same, but ＿＿ people hear it is different.",
+   "source": "大工大2021一般 後期D 英語 問23"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問1",
+   "sentence": "That sounds OK. ＿＿",
+   "choices": [
+    "Do the trains depart regularly?",
+    "How long does it take?",
+    "What’s the transfer like?",
+    "Is it too busy at lunchtime?"
+   ],
+   "answer": "What’s the transfer like?",
+   "reason": "次の Louise の発言は「8分あるから乗り換えは可能だが少し慌ただしい。大きな駅で混んでいる」という乗り換えの様子の説明なので、空所は乗り換えがどんな様子か尋ねる文になる。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問2",
+   "sentence": "I would use Park Station to get to work before my position changed at work, so I’m ＿＿ it.",
+   "choices": [
+    "concerned about",
+    "familiar with",
+    "famous for",
+    "aware of"
+   ],
+   "answer": "familiar with",
+   "reason": "以前は通勤で使っていた駅なので「よく知っている」はず。be familiar with 〜 は「〜に詳しい・なじみがある」という熟語。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問3",
+   "sentence": "William and Louise seem to have missed their train because ＿＿.",
+   "choices": [
+    "they had coffee together at a busy café",
+    "they had a bad connection online",
+    "they waited in line for a beverage",
+    "they tried to find an alternative route"
+   ],
+   "answer": "they waited in line for a beverage",
+   "reason": "コーヒーを買おうとして混んだ店で列に並び、時間を無駄にしたために電車に乗り遅れた、と会話で述べられている。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問4",
+   "sentence": "William and Louise will take the Park Station route because ＿＿.",
+   "choices": [
+    "Bank Station is expected to be overcrowded",
+    "Park Station has more nice shops than Bank Station",
+    "they can get to their destination faster than the other route",
+    "they will need fewer changes than the other route"
+   ],
+   "answer": "Bank Station is expected to be overcrowded",
+   "reason": "Bank Station は大きくて人が多く、乗り換えも慌ただしいと説明されている。駅が小さく分かりやすい Park Station 経由を選ぶ理由は、混雑を避けられることになる。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問13",
+   "sentence": "Indeed, a recent survey by the Japan Foundation also found that Japanese pop culture ＿＿ anime, manga, pop music and fashion topped the list of reasons for American students to learn Japanese for the first time.",
+   "choices": [
+    "in case",
+    "such as",
+    "apart from",
+    "so long as"
+   ],
+   "answer": "such as",
+   "reason": "後ろに anime, manga など具体例が並んでいるので、例を挙げる such as（〜など）が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問14",
+   "sentence": "“Japan’s economic presence once motivated many people to study Japanese, but now, the reasons ＿＿ people’s interest in the language have diversified,” she said.",
+   "choices": [
+    "below",
+    "from",
+    "behind",
+    "to"
+   ],
+   "answer": "behind",
+   "reason": "「〜の背後にある理由」は reasons behind 〜 という形で表す。前置詞は behind を使う。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問16",
+   "sentence": "However, a certain number of lighthouses remain necessary to ensure that ships safely ＿＿ the seas around Japan.",
+   "choices": [
+    "improve",
+    "navigate",
+    "exist",
+    "operate"
+   ],
+   "answer": "navigate",
+   "reason": "船が海を安全に進むことなので、navigate the seas（海を航行する）が合う動詞。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問17",
+   "sentence": "The time and effort ＿＿ to maintain and inspect lighthouses has also been another factor behind the closures or mergers.",
+   "choices": [
+    "require",
+    "to require",
+    "required",
+    "requiring"
+   ],
+   "answer": "required",
+   "reason": "time and effort は「必要とされる」側なので、過去分詞 required で後ろから説明する形になる。"
+  },
+  {
+   "source": "大工大2020一般 前期A1 英語 問18",
+   "sentence": "Therefore, to counter the argument that “lighthouses are ＿＿ needed,” the JCG has started to convey lighthouses’ charms by positioning them as tourist attractions and raising public awareness of their significance.",
+   "choices": [
+    "no longer",
+    "much longer",
+    "any more",
+    "ever more"
+   ],
+   "answer": "no longer",
+   "reason": "「灯台はもう必要ない」という主張に反論する場面なので、no longer（もはや〜ない）が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問1",
+   "sentence": "Speaking of snowboards, we should go to the snowboard rental shop soon, Jay. ＿＿",
+   "choices": [
+    "How was your breakfast?",
+    "What’s the weather forecast for today?",
+    "How much snow did we get last night?",
+    "Is the snowboard you rented at the shop good?"
+   ],
+   "answer": "What’s the weather forecast for today?",
+   "reason": "次の Jay の返事は「良くない。今季は暖かくて雪の状態が悪い。今日は晴れで最高3度」という天気の話なので、空所は今日の天気予報を尋ねる文になる。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問2",
+   "sentence": "The slopes here are all marked as intermediate and advanced, but over on the east side there’s a slope that would be ＿＿ for beginners.",
+   "choices": [
+    "intentional",
+    "numerous",
+    "suitable",
+    "difficult"
+   ],
+   "answer": "suitable",
+   "reason": "初心者向けの斜面の話なので「適した」という意味の suitable が入る。difficult では初心者向けにならない。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問3",
+   "sentence": "Steve and Jay decide to take the gondola because ＿＿.",
+   "choices": [
+    "the gondola station is closer to their first destination than the bus station",
+    "the gondola station is located near the restaurant where they had breakfast",
+    "only the gondola can reach the east side of the mountain",
+    "the gondola takes them to the east side of the mountain faster than the bus"
+   ],
+   "answer": "the gondola station is closer to their first destination than the bus station",
+   "reason": "ゴンドラの駅は最初に行くレンタルショップのすぐそばにあると Steve が言っている。だからバスより最初の目的地に近いことが理由になる。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問4",
+   "sentence": "Steve and Jay agree that ＿＿.",
+   "choices": [
+    "Jay should have paid for their breakfast instead of Steve",
+    "it is fair for Jay to pay for lunch for Steve as he owes Steve for his breakfast",
+    "their lunch will cost much more than the breakfast at the resort hotel",
+    "they should pay for their own meals after Jay pays back his debt to Steve"
+   ],
+   "answer": "their lunch will cost much more than the breakfast at the resort hotel",
+   "reason": "山のレストランは朝食の店よりずっと高いと Jay が指摘し、その前提で「昼食は割り勘、明日の朝食は Jay 負担」という精算に2人が合意している。他の選択肢は実際の取り決めと食い違う。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問11",
+   "sentence": "The benefits of sleep go beyond mere rest, and it is now ＿＿ a way to improve worker motivation and creativity.",
+   "choices": [
+    "prevented from",
+    "known to",
+    "recognized as",
+    "decreased by"
+   ],
+   "answer": "recognized as",
+   "reason": "「〜として認識されている」は be recognized as 〜 の形。後ろに a way が続く形に合うのは recognized as だけ。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問16",
+   "sentence": "Masterpieces by many artists can now be downloaded and used freely from a museum in Aichi Prefecture, which has posted more than 1,200 works of art ＿＿ copyrights have expired.",
+   "choices": [
+    "whose",
+    "whom",
+    "which",
+    "what"
+   ],
+   "answer": "whose",
+   "reason": "空所の後ろは copyrights have expired と文が続くので、所有を表す関係代名詞 whose（その著作権が切れた作品）が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問17",
+   "sentence": "However, the museum requires that users make clear that the artwork is owned by the museum and whether it ＿＿ or not.",
+   "choices": [
+    "trims",
+    "is trimmed",
+    "trimmed",
+    "is trimming"
+   ],
+   "answer": "is trimmed",
+   "reason": "作品は「トリミングされる」側なので受け身にする。whether it is trimmed or not（トリミングされたかどうか）の形になる。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問18",
+   "sentence": "That means museum operators are trying to strictly ＿＿ the use of images of artwork they own.",
+   "choices": [
+    "enforce",
+    "allow",
+    "forbid",
+    "control"
+   ],
+   "answer": "control",
+   "reason": "利用申請を事前に審査するなど、画像の使用を厳しく「管理する」という意味なので、strictly と結びつく control が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期A2 英語 問21",
+   "sentence": "The 2017 survey showed that museum operators are concerned about the possibility that “allowing free use of images could lead to ＿＿ number of visitors, because people would ＿＿ just by viewing the photos.”",
+   "choices": [
+    "an increased ― be satisfied",
+    "an increased ― not be satisfied",
+    "a decreased ― be satisfied",
+    "a decreased ― not be satisfied"
+   ],
+   "answer": "a decreased ― be satisfied",
+   "reason": "運営側の心配は、写真を見るだけで満足して来館者が減ること。だから decreased（減った）と be satisfied（満足する）のペアになる。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問2",
+   "sentence": "Well, ＿＿.",
+   "choices": [
+    "For about half a year.",
+    "I’ve decided on a few modifications.",
+    "I found a new place of employment.",
+    "I haven’t made any alterations."
+   ],
+   "answer": "I’ve decided on a few modifications.",
+   "reason": "Ben に「どんな食生活の変更をしたか」と聞かれ、Don はこの後で具体的な変更内容を説明するので、「いくつか変更を決めた」が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問7",
+   "sentence": "You’ll have a chance to observe the brand-new audio-visual equipment in our classrooms, ＿＿.",
+   "choices": [
+    "which was set up twenty years ago",
+    "that serve as a distraction for our students",
+    "which was just recently installed",
+    "that have been used for generations"
+   ],
+   "answer": "which was just recently installed",
+   "reason": "equipment は単数扱いで、直前に brand-new（最新の）とあるので、「最近設置されたばかり」という which was just recently installed が合う。他は動詞の形や内容が合わない。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問12",
+   "sentence": "After resuming growth in 2010, it successfully restored per-capita-consumption volume in 2011 to the point where it had been before the ＿＿.",
+   "choices": [
+    "growths",
+    "increases",
+    "shortages",
+    "declines"
+   ],
+   "answer": "declines",
+   "reason": "成長が戻って消費量が元の水準に回復したという流れなので、元に戻る前の出来事は「減少」のはず。declines（減少）が入る。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問16",
+   "sentence": "The throng of foreign visitors ＿＿ to board appeared somewhat resentful as the bus departed, leaving them standing in scorching heat.",
+   "choices": [
+    "enable",
+    "possible",
+    "inability",
+    "unable"
+   ],
+   "answer": "unable",
+   "reason": "visitors を後ろから説明する位置で「乗ることができなかった」という意味になるのは形容詞 unable。unable to board で文が完成する。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問17",
+   "sentence": "The island was forced to ＿＿ entry to tourists for up to six months.",
+   "choices": [
+    "deny",
+    "allow",
+    "recommend",
+    "welcome"
+   ],
+   "answer": "deny",
+   "reason": "環境悪化のため島は観光客の立ち入りを拒まざるを得なかった。deny entry（入場を拒む）が合う。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問18",
+   "sentence": "In Kamakura, a popular destination for foreign tourists, traffic congestion ＿＿ a serious issue, primarily on weekends.",
+   "choices": [
+    "become",
+    "has become",
+    "becoming",
+    "to become"
+   ],
+   "answer": "has become",
+   "reason": "主語 traffic congestion の後ろで文を完成させるには動詞の形が必要で、現在の深刻な問題になっているという意味では現在完了 has become が合う。"
+  },
+  {
+   "source": "大工大2020一般 前期B 英語 問22",
+   "sentence": "＿＿ such problems, efforts are under way here in Japan to ＿＿ visitors from converging during certain seasons and times of day.",
+   "choices": [
+    "Corresponding to ― invite",
+    "Instead of ― prevent",
+    "In response to ― discourage",
+    "With regard to ― welcome"
+   ],
+   "answer": "In response to ― discourage",
+   "reason": "問題への「対応として」が In response to、訪問客が集中するのを「思いとどまらせる」が discourage visitors from converging（discourage 人 from 〜ing）の形になる。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問6",
+   "sentence": "＿＿",
+   "choices": [
+    "Yeah, my brother doesn’t travel much.",
+    "Really? What’s so bad about it?",
+    "Sorry that you can’t book flights through us.",
+    "But I can keep an eye on special offers."
+   ],
+   "answer": "But I can keep an eye on special offers.",
+   "reason": "割引は家族以外に使えないと聞いて Christy が残念がった後で Koyuki が代わりの申し出をし、Christy が「親切にありがとう」と答えている。特別セールに目を光らせておくという申し出が合う。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問14",
+   "sentence": "Since Greg’s age and Alex’s age will always differ by 3 years, 3 is the ＿＿.",
+   "choices": [
+    "most",
+    "matter",
+    "constant",
+    "variable"
+   ],
+   "answer": "constant",
+   "reason": "年齢は変わっても差の3年はいつも同じままなので、変わらない数を表す constant（定数）が入る。variable は変わる数のこと。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問15",
+   "sentence": "The ＿＿ tells us how many times we need to multiply the ＿＿.",
+   "choices": [
+    "base ― exponent",
+    "exponent ― base",
+    "three ― nine",
+    "two ― three"
+   ],
+   "answer": "exponent ― base",
+   "reason": "直前の文で2が base、指数が exponent と定義されている。何回かけるかを教えてくれるのは exponent で、かけられる数が base になる。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問16",
+   "sentence": "Zero is ＿＿ positive ＿＿ negative.",
+   "choices": [
+    "either ― or",
+    "not ― but",
+    "neither ― nor",
+    "both ― and"
+   ],
+   "answer": "neither ― nor",
+   "reason": "0より大きい数が正、小さい数が負と定義されているので、0は正でも負でもない。neither ... nor 〜（どちらでもない）が入る。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問20",
+   "sentence": "Not only this, but you also literally cannot act ＿＿, in spite of all your conscious efforts or will power.",
+   "choices": [
+    "at all",
+    "either",
+    "otherwise",
+    "anyway"
+   ],
+   "answer": "otherwise",
+   "reason": "自分像に合わない行動は文字通り「それ以外のやり方では」できない、という意味なので otherwise（他のやり方で）が入る。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問24",
+   "sentence": "In fact, it is not possible to think about a particular situation to accomplish, as ＿＿ as you hold a negative concept of self.",
+   "choices": [
+    "far",
+    "long",
+    "much",
+    "soon"
+   ],
+   "answer": "long",
+   "reason": "「〜している限り」という条件は as long as 〜 で表す。否定的な自己像を持っている限り不可能だ、という文になる。"
+  },
+  {
+   "source": "大工大2020一般 後期D 英語 問30",
+   "sentence": "This has ＿＿ meanings in Western countries, but in Japan expressing tatemae occurs on a daily basis, and it doesn’t have a rude meaning; far from it, knowing how to express tatemae and honne at the right time is considered a virtue.",
+   "choices": [
+    "active",
+    "communicative",
+    "effective",
+    "negative"
+   ],
+   "answer": "negative",
+   "reason": "日本では失礼な意味はないと対比されているので、西洋では「否定的な」意味を持つはず。negative が入る。"
+  },
+  {
+   "answer": "Can you remember the location?",
+   "choices": [
+    "Unfortunately, it is closed today.",
+    "Can you remember the location?",
+    "Sorry, I have to go now.",
+    "How about going shopping together again?"
+   ],
+   "reason": "次に Karen が「この方向からは来たことがない」と場所の話を続けているので、Emily は場所を覚えているか聞いたはず。「場所を覚えている？」が合う。",
+   "sentence": "Oh, you mean the Park Café. ＿＿",
+   "source": "大工大2019一般 前期A1 英語 問1"
+  },
+  {
+   "answer": "accessible",
+   "choices": [
+    "accessible",
+    "different",
+    "flexible",
+    "occupied"
+   ],
+   "reason": "be accessible from 〜 で「〜から行ける・アクセスできる」という意味になる。駐車場からそのカフェに行けるかという話なので accessible が合う。",
+   "sentence": "Isn’t it also ＿＿ from the car park at the shopping mall?",
+   "source": "大工大2019一般 前期A1 英語 問2"
+  },
+  {
+   "answer": "due to",
+   "choices": [
+    "as for",
+    "due to",
+    "contrary to",
+    "but for"
+   ],
+   "reason": "後ろの competition（競争）が店の数が減った理由になっているので、理由を表す due to（〜のために）が入る。",
+   "sentence": "However, the number of home appliance stores has fallen sharply ＿＿ competition from large electronics retail chains, which sell a wider range of products at lower prices.",
+   "source": "大工大2019一般 前期A1 英語 問11"
+  },
+  {
+   "answer": "accounting for",
+   "choices": [
+    "accounting for",
+    "owing to",
+    "standing for",
+    "belonging to"
+   ],
+   "reason": "account for 〜 で「（割合を）占める」という決まった言い方。運転免許証とクレジットカードが全体の15.6パーセントを占めた、という文になる。",
+   "sentence": "Driver’s licenses and credit cards were the most common items handled by the Metropolitan Police Department last year, ＿＿ 15.6 percent of the total.",
+   "source": "大工大2019一般 前期A1 英語 問16"
+  },
+  {
+   "answer": "As",
+   "choices": [
+    "Unless",
+    "For",
+    "Since",
+    "As"
+   ],
+   "reason": "As you would expect は「予想どおり」という決まった言い方。なくした物と再会できて大喜びだという内容にも合う。",
+   "sentence": "＿＿ you would expect, the vast majority are overjoyed to be reunited with their lost property.",
+   "source": "大工大2019一般 前期A1 英語 問17"
+  },
+  {
+   "answer": "to pose",
+   "choices": [
+    "pose",
+    "posing",
+    "to pose",
+    "posed"
+   ],
+   "reason": "ask＋人＋to do で「人に〜するよう頼む」という形。一緒に写真を撮るためにポーズを取ってほしいと頼んだ、という流れなので to pose が入る。",
+   "sentence": "Foreign visitors are especially grateful with some even asking officials at the center ＿＿ for photographs with them.",
+   "source": "大工大2019一般 前期A1 英語 問18"
+  },
+  {
+   "answer": "generous",
+   "choices": [
+    "strict",
+    "ignorant",
+    "severe",
+    "generous"
+   ],
+   "reason": "後ろで「ドーナツを買ってくる・プレゼントをくれた」とあるので、カイルさんは気前がよい人だと分かる。generous（気前のよい）が入る。",
+   "sentence": "She’s also so ＿＿.",
+   "source": "大工大2019一般 前期A2 英語 問1"
+  },
+  {
+   "answer": "gathered up",
+   "choices": [
+    "composed of",
+    "gathered up",
+    "applied for",
+    "participated in"
+   ],
+   "reason": "gather up は「集める・拾い集める」という意味の句動詞。逃げ回るニワトリを警察が集めた、という場面に合う。",
+   "sentence": "We had to wait until the police ＿＿ all the chickens running around all over the place.",
+   "source": "大工大2019一般 前期A2 英語 問2"
+  },
+  {
+   "answer": "as well as",
+   "choices": [
+    "and yet",
+    "on behalf of",
+    "in spite of",
+    "as well as"
+   ],
+   "reason": "as well as は「〜だけでなく…も」という形で、賞品に加えて作品を展示してもらえることをつないでいる。",
+   "sentence": "The first, second and third place winners will receive fantastic prizes ＿＿ having their work displayed at the Town Hall for a full year.",
+   "source": "大工大2019一般 前期A2 英語 問6"
+  },
+  {
+   "answer": "suggests",
+   "choices": [
+    "proceeds",
+    "suggests",
+    "rejects",
+    "consumes"
+   ],
+   "reason": "estimate（推計）が主語で、後ろに「観光産業が重要な役割を果たし続ける」という内容が続くので、「〜を示している」という意味の suggests が合う。",
+   "sentence": "This long-term estimate by the U.N.’s World Tourism Organization (UNWTO) ＿＿ the tourism industry will continue to play an increasingly important role in the global economy.",
+   "source": "大工大2019一般 前期A2 英語 問11"
+  },
+  {
+   "answer": "no longer",
+   "choices": [
+    "any more",
+    "not more",
+    "any longer",
+    "no longer"
+   ],
+   "reason": "no longer＋動詞で「もはや〜ない」という決まった形。「量より質」の考え方はもう通用しない、という文になる。",
+   "sentence": "A chief executive officer from an institution has repeatedly said that the Showa era (1926-1989) tourism philosophy of “quantity over quality” ＿＿ works.",
+   "source": "大工大2019一般 前期A2 英語 問12"
+  },
+  {
+   "answer": "delayed",
+   "choices": [
+    "delayed",
+    "broken",
+    "transferred",
+    "closed"
+   ],
+   "reason": "suspended（運休した）と or で並ぶ言葉なので、「遅れた」という意味の delayed が合う。「運休するか30分以上遅れた列車の数」という内容になる。",
+   "sentence": "The number of train services that were either suspended or ＿＿ for more than 30 minutes because of collisions with wild animals, such as deer, reached a record high of 613 in 2016, up 185 from the previous year, according to the transport ministry.",
+   "source": "大工大2019一般 前期A2 英語 問16"
+  },
+  {
+   "answer": "where",
+   "choices": [
+    "which",
+    "in that",
+    "where",
+    "in where"
+   ],
+   "reason": "空所の後ろは lots of deer live という文で、先行詞は場所（mountainous areas）なので、場所を表す関係副詞 where が入る。",
+   "sentence": "Deer collisions have long been a problem for Kintetsu Railway Co., which has many lines running in mountainous areas ＿＿ lots of deer live.",
+   "source": "大工大2019一般 前期A2 英語 問17"
+  },
+  {
+   "answer": "cross",
+   "choices": [
+    "cross",
+    "crossing",
+    "crossed",
+    "to cross"
+   ],
+   "reason": "enter と and でつながっているので、動詞の原形が並ぶ。enter and cross（入って横切る）となる cross が入る。",
+   "sentence": "From the last train of the day to the first train the following morning, the system is turned off to let the deer enter and ＿＿ the tracks.",
+   "source": "大工大2019一般 前期A2 英語 問18"
+  },
+  {
+   "answer": "exclude / in harmony with",
+   "choices": [
+    "exclude / while avoiding",
+    "exclude / in harmony with",
+    "include / while avoiding",
+    "include / in harmony with"
+   ],
+   "reason": "not to 〜 but rather to … の形では、後ろに前と反対の内容が来る。「鹿を排除するのではなく、鹿と調和して生きる」となる組み合わせが正解で、live in harmony with 〜 は「〜と調和して生きる」という言い方。",
+   "sentence": "The man who invented the deer crossings aims not to ＿＿ but rather to live ＿＿ deer.",
+   "source": "大工大2019一般 前期A2 英語 問23"
+  },
+  {
+   "answer": "Who plays the lead in that one?",
+   "choices": [
+    "Who committed the strange crimes?",
+    "Who plays the lead in that one?",
+    "Who did you go to the cinema with?",
+    "How old is the main actress?"
+   ],
+   "reason": "次の Marie の返事が女優の名前を答えているので、James は「主役は誰？」と聞いたはず。Who plays the lead in that one? が合う。",
+   "sentence": "Oh right, I heard about that movie. ＿＿",
+   "source": "大工大2019一般 前期B 英語 問1"
+  },
+  {
+   "answer": "I",
+   "choices": [
+    "I",
+    "We",
+    "She",
+    "You"
+   ],
+   "reason": "James は直前で「その女優が誰か分からない」と言っているので、「別の人と間違えているに違いない」という文の主語は自分自身。I が入る。",
+   "sentence": "＿＿ must be thinking of someone else.",
+   "source": "大工大2019一般 前期B 英語 問2"
+  },
+  {
+   "answer": "Owing to",
+   "choices": [
+    "Owing to",
+    "In spite of",
+    "Thanks to",
+    "On behalf of"
+   ],
+   "reason": "後ろは数が半分に減ったという悪い結果で、その理由が空所の後ろに並んでいるので、理由を表す Owing to（〜のために）が入る。Thanks to は良い結果に使うことが多い。",
+   "sentence": "＿＿ the aging population, a lack of people to carry on the trade, and other factors, the number had approximately halved to 4,790 people in 2005.",
+   "source": "大工大2019一般 前期B 英語 問11"
+  },
+  {
+   "answer": "by",
+   "choices": [
+    "to",
+    "by",
+    "at",
+    "with"
+   ],
+   "reason": "decrease by 〜 で「〜だけ減る」という決まった言い方。「3分の2以上減った」という文になる。",
+   "sentence": "In 1985, there were about 370,000 hectares of such bee plants nationwide, but by 2016 the figure had decreased ＿＿ more than two-thirds to about 120,000 hectares.",
+   "source": "大工大2019一般 前期B 英語 問12"
+  },
+  {
+   "answer": "much",
+   "choices": [
+    "equal",
+    "much",
+    "few",
+    "little"
+   ],
+   "reason": "as much as 〜 は量の大きさを表す決まった形で、1.3 billion tons という量を強調している。量は数えられないので much を使う。",
+   "sentence": "It is a global problem, with the U.N. Food and Agriculture Organization estimating that as ＿＿ as 1.3 billion tons, or one-third of all food made for human consumption, is wasted each year.",
+   "source": "大工大2019一般 前期B 英語 問16"
+  },
+  {
+   "answer": "analyze",
+   "choices": [
+    "analyze",
+    "analyzed",
+    "analyzes",
+    "analysis"
+   ],
+   "reason": "help＋会社＋動詞の原形で「会社が〜するのを助ける」という形。需要を分析する手助けをするので、原形の analyze が入る。",
+   "sentence": "At the Japan Weather Association, a privately run meteorology company, an engineer has developed a system that uses weather forecasts to help companies ＿＿ demand for certain types of food.",
+   "source": "大工大2019一般 前期B 英語 問18"
+  },
+  {
+   "answer": "taking part in",
+   "choices": [
+    "taking over",
+    "taking a flight to",
+    "taking my mother to",
+    "taking part in"
+   ],
+   "reason": "take part in 〜 で「〜に参加する」という熟語。東京の会議に参加するという内容に合う。",
+   "sentence": "I’m ＿＿ a conference in Tokyo.",
+   "source": "大工大2019一般 後期D 英語 問1"
+  },
+  {
+   "answer": "activities",
+   "choices": [
+    "possibilities",
+    "opportunities",
+    "necessities",
+    "activities"
+   ],
+   "reason": "前に faces や weather など絵文字が表すものが並んでいて、最後に「感情や気持ち、あるいは活動」を表す記号と続くので activities が合う。",
+   "sentence": "They represent things such as faces, weather, vehicles and buildings, food and drink, animals and plants, or icons that represent emotions, feelings, or ＿＿.",
+   "source": "大工大2019一般 後期D 英語 問17"
+  },
+  {
+   "answer": "written",
+   "choices": [
+    "write",
+    "wrote",
+    "written",
+    "writing"
+   ],
+   "reason": "空所は名詞 language を説明する位置なので形容詞が必要。「書かれた言語」という意味の written が入る。",
+   "sentence": "Emoji do not have the grammar or vocabulary to substitute for ＿＿ language.",
+   "source": "大工大2019一般 後期D 英語 問18"
+  },
+  {
+   "answer": "ambiguity",
+   "choices": [
+    "acquisition",
+    "ambiguity",
+    "authorship",
+    "assembly"
+   ],
+   "reason": "後ろに「書き手が多くの概念を同時に伝えられる」とあるのは、絵文字が「あいまいさ」を加えるから。ambiguity（あいまいさ）が合う。",
+   "sentence": "They also add useful ＿＿ to messages, allowing the writer to convey many different possible concepts at the same time.",
+   "source": "大工大2019一般 後期D 英語 問19"
+  },
+  {
+   "answer": "Moreover",
+   "choices": [
+    "Moreover",
+    "Until",
+    "Though",
+    "Otherwise"
+   ],
+   "reason": "前の文の「問題にぶつかった」に加えて、さらに「文字を表す方法がなかった」という別の問題を付け足しているので、「さらに」という意味の Moreover が入る。",
+   "sentence": "＿＿, there was no way to represent these characters in Unicode, which was the basis for text in all modern programs.",
+   "source": "大工大2019一般 後期D 英語 問20"
+  },
+  {
+   "answer": "equivalent",
+   "choices": [
+    "equal",
+    "equality",
+    "equation",
+    "equivalent"
+   ],
+   "reason": "the equivalent of 〜 で「〜に相当するもの」という決まった言い方。英語にも敬語に相当するものがある、という題に合う。",
+   "sentence": "English does have the ＿＿ of keigo",
+   "source": "大工大2019一般 後期D 英語 問30"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問1",
+   "sentence": "＿＿",
+   "choices": [
+    "Can you collect the gifts?",
+    "Do you have time for this?",
+    "Can you remember?",
+    "Do you think they’re lost?"
+   ],
+   "answer": "Can you remember?",
+   "reason": "Sarah の返事「Well, maybe some of them.（いくつかはね）」は「覚えているか」と聞かれたことへの答えで、them は誰がどの贈り物をくれたかという話に対応する。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問2",
+   "sentence": "No, I got too excited, and now they are all ＿＿.",
+   "choices": [
+    "maxed out",
+    "made off",
+    "mixed up",
+    "marked down"
+   ],
+   "answer": "mixed up",
+   "reason": "興奮して開けたため名札と贈り物の対応が分からなくなった場面で、「ごちゃ混ぜになった」という意味の mixed up が合う。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問3",
+   "sentence": "The book was in ＿＿.",
+   "choices": [
+    "the green wrapping paper",
+    "the blue box",
+    "the red gift bag",
+    "the blue wrapping paper"
+   ],
+   "answer": "the blue wrapping paper",
+   "reason": "会話で Kazuki は、Tシャツが青い包装紙に入っていたのかと聞かれて「いや、それは本だった」と答えているので、本は青い包装紙に入っていたことが分かる。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問4",
+   "sentence": "The guest who most likely attended Kazuki and Sarah’s party from beginning to end was ＿＿.",
+   "choices": [
+    "Steve",
+    "Andrew",
+    "John",
+    "Haruka"
+   ],
+   "answer": "Steve",
+   "reason": "Andrew は Haruka と一緒に途中で帰り、John は贈り物を開け始めた後に到着した。最初から最後までいた可能性が高いのは、残る Steve だけになる。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問11",
+   "sentence": "The Environment Ministry and the Okinawa prefectural government launched a program to ＿＿ mongooses in 2000.",
+   "choices": [
+    "get rid of",
+    "run out of",
+    "catch up with",
+    "make use of"
+   ],
+   "answer": "get rid of",
+   "reason": "ヤンバルクイナを襲うマングースを減らすための計画なので、「取り除く」という意味の get rid of が合う。run out of は「使い果たす」で意味が合わない。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問13",
+   "sentence": "With the ＿＿ in the number of mongooses in the area, Okinawa rails began to ＿＿ in 2011.",
+   "choices": [
+    "increase / decrease",
+    "increase / rise",
+    "decrease / increase",
+    "decrease / fall"
+   ],
+   "answer": "decrease / increase",
+   "reason": "天敵のマングースが減れば（decrease）、襲われるヤンバルクイナは増え始める（increase）という因果関係になる組み合わせが正解。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問16",
+   "sentence": "The waste ＿＿ wooden materials, plastics, cardboard boxes, personal computers, auto parts and fluorescent lamps.",
+   "choices": [
+    "includes",
+    "indicates",
+    "concludes",
+    "consists"
+   ],
+   "answer": "includes",
+   "reason": "後ろに品目のリストが続くので「〜を含む」という意味の includes が合う。consists は後ろに of が必要だが、ここにはない。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問17",
+   "sentence": "The 44-year-old executive managing director, a son of the president, joined the company in 1999 after ＿＿ at another company.",
+   "choices": [
+    "work",
+    "works",
+    "working",
+    "worked"
+   ],
+   "answer": "working",
+   "reason": "after はここでは前置詞として働くので、後ろには動名詞の working が来る。"
+  },
+  {
+   "source": "大工大2018一般 前期A1 英語 問18",
+   "sentence": "The waste treatment industry has improved the recycling rate for the two decades after the collapse of the bubble economy in the early 1990s, ＿＿ more waste was produced.",
+   "choices": [
+    "on what",
+    "during which",
+    "for when",
+    "at where"
+   ],
+   "answer": "during which",
+   "reason": "先行詞は期間を表す the two decades で、後ろに文が続く形なので、期間を受ける「前置詞＋関係代名詞」の during which が入る。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問1",
+   "sentence": "＿＿",
+   "choices": [
+    "Have you ever been to a rock concert?",
+    "Why do you like music?",
+    "Do you have any thoughts?",
+    "You must make one choice?"
+   ],
+   "answer": "Do you have any thoughts?",
+   "reason": "Mike はこの後に「好みを考えるところから始めるといい」と自分の考えや助言を述べるので、Tomoko は意見を求める聞き方をしたはず。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問2",
+   "sentence": "Next, you have to decide ＿＿ you want an electric or acoustic guitar.",
+   "choices": [
+    "what",
+    "whether",
+    "why",
+    "that"
+   ],
+   "answer": "whether",
+   "reason": "electric か acoustic かという二者択一を決める場面なので、「〜かどうか」を表す whether が入り、後ろの or と呼応する。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問3",
+   "sentence": "Tomoko does not have a preference for classical music these days because ＿＿.",
+   "choices": [
+    "she does not find it to be exciting any longer",
+    "she is inspired to create that genre of music",
+    "her parents have always preferred it to rock music",
+    "she has not been able to sing while playing the piano"
+   ],
+   "answer": "she does not find it to be exciting any longer",
+   "reason": "会話で Tomoko はクラシックに「かなり飽きた（bored）」と言っているので、「もうわくわくしなくなった」が好みでなくなった理由になる。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問4",
+   "sentence": "Tomoko is concerned that ＿＿.",
+   "choices": [
+    "an acoustic guitar will be more difficult than an electric guitar",
+    "the guitars at “Mike’s Music” are too expensive when compared to other shops",
+    "the sound of drums could cause a problem given her current living situation",
+    "she will not be able to sing when she plays an acoustic guitar"
+   ],
+   "answer": "the sound of drums could cause a problem given her current living situation",
+   "reason": "Tomoko はアパートに住んでいるので、ドラムの音が近所の迷惑になることを心配している、と会話で述べている。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問6",
+   "sentence": "＿＿, it will be held at the City Aquarium from 7 to 10 p.m. in the reception hall, which is encircled by water tanks on all sides.",
+   "choices": [
+    "While you can see in the information below",
+    "Without further delay",
+    "As mentioned in the above text",
+    "In conclusion, you can clearly see"
+   ],
+   "answer": "As mentioned in the above text",
+   "reason": "開催場所の水族館は前の段落ですでに述べられているので、その繰り返しを導く As mentioned in the above text が合う。他の選択肢は文の流れや文法に合わない。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問11",
+   "sentence": "The researcher found that, ＿＿ average, 11.7 percent of children living in Edo had tooth decay, and that the corresponding figures were much higher in the Kyushu region — 17.1 percent of children from samurai families had it, and 26.9 percent of children from lower-class families did.",
+   "choices": [
+    "in",
+    "over",
+    "by",
+    "on"
+   ],
+   "answer": "on",
+   "reason": "「平均して」は on average という決まった言い方で、前置詞は on を使う。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問16",
+   "sentence": "As social media and messaging apps have become a common form of communication among friends, family and colleagues in Japan, they have also become an increasingly popular way ＿＿ sending online gifts.",
+   "choices": [
+    "since",
+    "for",
+    "till",
+    "from"
+   ],
+   "answer": "for",
+   "reason": "way の後ろで「〜するための」という用途を表すには for＋動名詞の形にする。他の前置詞では意味が通らない。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問17",
+   "sentence": "People appear willing ＿＿ up to ¥2,000 or so to send a gift on the company’s online site.",
+   "choices": [
+    "paid",
+    "paying",
+    "of paying",
+    "to pay"
+   ],
+   "answer": "to pay",
+   "reason": "be willing to do は「進んで〜する」という熟語で、後ろは to 不定詞にする。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問18",
+   "sentence": "The company explains that some major convenience store operators are among ＿＿ the service.",
+   "choices": [
+    "what offering",
+    "which offered",
+    "those offering",
+    "that offered"
+   ],
+   "answer": "those offering",
+   "reason": "among の後ろには「サービスを提供している事業者」という人々を表す言葉が必要で、those offering the service（提供している人たち）が文法・意味ともに合う。"
+  },
+  {
+   "source": "大工大2018一般 前期A2 英語 問24",
+   "sentence": "The expansion was largely led by ＿＿ gifts while more ＿＿ and traditional ones gradually lost favor, according to a research institute.",
+   "choices": [
+    "official / informal",
+    "official / formal",
+    "casual / informal",
+    "casual / formal"
+   ],
+   "answer": "casual / formal",
+   "reason": "前半の伸びた贈り物と後半の traditional（伝統的）な贈り物は対照の関係で、traditional と並ぶのは formal。気軽な casual gifts が伸び、formal なものが衰えたという対比になる。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問1",
+   "sentence": "Weren’t you ＿＿, too?",
+   "choices": [
+    "planning on attending",
+    "planned to attend",
+    "planned to attending",
+    "planning on attend"
+   ],
+   "answer": "planning on attending",
+   "reason": "Weren’t you 〜ing という進行形の文で、plan on の後ろは動名詞にする。planning on attending が正しい形になる。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問2",
+   "sentence": "So, you ＿＿",
+   "choices": [
+    "prefer studying in Finland to Australia?",
+    "know Mariko also stayed with a host family?",
+    "think high school is the best time to study abroad?",
+    "already have a host family in Australia?"
+   ],
+   "answer": "already have a host family in Australia?",
+   "reason": "Nani は直後に「うん、彼らの家に2週間泊まった」と答えるので、Yoko は「もうオーストラリアにホストファミリーがいるの？」と確認している。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問8",
+   "sentence": "Her voice is ＿＿ that of Molly, who’s such a wonderful singer, but so shy you’ll never hear her sing in public, but people can hear her channeled through the robot.",
+   "choices": [
+    "modeled on",
+    "different from",
+    "amplified in",
+    "based at"
+   ],
+   "answer": "modeled on",
+   "reason": "ロボットの声は Molly の声を手本にして作られているので、「〜をモデルにした」という意味の modeled on が合う。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問12",
+   "sentence": "As people gained access to the internet on their personal computers and phones, email came to ＿＿ phone calls due to its cost-effectiveness and convenience.",
+   "choices": [
+    "revolve",
+    "replace",
+    "remain",
+    "recall"
+   ],
+   "answer": "replace",
+   "reason": "安さと便利さのためにメールが電話に取って代わったという内容なので、「置き換える」という意味の replace が合う。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問16",
+   "sentence": "Spreading the use of ＿＿ flying vehicles is a part of the government’s economic growth strategy.",
+   "choices": [
+    "unlimited",
+    "unrelated",
+    "untaught",
+    "unmanned"
+   ],
+   "answer": "unmanned",
+   "reason": "ドローンは人が乗らない飛行体なので、「無人の」という意味の unmanned が合う。本文でも pilotless planes と言い換えられている。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問17",
+   "sentence": "One weekday in mid-April, 2016, about 50 people in business suits gathered at an athletics ground in Yokohama, where ＿＿ its operator calls the “first” dedicated practice field for drones in the Tokyo metropolitan area opened earlier that month.",
+   "choices": [
+    "what",
+    "which",
+    "when",
+    "how"
+   ],
+   "answer": "what",
+   "reason": "空所を含む部分が opened の主語になるので、「〜するもの」という名詞のカタマリを作る what が必要。which は先行詞なしではこの形を作れない。"
+  },
+  {
+   "source": "大工大2018一般 前期B 英語 問18",
+   "sentence": "But there were ＿＿ places to practice and that was a problem for me before.",
+   "choices": [
+    "every",
+    "no",
+    "all",
+    "any"
+   ],
+   "answer": "no",
+   "reason": "後ろで「それが問題だった」と言っているので、練習する場所が「なかった」という否定を表す no が入る。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問3",
+   "sentence": "If Jun spends over 50 dollars in the university bookshop, he can get a free ＿＿.",
+   "choices": [
+    "pen",
+    "drink",
+    "textbook",
+    "discount"
+   ],
+   "answer": "drink",
+   "reason": "会話で、50ドル以上買うと隣のカフェで無料の飲み物（complimentary beverage）がもらえると言っている。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問4",
+   "sentence": "Jun will most likely swim ＿＿.",
+   "choices": [
+    "after 8 p.m. on Saturday evening",
+    "before 8 a.m. on Wednesday morning",
+    "before 8 a.m. on Friday morning",
+    "after 8 p.m. on Wednesday evening"
+   ],
+   "answer": "before 8 a.m. on Wednesday morning",
+   "reason": "テニスは月・火・木の朝にあり、授業は夜遅くまでで、プールは平日6時開館。金曜の朝は混むと聞いているので、空いている水曜の朝8時前が最も可能性が高い。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問5",
+   "sentence": "Jun will have ＿＿.",
+   "choices": [
+    "an English language course each and every day",
+    "a Social Psychology course twice a week",
+    "an American Culture course every week",
+    "a three-hour course for running"
+   ],
+   "answer": "an American Culture course every week",
+   "reason": "会話で Jun は American Culture Studies の授業が週1回あると言っている。他の選択肢は「ほぼ毎日」「週2回」など会話の内容と食い違う。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問13",
+   "sentence": "In each turn, you can move only one of your pieces to one slot away in any direction, vertically, horizontally, or diagonally if there is an ＿＿ space.",
+   "choices": [
+    "uncertain",
+    "unemployed",
+    "unfortunate",
+    "unoccupied"
+   ],
+   "answer": "unoccupied",
+   "reason": "移動先は「空いている」マスでなければならないので、「占有されていない」という意味の unoccupied が合う。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問14",
+   "sentence": "A piece can make multiple jumps within one turn, ＿＿ all over the board, if possible (Fig. 3).",
+   "choices": [
+    "hops",
+    "hoping",
+    "hopping",
+    "hopped"
+   ],
+   "answer": "hopping",
+   "reason": "主語の a piece が跳び回る動作を同時に行うことを表す分詞構文なので、現在分詞の hopping が入る。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問18",
+   "sentence": "There are four major factors that seem to be involved ＿＿ shyness: 1) a fear of people; 2) a fear of a negative evaluation in certain situations; 3) low self-esteem and feelings of unworthiness; 4) a perceived lack of social skills.",
+   "choices": [
+    "in",
+    "on",
+    "for",
+    "as"
+   ],
+   "answer": "in",
+   "reason": "be involved in 〜 は「〜に関わっている」という決まった形で、前置詞は in を使う。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問19",
+   "sentence": "Looking at these numbers, you are probably relieved to know that you are not ＿＿.",
+   "choices": [
+    "one",
+    "only",
+    "lonely",
+    "alone"
+   ],
+   "answer": "alone",
+   "reason": "「あなただけではない（同じ思いの人がいる）」という意味には alone を使う。lonely は「寂しい」という気持ちを表す言葉で意味が違う。"
+  },
+  {
+   "source": "大工大2018一般 後期D 英語 問20",
+   "sentence": "People who have a low self-esteem and/or feelings of unworthiness tend to be ＿＿ willing to interact with others.",
+   "choices": [
+    "better",
+    "little",
+    "less",
+    "lest"
+   ],
+   "answer": "less",
+   "reason": "自尊心が低い人は人と関わろうとする意欲がより小さいので、比較級の less が入り、less willing to 〜（あまり〜しようとしない）という形になる。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問1",
+   "sentence": "But you're not a professional athlete. ＿＿",
+   "choices": [
+    "Why do you need money?",
+    "How much money was there?",
+    "When is the money due?",
+    "Where will the money come from?"
+   ],
+   "answer": "Why do you need money?",
+   "reason": "Emily が「お金は私のためじゃないの」と答えているので、Taichi の質問は「なぜお金が必要なの？」のはず。その答えとして自然につながる。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問2",
+   "sentence": "One is a charity that provides education for young girls in various countries ＿＿ women usually don't go to school.",
+   "choices": [
+    "which",
+    "what",
+    "where",
+    "whether"
+   ],
+   "answer": "where",
+   "reason": "空所の後ろは主語と動詞がそろった完全な文で、先行詞は場所を表す countries。場所を先行詞にして副詞の働きをする関係副詞は where。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問3",
+   "sentence": "Emily is asking Taichi to ＿＿.",
+   "choices": [
+    "run a half-marathon race with her to help keep her motivated",
+    "sponsor her to run as part of her fundraising efforts",
+    "ask his family and friends to run in a long-distance race",
+    "help her collect corporate sponsors for a large event"
+   ],
+   "answer": "sponsor her to run as part of her fundraising efforts",
+   "reason": "Emily は友人たちに、チャリティーの資金集めとして自分のランのスポンサーになってほしいと頼んでいる。「資金集めの一環として彼女のランのスポンサーになる」が会話の内容に合う。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問4",
+   "sentence": "Emily thinks the money given to her will help her to ＿＿.",
+   "choices": [
+    "encourage her family and friends to also take up running",
+    "set up a charity herself",
+    "complete the half-marathon successfully",
+    "achieve her dream of becoming a professional athlete"
+   ],
+   "answer": "complete the half-marathon successfully",
+   "reason": "Emily はスポンサーがいることで「コースを完走するやる気が出る」と言っている。お金が助けになるのは「ハーフマラソンを無事に完走すること」。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問7",
+   "sentence": "＿＿, I was pleasantly surprised by the beauty of the paintings and spent two full hours walking slowly through each room before finally heading outside to the rose garden.",
+   "choices": [
+    "Just as I expected",
+    "As it turned out",
+    "On the other hand",
+    "On top of that"
+   ],
+   "answer": "As it turned out",
+   "reason": "「うれしい驚きだった」と予想外の結果を述べている文なので、「結局のところ」という意味で結果を切り出す As it turned out が入る。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問13",
+   "sentence": "Therefore, the Japanese government is ＿＿ imports by methods such as the imposition of taxes on imported butter to protect domestic dairy farmers.",
+   "choices": [
+    "increasing",
+    "stopping",
+    "encouraging",
+    "controlling"
+   ],
+   "answer": "controlling",
+   "reason": "輸入バターに税をかけて国内の酪農家を守るという内容なので、政府は輸入を「管理・制限している」はず。controlling imports で「輸入を規制している」になる。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問16",
+   "sentence": "＿＿ about 150 centimeters tall, a robot assistant asks shoppers what they are looking for.",
+   "choices": [
+    "To be stood",
+    "To be standing",
+    "Stands",
+    "Standing"
+   ],
+   "answer": "Standing",
+   "reason": "主節の主語 a robot assistant と同じ主語の分詞構文。「立っている」という能動の意味なので、現在分詞の Standing が入る。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問17",
+   "sentence": "While good at answering ＿＿ questions such as historically important dates, the program needs to improve its capacity to understand long sentences, and speakers' intentions and sentiments in ordinary conversation.",
+   "choices": [
+    "knowledge-based",
+    "communication-based",
+    "behavior-based",
+    "gender-based"
+   ],
+   "answer": "knowledge-based",
+   "reason": "例として挙がっているのは「歴史上の重要な日付」のような知識を問う問題で、後半の会話理解の弱点と対比されている。knowledge-based（知識ベースの）が入る。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問18",
+   "sentence": "Some people are currently researching the applications of AI to prepare for the day when AI ＿＿ humans in intelligence.",
+   "choices": [
+    "surveys",
+    "survives",
+    "surpasses",
+    "surrounds"
+   ],
+   "answer": "surpasses",
+   "reason": "「知能の面で AI が人間を超える日」に備えるという文脈。surpass は「〜を上回る」という意味で、in intelligence とも自然につながる。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問21",
+   "sentence": "But there are concerns that AI will ＿＿ unemployment because it will be able to do many things in ＿＿ of humans.",
+   "choices": [
+    "increase — place",
+    "increase — charge",
+    "decrease — light",
+    "decrease — case"
+   ],
+   "answer": "increase — place",
+   "reason": "in place of 〜 は「〜の代わりに」という熟語。AI が人間の代わりに多くのことをすれば失業は増えるので、increase と組み合わさる。"
+  },
+  {
+   "source": "大工大2017一般 前期A1 英語 問24",
+   "sentence": "The ＿＿ of AI will unavoidably increase the number of the ＿＿.",
+   "choices": [
+    "connection — employed",
+    "relation — employed",
+    "conversation — unemployed",
+    "adoption — unemployed"
+   ],
+   "answer": "adoption — unemployed",
+   "reason": "adoption は新しい技術などの「導入・採用」という意味。AI の導入で増えるのは仕事を失う人、つまり「失業者（the unemployed）」の数。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問1",
+   "sentence": "Apparently it ＿＿ the third best steakhouse in Miami since November.",
+   "choices": [
+    "is been rating",
+    "has been rating",
+    "has been rated",
+    "is being rated"
+   ],
+   "answer": "has been rated",
+   "reason": "since November（〜以来）があるので現在完了を使う。店は「評価される」側なので受け身にし、has been rated になる。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問2",
+   "sentence": "Really? That sounds interesting. ＿＿",
+   "choices": [
+    "But why is he doing that?",
+    "How long has he been a vegetarian?",
+    "What kind of meat does he cook?",
+    "Who's he doing the diet with?"
+   ],
+   "answer": "But why is he doing that?",
+   "reason": "この後 David は John がそのダイエットをしている理由（もともと痩せるためにベジタリアンになった等）を説明しているので、空所は理由を尋ねる「なぜそんなことをしているの？」が入る。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問3",
+   "sentence": "If John follows the suggestions of the Weekend Carnivore diet, he ＿＿.",
+   "choices": [
+    "must avoid dating people who are not vegetarians",
+    "could enjoy beef burgers on Saturday",
+    "had to stop eating burgers that are not made from vegetables",
+    "should try eating low-fat meat on weekdays"
+   ],
+   "answer": "could enjoy beef burgers on Saturday",
+   "reason": "そのダイエットは平日は菜食にし、週末は肉も含めて何でも食べてよいというもの。土曜日（週末）にビーフバーガーを楽しめる、が内容に合う。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問4",
+   "sentence": "Before this conversation took place, Yuko had ＿＿.",
+   "choices": [
+    "already tried the burgers at Veggie Dream with John",
+    "never been to the Sunshine Shopping Mall",
+    "thought about giving up meat, but found it too hard",
+    "been dating John in secret for some months"
+   ],
+   "answer": "thought about giving up meat, but found it too hard",
+   "reason": "Yuko は「何年もベジタリアンになろうとしてきたけど、ハンバーガーが好きすぎる」と言っている。「肉をやめようと考えたが、難しかった」がその内容に合う。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問11",
+   "sentence": "An average global rise of 2.0°C above mid-19th century levels would lead to a jump of at least 3.0°C in maximum temperatures at these hot spots, ＿＿ that the climates there would undergo potentially dangerous changes, said the study.",
+   "choices": [
+    "means",
+    "meant",
+    "meaning",
+    "to mean"
+   ],
+   "answer": "meaning",
+   "reason": "主節に説明を付け足す分詞構文で、「〜を意味する」は meaning that 〜 の形になる。主節の動詞 would lead と時制をそろえる必要もない。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問12",
+   "sentence": "There are several explanations for the forecasted gaps ＿＿ the average global temperature and the higher temperatures in these hot spots, according to a researcher working on the study.",
+   "choices": [
+    "between",
+    "under",
+    "on",
+    "toward"
+   ],
+   "answer": "between",
+   "reason": "gaps の後ろに「世界の平均気温」と「高温地域の気温」という2つのものが and で並んでいるので、between A and B（AとBの間の）の形になる。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問16",
+   "sentence": "As the city is located on a narrow strip of land surrounded by ocean, it is estimated that, if a large-scale earthquake ＿＿ hit the Nankai Trough, the city could be struck by a tsunami up to 21 meters high.",
+   "choices": [
+    "will",
+    "were to",
+    "had not been to",
+    "should not"
+   ],
+   "answer": "were to",
+   "reason": "主節が could be struck と仮定の表現になっているので、if 節は将来の仮定を表す「if＋主語＋were to＋動詞の原形」の形にする。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問17",
+   "sentence": "Most of these locations are designated shelters or on evacuation routes, but some will also be placed in areas on the Mikawa Bay side of the peninsula that are projected to ＿＿ by a tsunami.",
+   "choices": [
+    "affect",
+    "affecting",
+    "being affected",
+    "be affected"
+   ],
+   "answer": "be affected",
+   "reason": "be projected to の後ろは動詞の原形を置く。地域は津波に「影響を受ける」側なので、受け身の原形 be affected になる。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問18",
+   "sentence": "But the network is often ＿＿ and it is hard to get a connection sometimes.",
+   "choices": [
+    "tough",
+    "confused",
+    "busy",
+    "enough"
+   ],
+   "answer": "busy",
+   "reason": "後ろの「つながりにくい」という内容と合うのは、回線が「混んでいる」という意味の busy。電話回線などが busy で「使用中でつながらない」状態を表す。"
+  },
+  {
+   "source": "大工大2017一般 前期A2 英語 問21",
+   "sentence": "The booths will be installed ＿＿ and ＿＿ 24 hours.",
+   "choices": [
+    "interior — available",
+    "outside — capable",
+    "indoors — considerable",
+    "outdoors — accessible"
+   ],
+   "answer": "outdoors — accessible",
+   "reason": "電話ボックスは屋外（outdoors）に設置されるもので、24 hours と合うのは「いつでも利用できる」という意味の accessible。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問1",
+   "sentence": "Oh, no! ＿＿",
+   "choices": [
+    "Where did you find it?",
+    "What will you do next?",
+    "When did you last have it?",
+    "How much money did you lose?"
+   ],
+   "answer": "When did you last have it?",
+   "reason": "この後 Akiko は「最初にスーパーへ行った…」と財布を持っていた場面を順にたどり始めるので、John の質問は「最後に持っていたのはいつ？」のはず。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問2",
+   "sentence": "You used your train pass, so you ＿＿ your wallet with you then.",
+   "choices": [
+    "to have",
+    "had to",
+    "be had",
+    "must have had"
+   ],
+   "answer": "must have had",
+   "reason": "「定期券を使ったのだから、その時は財布も持っていたはずだ」という過去のことへの強い推量は、must have＋過去分詞で表す。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問3",
+   "sentence": "Akiko and John think she probably lost her wallet ＿＿.",
+   "choices": [
+    "before she used the ATM to withdraw some money",
+    "when she was in the bookstore and took her wallet out of her bag",
+    "after she arrived at Central Square Station and before she met John",
+    "while she was in the train"
+   ],
+   "answer": "after she arrived at Central Square Station and before she met John",
+   "reason": "財布を使った最後の記憶は駅のキオスクで、その後は John に会うまで財布を出していない。駅に着いた後で John に会うまでの間に落とした、という結論に合う。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問4",
+   "sentence": "After getting off the subway, Akiko ＿＿.",
+   "choices": [
+    "took her wallet out of her bag and put it into her pocket",
+    "had to change trains because she took the wrong one",
+    "went back to the supermarket to make sure she did not leave anything behind",
+    "tried to contact John to tell him about her wallet"
+   ],
+   "answer": "tried to contact John to tell him about her wallet",
+   "reason": "会話の冒頭で Akiko は「ずっとあなたに電話をかけていたの」と言っている。地下鉄を降りて John のところへ来るまでの行動として、連絡を取ろうとした、が合う。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問11",
+   "sentence": "In 1965, the average life span of males of Nagano Prefecture was the 9th ＿＿ in Japan, and that of females was shorter than the national average, ranking 26th.",
+   "choices": [
+    "long",
+    "length",
+    "longer",
+    "longest"
+   ],
+   "answer": "longest",
+   "reason": "「9番目に長い」という言い方は the＋序数（9th）＋最上級（longest）で表す決まった形。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問14",
+   "sentence": "People were recommended to ＿＿ their consumption of miso soup to once a day instead of with every meal, and to eat a ＿＿ amount of salty pickles than before.",
+   "choices": [
+    "limit — smaller",
+    "control — greater",
+    "decrease — greater",
+    "increase — smaller"
+   ],
+   "answer": "limit — smaller",
+   "reason": "塩分摂取を減らす取り組みなので、味噌汁の量は「制限する（limit）」、漬物の量は than before（以前と比べて）と呼応する比較級 smaller（より少ない）が合う。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問16",
+   "sentence": "Its mission is to create an environment in which people regularly participate in sports after the Olympic Games ＿＿ their age and where they live.",
+   "choices": [
+    "regardless of",
+    "instead of",
+    "nonetheless",
+    "no matter how"
+   ],
+   "answer": "regardless of",
+   "reason": "「年齢や住む場所にかかわらず」は regardless of 〜 という決まった言い方。後ろが名詞句なので、後ろに文が必要な no matter how は使えない。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問17",
+   "sentence": "He said the agency's key policies were ＿＿ athletic competitiveness on the world stage and holding down health care costs.",
+   "choices": [
+    "promoted",
+    "being promoted",
+    "promoting",
+    "promote"
+   ],
+   "answer": "promoting",
+   "reason": "後ろの holding down と and で並ぶ形なので、同じ -ing 形の promoting を入れて「競技力を高めることと医療費を抑えること」と並列にする。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問18",
+   "sentence": "＿＿ measuring body fat and muscle mass during checkups, and loaning out pedometers provided by the city council, the project aims to change residents' lifestyle habits.",
+   "choices": [
+    "To",
+    "For",
+    "Between",
+    "By"
+   ],
+   "answer": "By",
+   "reason": "「〜することによって」という手段・方法は By＋-ing で表す。後ろの loaning out とも -ing の形がそろう。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問20",
+   "sentence": "A breakdown of the figures ＿＿ that the budget for Olympic preparations has increased by 40 percent to 13 billion yen, ＿＿ 16 billion yen was allocated for general sports promotion and related activities, a small decline from the previous figure.",
+   "choices": [
+    "realizes — therefore",
+    "reveals — while",
+    "reduces — during",
+    "rejects — from"
+   ],
+   "answer": "reveals — while",
+   "reason": "内訳が「示している」は reveals that 〜。後半は五輪準備の予算と一般スポーツ振興の予算を対比しているので、「一方で」という意味の接続詞 while が入る。"
+  },
+  {
+   "source": "大工大2017一般 前期B 英語 問23",
+   "sentence": "Now that the agency has been established, we really want to spread this project to local governments that ＿＿.",
+   "choices": [
+    "have yet to be involved",
+    "have already been achieved",
+    "have yet to be excluded",
+    "have already been expanded"
+   ],
+   "answer": "have yet to be involved",
+   "reason": "事業を広げたい相手は「まだ参加していない」自治体。have yet to 〜 は「まだ〜していない」という意味で、have yet to be involved（まだ関与していない）が合う。"
+  },
+  {
+   "source": "大工大2017一般 後期D 英語 問13",
+   "sentence": "The number of foreign visitors ＿＿ in a decade from 5,000,210 in 2003 to 10,360,000 in 2013.",
+   "choices": [
+    "stayed",
+    "dropped",
+    "doubled",
+    "slowed"
+   ],
+   "answer": "doubled",
+   "reason": "文中の数字を見ると、約500万（5,000,210）から約1,036万（10,360,000）へとほぼ2倍に増えている。「2倍になった」という意味の doubled が入る。"
+  },
+  {
+   "source": "大工大2017一般 後期D 英語 問17",
+   "sentence": "Sumo originated in Japan over 1,500 years ago, and included competition ＿＿ ancient agricultural communities.",
+   "choices": [
+    "under",
+    "on",
+    "from",
+    "between"
+   ],
+   "answer": "between",
+   "reason": "「古代の農耕共同体の間で行われる競技」という意味にするには、between（〜の間で）が合う。"
+  },
+  {
+   "source": "大工大2017一般 後期D 英語 問18",
+   "sentence": "About 400 years ago, professional sumo began, and competitions were ＿＿ for the masses to enjoy.",
+   "choices": [
+    "conducting",
+    "to conduct",
+    "conducts",
+    "conducted"
+   ],
+   "answer": "conducted",
+   "reason": "competitions（競技会）は「開催される」側で、were の後ろに来るのは受け身を作る過去分詞。conducted が入る。"
+  },
+  {
+   "source": "大工大2017一般 後期D 英語 問19",
+   "sentence": "For centuries, ＿＿ Japanese athletes competed in professional sumo.",
+   "choices": [
+    "rarely",
+    "only",
+    "seldom",
+    "none"
+   ],
+   "answer": "only",
+   "reason": "後ろに名詞 Japanese athletes がそのまま続く形で文法的に入るのは副詞の only（〜だけ）。rarely や seldom はこの語順では使えない。"
+  },
+  {
+   "source": "大工大2017一般 後期D 英語 問20",
+   "sentence": "As Japan's kokugi, or national sport, sumo ＿＿ many of the ideals and traditions of Japanese culture.",
+   "choices": [
+    "represents",
+    "recruits",
+    "changes",
+    "challenges"
+   ],
+   "answer": "represents",
+   "reason": "「国技として、日本文化の理想や伝統を体現している」という文脈なので、「代表する・象徴する」という意味の represents が合う。"
+  }
+ ]
+}

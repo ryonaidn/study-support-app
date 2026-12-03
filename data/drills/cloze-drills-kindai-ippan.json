@@ -1,0 +1,292 @@
+{
+  "drills": [
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問1",
+      "sentence": "A: Well, congratulations on the new house and the new member of your family! B: Thank you. We're really happy. Our new place has ＿＿. A: Great! Now the kids have their own rooms and lots of free space to play, too.",
+      "choices": [
+        "a few bedrooms, a small office, and it's next to the best park in the city",
+        "a study, three bedrooms, a play area, and is located in the city center",
+        "three bedrooms, a big playroom, and a room we've turned into a study",
+        "two bedrooms, a room we've made into an office, and a big park nearby"
+      ],
+      "answer": "three bedrooms, a big playroom, and a room we've turned into a study",
+      "reason": "後ろで A が「子どもたちがそれぞれ自分の部屋を持てる」と言っているので、寝室が3つある内容が合う。郊外（country）に引っ越したので、city center という選択肢も合わない。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問2",
+      "sentence": "A: That's perfect. Has she gone back to work already? B: Since she's a graphic designer, she's mostly just working part-time from home now. But ＿＿. A: That sounds tough. How does she manage that?",
+      "choices": [
+        "it can be challenging balancing work while caring for two kids all day",
+        "other than Mondays, it's hard for her to work with our baby son around",
+        "she still has to go into the office from nine to five every Friday",
+        "she works from 6 to 10 p.m., which is after I get home from work"
+      ],
+      "answer": "she still has to go into the office from nine to five every Friday",
+      "reason": "後ろで B が「その日は自分が休みで子どもを見る」と言っている。「その日」に対応するのは、金曜日に出社するという内容。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問3",
+      "sentence": "A: I know you're busy, but my kids are two and five, so we should try to arrange a playdate sometime if you're interested. B: That's a great idea. We could ＿＿. A: That'd be wonderful. I look forward to meeting your whole family and seeing your new place then.",
+      "choices": [
+        "go to that new playground the city built near my house on my day off",
+        "have a pizza party at my house on a Saturday or Sunday afternoon",
+        "play for a few hours at my place when Haruka is out with the baby",
+        "take the kids to a park near your house one weekend for a picnic"
+      ],
+      "answer": "have a pizza party at my house on a Saturday or Sunday afternoon",
+      "reason": "後ろで A が「あなたの家族に会って、新しい家を見るのが楽しみ」と言っているので、B の家で集まる提案（ピザパーティー）が合う。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問4",
+      "sentence": "A: Susan, have you decided what you'd like to order? B: Yeah, Mom. I'll get the Chicken Burger meal with a salad instead of fries. A: OK. Do you want ＿＿? B: No, that's not necessary. I'm still watching my weight.",
+      "choices": [
+        "some ketchup to go with your French fries",
+        "some zero-calorie Italian dressing",
+        "to get bacon on your chicken burger",
+        "to substitute your fries with onion rings"
+      ],
+      "answer": "to get bacon on your chicken burger",
+      "reason": "Susanはポテトをサラダに変えたので、ポテトに関する選択肢（ケチャップ、オニオンリングへの変更）は合わない。「体重を気にしている」と断っているので、カロリーのあるベーコンの追加を断る内容が自然。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問5",
+      "sentence": "A: All right. What do you want to drink? B: Well, I'm really trying to reduce the amount of sugar I have in my diet, so ＿＿. A: Are you sure? Don't forget you have to get up early for university tomorrow. B: Yeah, caffeine never seems to affect my sleep.",
+      "choices": [
+        "I'd like to have an iced tea with syrup",
+        "I'll get a low-fat strawberry milkshake",
+        "I'll just have a bottle of mineral water",
+        "I'm going to get a hot black coffee"
+      ],
+      "answer": "I'm going to get a hot black coffee",
+      "reason": "糖分を減らそうとしているので、シロップ入りのアイスティーやミルクシェイクは合わない。後ろでカフェインの話をしているので、糖分がなくカフェインを含むブラックコーヒーが合う。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問6",
+      "sentence": "A: All right. I'm going to get what I always get, so I'll go place our order now. B: ＿＿ A: No. We only come here about once a month. And to be honest, variety doesn't really matter to me.",
+      "choices": [
+        "Do you want to just get it to go so I'll have more time to study?",
+        "Don't you ever get tired of ordering the same thing?",
+        "Let me pay for our meal this time for a change.",
+        "Let's download the software application and place our order online."
+      ],
+      "answer": "Don't you ever get tired of ordering the same thing?",
+      "reason": "後ろの「No. We only come here about once a month.」は、「いつも同じものを注文して飽きないの？」への「飽きない」という答えとつながる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問13",
+      "sentence": "Everyone understands that ＿＿ all people love vegetables and fish.",
+      "choices": [
+        "no",
+        "none",
+        "nor",
+        "not"
+      ],
+      "answer": "not",
+      "reason": "all の前に not を置くと「すべての人が〜というわけではない」という部分否定になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問14",
+      "sentence": "The design of Tokyo Tower is nearly the same as ＿＿ of the Eiffel Tower.",
+      "choices": [
+        "it",
+        "one",
+        "that",
+        "those"
+      ],
+      "answer": "that",
+      "reason": "前にある the design を受ける代名詞は that。「the design of A = that of B」の形になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問15",
+      "sentence": "Just around the corner to the left ＿＿ where my favorite cafe is located.",
+      "choices": [
+        "are",
+        "do",
+        "does",
+        "is"
+      ],
+      "answer": "is",
+      "reason": "場所を表す語句が文頭に出た倒置文。もとの文は「私のお気に入りのカフェがある場所は、左の角を曲がったところにある」で、be動詞は is。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問17",
+      "sentence": "I think we can proceed with the plan, ＿＿ everyone understands that we may need to make changes later.",
+      "choices": [
+        "is provided",
+        "provide",
+        "provided",
+        "to provide"
+      ],
+      "answer": "provided",
+      "reason": "provided (that) は「〜という条件で、〜ならば」という意味の接続詞。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問18",
+      "sentence": "I clearly recall ＿＿ he would go to city hall for me.",
+      "choices": [
+        "for him to say",
+        "him saying",
+        "him to say",
+        "of him saying"
+      ],
+      "answer": "him saying",
+      "reason": "recall の後ろは「人＋〜ing」の形で、「人が〜したことを覚えている」という意味になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問19",
+      "sentence": "Following the traditional Japanese age count system, ＿＿ a person becomes one year older on January 1, I am 21 this year.",
+      "choices": [
+        "how",
+        "in when",
+        "in which",
+        "whom"
+      ],
+      "answer": "in which",
+      "reason": "前の system（制度）を受けて「その制度のもとでは、人は1月1日に1歳年を取る」と説明を加える、前置詞＋関係代名詞 in which の形。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 問20",
+      "sentence": "＿＿ straight ahead, you would not have missed the exit for downtown.",
+      "choices": [
+        "Go",
+        "Had you gone",
+        "Have you gone",
+        "When you go"
+      ],
+      "answer": "Had you gone",
+      "reason": "後ろの would not have missed が過去の事実に反する仮定を示す。If you had gone の if を省略すると、Had you gone と倒置になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問1",
+      "sentence": "A: Let me introduce you to Buck, the newest addition to our home. B: Oh, you got a dog! He looks a bit old, though. How long have you had him? A: Not very long, actually. ＿＿ B: He's so cute! So, why did you do that?",
+      "choices": [
+        "We bought him as a puppy from the pet store in the mall.",
+        "We decided to adopt him from an animal shelter.",
+        "We got him from our neighbor whose dog had puppies.",
+        "We're watching him for friends who are on vacation."
+      ],
+      "answer": "We decided to adopt him from an animal shelter.",
+      "reason": "後ろでAが「保護された動物を選んだ」と説明しているので、空所にはシェルターから引き取ったことが入る。選択肢と正解は実物どおり。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問2",
+      "sentence": "B: I see, but didn't he have a hard time getting used to living in a new home? A: Like many dogs, he was nervous at first. So, ＿＿. B: I'm amazed. That's all it took! He's so well-adjusted and relaxed.",
+      "choices": [
+        "he needed a couple of weeks to adapt to the new environment",
+        "he's still a bit wild since we found him on the road",
+        "we had to send him to a training school for young dogs",
+        "we put him on a special diet because he's a puppy"
+      ],
+      "answer": "he needed a couple of weeks to adapt to the new environment",
+      "reason": "後ろでBが「それだけでよかったなんて」と驚いているので、「新しい環境に慣れるのに数週間必要だった」という内容が合う。選択肢と正解は実物どおり。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問3",
+      "sentence": "B: So, what kind of questions did they ask you? A: Well, for example, ＿＿? Can you keep a pet at your residence? Have you ever cared for a pet? Do you have allergies? Do you have any pets now? B: I'm OK with most of those, but the first one may be a problem since my schedule has been so unpredictable these days.",
+      "choices": [
+        "are there rules for having a pet where you live",
+        "can you afford all the costs of keeping a pet",
+        "do you have enough space to care for a pet",
+        "do you have the time to adequately care for a pet"
+      ],
+      "answer": "do you have the time to adequately care for a pet",
+      "reason": "最後にBが「最初の質問が問題かもしれない。スケジュールが読めないから」と言っているので、最初に挙げる質問は、世話をする時間についてのものだと分かる。選択肢と正解は実物どおり。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問4",
+      "sentence": "A: Hello, sir. Welcome to the Patio Hotel. How may I help you? B: Good morning. My name is Jim Day and ＿＿. A: Yes. I see your reservation here, Mr. Day. With conferences in town, we're actually overbooked so we'd like to upgrade you to a double room free of charge.",
+      "choices": [
+        "I booked a single room at this hotel through your website",
+        "I was wondering if there are any single rooms available for tonight",
+        "I'd like to confirm my reservation for a double room for the weekend",
+        "I'd like to know if you have any vacant rooms during the conference"
+      ],
+      "answer": "I booked a single room at this hotel through your website",
+      "reason": "後ろで係が「ご予約を確認しました。ダブルルームへ無料でアップグレードします」と言っているので、元の予約はシングルルームだと分かる。（2026-11-18：問題PDF実物で確認し、旧転記に基づく誤った問題文・選択肢から実物の内容に差し替えた）"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問5",
+      "sentence": "A: Actually, your room won't be available for at least another couple of hours. Check-in begins at 1 p.m. B: That's fine. I'll just ＿＿. A: OK, sir. I'll give you two free drink coupons to use. After taking whatever you need from your luggage, you could just leave it here if you'd like. B: In that case, I should ask if there are towels provided or if I should take one with me.",
+      "choices": [
+        "check out what restaurants and cafes are around the hotel",
+        "get a couple of drinks and something to eat at the hotel restaurant",
+        "relax at the rooftop pool while I wait for my room to be ready",
+        "take a quick shower in my room before coming back for my suitcase"
+      ],
+      "answer": "relax at the rooftop pool while I wait for my room to be ready",
+      "reason": "部屋は13時まで入れない。その後の会話でタオルがあるかを尋ねているので、屋上プールで待つという内容が合う。部屋でシャワーを浴びる選択肢は、まだ部屋に入れないので合わない。（2026-11-18：問題PDF実物で確認し、旧転記に基づく誤った問題文・選択肢から実物の内容に差し替えた）"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問14",
+      "sentence": "＿＿ the fact that we were late, we went to apologize to our business partners.",
+      "choices": [
+        "Gave",
+        "Given",
+        "Giving",
+        "To give"
+      ],
+      "answer": "Given",
+      "reason": "Given は前置詞で「〜を考えると」。Given the fact that 〜（〜という事実を考えると）の形で使う。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問15",
+      "sentence": "I had a racing car when I was young, and ＿＿.",
+      "choices": [
+        "did my brother",
+        "my brother did so",
+        "so did my brother",
+        "so my brother"
+      ],
+      "answer": "so did my brother",
+      "reason": "「〜もそうだった」は so の後ろで倒置させる。前の動詞 had が過去なので、助動詞は did になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問16",
+      "sentence": "Last year, in no way ＿＿ any interest in that game.",
+      "choices": [
+        "did Tom show",
+        "has Tom showed",
+        "Tom has showed",
+        "Tom showed"
+      ],
+      "answer": "did Tom show",
+      "reason": "否定の語句 in no way が前に出ると、後ろは倒置する。Last year があるので過去の did を使う。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問17",
+      "sentence": "In the study, fewer people than ＿＿ had formed antibodies to the virus.",
+      "choices": [
+        "expectation",
+        "expected",
+        "expecting",
+        "having expected"
+      ],
+      "answer": "expected",
+      "reason": "than の後ろは (it was) expected が省略された形で、「予想されたよりも」という意味になる。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問19",
+      "sentence": "Noticing a handkerchief tied to the pole on the street, I thought someone ＿＿ it and tied it there.",
+      "choices": [
+        "can have found",
+        "must have found",
+        "shall have found",
+        "will have found"
+      ],
+      "answer": "must have found",
+      "reason": "今ある事実から過去の出来事を推量する「〜したに違いない」は、must have ＋ 過去分詞で表す。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 問20",
+      "sentence": "Some of the managers in the company insisted that they ＿＿ much money on advertising.",
+      "choices": [
+        "not spend",
+        "not spending",
+        "spending",
+        "spends"
+      ],
+      "answer": "not spend",
+      "reason": "insist（主張する）の後ろの that 節では、動詞は原形を使う（should が省略された形）。"
+    }
+  ]
+}

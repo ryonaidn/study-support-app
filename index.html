@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>受験勉強サポート（近大・大工大）Web版</title>
+<meta name="description" content="近畿大学 薬学部・大阪工業大学 工学部応用化学科を目指す受験勉強サポート。過去問チェッカー・解説・ドリル・参考資料がブラウザで使えます。">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/dokusuica.png">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img class="mascot" src="img/dokusuica.png" alt="毒Suica">
+    <h1>受験勉強サポート</h1>
+    <p>近畿大学 薬学部 ・ 大阪工業大学 工学部 応用化学科</p>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="home" class="on">ホーム</button>
+    <button data-tab="study">学習</button>
+    <button data-tab="timer">タイマー・記録</button>
+    <button data-tab="checker">過去問チェッカー</button>
+    <button data-tab="trend">傾向と解き方</button>
+    <button data-tab="expl">解説</button>
+    <button data-tab="print">プリント</button>
+    <button data-tab="rest">休憩</button>
+    <button data-tab="buddy">学びの相棒</button>
+  </nav>
+
+  <main>
+    <!-- ホーム -->
+    <section class="pane" id="pane-home">
+      <div class="card accent-top">
+        <h2>🎯 一般入試が本番</h2>
+        <div class="countdowns">
+          <div class="cd"><div class="cd-name">大工大 前期A（1/28・29）</div><div class="cd-days" id="cd-oit">…</div></div>
+          <div class="cd"><div class="cd-name">近大 前期A（1/30・31）</div><div class="cd-days" id="cd-kindai">…</div></div>
+        </div>
+        <p class="muted">公募は終了。一般入試に向けて、数学と英語を重点的に進めよう。</p>
+      </div>
+      <div class="card">
+        <h2>📌 今日やること</h2>
+        <ol class="today">
+          <li>過去問を1セット解く（<a href="#" data-goto="checker">チェッカー</a>で答え合わせ）</li>
+          <li>間違えた問題を<a href="#" data-goto="expl">解説</a>で復習する</li>
+          <li>基本ドリルを1つ進める（<a href="#" data-goto="study">学習タブ</a>）</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h2>🔥 重点対策</h2>
+        <div class="btn-row">
+          <button class="big-btn" id="focus-math">数学（近大・一般）</button>
+          <button class="big-btn" id="focus-eng">英語（近大・一般）</button>
+        </div>
+        <p class="muted">数学III・Cは近大の数学②で必要。基本ドリル→標準→応用の順で進めよう。英語は基本を特化。</p>
+      </div>
+      <div class="card">
+        <h2>📖 使い方ガイド</h2>
+        <ul class="guide">
+          <li><b>学習</b>：科目別ドリル（数学・英語・化学・国語）と毎日の問題シート</li>
+          <li><b>タイマー・記録</b>：勉強時間を計って記録する</li>
+          <li><b>過去問チェッカー</b>：過去問の答え合わせとスコア確認（395セット）</li>
+          <li><b>傾向と解き方</b>：大学別の頻出まとめ（見るだけシート）</li>
+          <li><b>解説</b>：問題番号ごとの答えと解説（356セット）</li>
+          <li><b>プリント</b>：印刷用PDFと参考資料（公式集・慣用句集など）</li>
+          <li><b>休憩</b>：毒Suicaとひと息</li>
+          <li><b>学びの相棒</b>：勉強のコツと応援メッセージ</li>
+        </ul>
+        <p class="muted">勉強の記録は、お兄さんから渡されたフォームのリンクから送ってね。</p>
+      </div>
+    </section>
+
+    <!-- 学習 -->
+    <section class="pane hidden" id="pane-study">
+      <div id="study-list"></div>
+      <div id="study-play" class="hidden"></div>
+    </section>
+
+    <!-- タイマー -->
+    <section class="pane hidden" id="pane-timer">
+      <div class="card">
+        <h2>⏱ 勉強タイマー</h2>
+        <div class="timer-face" id="timer-face">00:00</div>
+        <div class="btn-row">
+          <select id="timer-subject">
+            <option>数学</option><option>英語</option><option>化学</option><option>国語</option><option>その他</option>
+          </select>
+          <button class="big-btn" id="timer-toggle">スタート</button>
+          <button class="big-btn sub" id="timer-reset">リセット</button>
+        </div>
+        <p class="muted">止めると自動で記録に残ります（この端末の中だけ）。</p>
+      </div>
+      <div class="card">
+        <h2>🗒 記録</h2>
+        <div id="timer-log"></div>
+      </div>
+    </section>
+
+    <!-- チェッカー -->
+    <section class="pane hidden" id="pane-checker">
+      <div class="card">
+        <h2>✅ 過去問チェッカー</h2>
+        <div class="filters">
+          <label>大学 <select id="ck-uni"></select></label>
+          <label>年度 <select id="ck-year"></select></label>
+          <label>科目 <select id="ck-subject"></select></label>
+        </div>
+        <div id="ck-sets"></div>
+      </div>
+      <div id="ck-play"></div>
+    </section>
+
+    <!-- 傾向 -->
+    <section class="pane hidden" id="pane-trend">
+      <div class="card">
+        <h2>📊 傾向と解き方（大学別 頻出まとめ）</h2>
+        <p class="muted">手元の過去問データを実際に集計して作った「見るだけシート」。頻出単元から優先的に固めよう。</p>
+        <div id="trend-list" class="cards"></div>
+      </div>
+      <div id="trend-view"></div>
+    </section>
+
+    <!-- 解説 -->
+    <section class="pane hidden" id="pane-expl">
+      <div class="card">
+        <h2>📚 解説</h2>
+        <div class="filters">
+          <label>大学 <select id="ex-uni"></select></label>
+          <label>科目 <select id="ex-subject"></select></label>
+        </div>
+        <div id="ex-sets"></div>
+      </div>
+      <div id="ex-view"></div>
+    </section>
+
+    <!-- プリント -->
+    <section class="pane hidden" id="pane-print">
+      <div class="card">
+        <h2>🖨 プリント（印刷用PDF）</h2>
+        <p class="muted">PDFはリンクから開いて印刷・保存できます。「ページで見る」はダウンロードなしでそのまま読めます。</p>
+        <div id="print-list"></div>
+      </div>
+      <div class="card">
+        <h2>📚 参考資料（印刷して使えるまとめ）</h2>
+        <div id="ref-list" class="cards"></div>
+      </div>
+      <div id="ref-view"></div>
+    </section>
+
+    <!-- 休憩 -->
+    <section class="pane hidden" id="pane-rest">
+      <div class="card center">
+        <h2>☕ 休憩</h2>
+        <div class="marquee"><div class="marquee-in" id="pose-strip"></div></div>
+        <p>がんばりすぎたら、少し休もう。毒Suicaも応援してるで。</p>
+        <img class="mascot-big" src="img/doku-cheering.png" alt="応援する毒Suica">
+      </div>
+    </section>
+
+    <!-- 学びの相棒 -->
+    <section class="pane hidden" id="pane-buddy">
+      <div class="card">
+        <h2>🤝 学びの相棒</h2>
+        <ul class="guide">
+          <li><b>間違えた問題こそ宝物</b>：解説を読んで、翌日もう一度解き直す。</li>
+          <li><b>頻出から固める</b>：傾向タブの★★★単元を先に仕上げるのが近道。</li>
+          <li><b>英語は毎日少しずつ</b>：単語カードと基本文法を短時間でも毎日触る。</li>
+          <li><b>時間を計る</b>：タイマーで「今日どれだけやったか」を見える化する。</li>
+          <li><b>分からないは記録</b>：詰まった問題はメモして、あとでまとめて復習。</li>
+        </ul>
+        <img class="mascot-big" src="img/doku-reading.png" alt="読書する毒Suica">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p>受験勉強サポート Web版（GitHub Pages）</p>
+    <p class="ver">バージョン v1.0</p>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

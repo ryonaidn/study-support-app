@@ -1,0 +1,2244 @@
+{
+ "cards": [
+  {
+   "en": "survey",
+   "ja": "調査、アンケート",
+   "example": "The city carried out a survey of local residents.（市は地元住民への調査を行った）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "species",
+   "ja": "（生物の）種",
+   "example": "This island is home to many rare species of birds.（この島には多くの珍しい鳥の種が生息している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "environment",
+   "ja": "環境",
+   "example": "We must protect the environment for future generations.（私たちは未来の世代のために環境を守らなければならない）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "population",
+   "ja": "人口、個体数",
+   "example": "The population of the town has been decreasing for years.（その町の人口は長年減少し続けている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "increase",
+   "ja": "増える、増やす",
+   "example": "The number of foreign visitors continues to increase.（外国人訪問者の数は増え続けている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "decrease",
+   "ja": "減る、減らす",
+   "example": "Birth rates have decreased in many developed countries.（多くの先進国で出生率が低下した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "average",
+   "ja": "平均の、平均",
+   "example": "The average temperature in July is about 30 degrees.（7月の平均気温は約30度だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "plastic",
+   "ja": "プラスチック（製の）",
+   "example": "Many shops no longer give out free plastic bags.（多くの店が無料のレジ袋を配らなくなった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "researcher",
+   "ja": "研究者",
+   "example": "Researchers are studying how the brain works during sleep.（研究者たちは睡眠中に脳がどう働くかを研究している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "brain",
+   "ja": "脳",
+   "example": "Sleep is important for keeping your brain healthy.（睡眠は脳の健康を保つために大切だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "traffic",
+   "ja": "交通（量）、渋滞",
+   "example": "Traffic is always heavy on this road in the morning.（この道路は朝はいつも渋滞している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "energy",
+   "ja": "エネルギー、電力",
+   "example": "Solar power is a clean source of energy.（太陽光発電はクリーンなエネルギー源だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "culture",
+   "ja": "文化",
+   "example": "Food is an important part of Japanese culture.（食は日本文化の大切な一部だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "foreign",
+   "ja": "外国の、海外の",
+   "example": "She can speak three foreign languages.（彼女は3つの外国語を話せる）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "visitor",
+   "ja": "訪問者、観光客",
+   "example": "The museum welcomes thousands of visitors every year.（その博物館は毎年何千人もの来館者を迎えている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "museum",
+   "ja": "博物館、美術館",
+   "example": "The museum is closed on Mondays.（その博物館は月曜日が休館だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "community",
+   "ja": "地域社会、共同体",
+   "example": "Volunteers play an important role in the local community.（ボランティアは地域社会で大切な役割を果たしている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "quality",
+   "ja": "質、品質",
+   "example": "This shop is known for the high quality of its products.（この店は商品の質の高さで知られている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "safety",
+   "ja": "安全、安全性",
+   "example": "The new rules were introduced to improve road safety.（新しい規則は道路の安全を高めるために導入された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "industry",
+   "ja": "産業、業界",
+   "example": "Tourism is a major industry in this region.（観光はこの地域の主要産業だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "tourism",
+   "ja": "観光（業）",
+   "example": "The town depends on tourism for most of its income.（その町は収入の大部分を観光に頼っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "support",
+   "ja": "支援する、支える",
+   "example": "Many fans came to support their team.（多くのファンがチームを応援しに来た）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "technology",
+   "ja": "技術、科学技術",
+   "example": "New technology has changed the way we communicate.（新しい技術が私たちのコミュニケーションの方法を変えた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "facility",
+   "ja": "施設、設備",
+   "example": "The sports facility is open to the public on weekends.（そのスポーツ施設は週末に一般公開されている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "overseas",
+   "ja": "海外へ（に）、海外の",
+   "example": "He studied overseas for two years.（彼は2年間海外で学んだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "avoid",
+   "ja": "避ける",
+   "example": "You should avoid driving when you are tired.（疲れているときは運転を避けるべきだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "reduce",
+   "ja": "減らす、削減する",
+   "example": "We need to reduce the amount of food waste.（私たちは食品ロスを減らす必要がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "education",
+   "ja": "教育",
+   "example": "Education is free and compulsory until the age of fifteen.（教育は15歳まで無料で義務だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "pressure",
+   "ja": "圧力、プレッシャー",
+   "example": "He works well under pressure.（彼はプレッシャーの中でもうまく仕事をする）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "improve",
+   "ja": "改善する、向上する",
+   "example": "Reading aloud is a good way to improve your pronunciation.（音読は発音を上達させる良い方法だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "attention",
+   "ja": "注意、注目",
+   "example": "Please pay attention to the safety instructions.（安全に関する指示に注意してください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "modern",
+   "ja": "現代の、近代的な",
+   "example": "The building combines traditional design with modern technology.（その建物は伝統的なデザインと現代技術を組み合わせている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "necessary",
+   "ja": "必要な",
+   "example": "It is necessary to book tickets in advance.（チケットを事前に予約する必要がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "effect",
+   "ja": "影響、効果",
+   "example": "Exercise has a positive effect on your health.（運動は健康に良い影響を与える）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "consider",
+   "ja": "よく考える、検討する",
+   "example": "We are considering moving to a smaller house.（私たちはもっと小さい家への引っ越しを検討している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "spend",
+   "ja": "（時間・金を）使う、費やす",
+   "example": "He spends a lot of time practicing the piano.（彼はピアノの練習に多くの時間を費やしている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "permission",
+   "ja": "許可",
+   "example": "You need permission to take photos inside the museum.（博物館の中で写真を撮るには許可が要る）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "instead",
+   "ja": "代わりに、その代わりに",
+   "example": "It was raining, so we stayed home instead.（雨が降っていたので、代わりに家にいた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "prevent",
+   "ja": "防ぐ、妨げる",
+   "example": "Washing your hands helps prevent the spread of disease.（手洗いは病気の広がりを防ぐのに役立つ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "spread",
+   "ja": "広がる、広げる",
+   "example": "The news spread quickly through social media.（そのニュースはSNSを通じて急速に広がった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "solar",
+   "ja": "太陽の、太陽光の",
+   "example": "Solar panels were installed on the roof of the school.（学校の屋根に太陽光パネルが設置された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "medical",
+   "ja": "医療の、医学の",
+   "example": "He received medical treatment at a hospital in Osaka.（彼は大阪の病院で治療を受けた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "personal",
+   "ja": "個人的な、個人の",
+   "example": "Please keep your personal information private.（個人情報は内密にしておいてください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "process",
+   "ja": "過程、工程",
+   "example": "Learning a language is a slow process.（言語を学ぶのはゆっくりした過程だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "especially",
+   "ja": "特に、とりわけ",
+   "example": "I love fruit, especially strawberries.（私は果物が大好きで、特にイチゴが好きだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "introduce",
+   "ja": "導入する、紹介する",
+   "example": "The school introduced a new lunch program this year.（その学校は今年、新しい給食プログラムを導入した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "attend",
+   "ja": "出席する、参加する",
+   "example": "About two hundred people attended the lecture.（約200人がその講義に出席した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "limited",
+   "ja": "限られた、限定の",
+   "example": "Tickets are limited, so please book early.（チケットには限りがあるので、早めに予約してください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "decision",
+   "ja": "決定、判断",
+   "example": "It was a difficult decision for the whole family.（それは家族全員にとって難しい決断だった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "particular",
+   "ja": "特定の、特別な",
+   "example": "Is there a particular dish you would recommend?（特におすすめの料理はありますか）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "current",
+   "ja": "現在の、最近の",
+   "example": "The current system has been in use for ten years.（現在のシステムは10年間使われている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "natural",
+   "ja": "自然の、天然の",
+   "example": "This area is famous for its natural beauty.（この地域は自然の美しさで有名だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "official",
+   "ja": "公式の、公務員",
+   "example": "The official announcement will be made tomorrow.（公式発表は明日行われる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "similar",
+   "ja": "似ている、同様の",
+   "example": "Their customs are similar to ours in many ways.（彼らの習慣は多くの点で私たちのものと似ている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "regional",
+   "ja": "地域の、地方の",
+   "example": "Each regional dish has its own unique flavor.（それぞれの郷土料理には独特の味がある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "society",
+   "ja": "社会",
+   "example": "Robots are playing a bigger role in our society.（ロボットは私たちの社会でより大きな役割を果たしている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "additional",
+   "ja": "追加の、さらなる",
+   "example": "An additional charge is required for large baggage.（大きな荷物には追加料金が必要だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "traditional",
+   "ja": "伝統的な",
+   "example": "Visitors can try on traditional clothes at the festival.（訪問者は祭りで伝統的な衣装を試着できる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "benefit",
+   "ja": "利益、恩恵",
+   "example": "Regular exercise has many health benefits.（定期的な運動には多くの健康上の利点がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "general",
+   "ja": "一般的な、全般の",
+   "example": "In general, the climate here is mild.（一般的に、ここの気候は温暖だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "design",
+   "ja": "設計する、デザイン",
+   "example": "The bridge was designed by a famous architect.（その橋は有名な建築家によって設計された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "sense",
+   "ja": "感覚、意味",
+   "example": "Dogs have a keen sense of smell.（犬は鋭い嗅覚を持っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "wild",
+   "ja": "野生の",
+   "example": "Wild animals should not be fed by visitors.（野生動物に観光客が餌をやってはいけない）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "private",
+   "ja": "民間の、私的な",
+   "example": "The museum is run by a private company.（その博物館は民間企業によって運営されている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "measure",
+   "ja": "対策、措置／測る",
+   "example": "New measures were taken to reduce traffic accidents.（交通事故を減らすための新しい対策が取られた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "decline",
+   "ja": "減少する、衰える",
+   "example": "The number of farmers has been declining rapidly.（農家の数は急速に減少している）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "recycling",
+   "ja": "リサイクル、再利用",
+   "example": "Recycling paper saves both energy and trees.（紙のリサイクルはエネルギーと木の両方を節約する）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "allow",
+   "ja": "許す、可能にする",
+   "example": "This ticket allows you to enter all the exhibitions.（このチケットで全ての展示に入れる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "lack",
+   "ja": "不足、欠乏",
+   "example": "Lack of sleep can affect your memory.（睡眠不足は記憶に影響することがある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "nationwide",
+   "ja": "全国的な（に）",
+   "example": "The campaign was carried out nationwide.（そのキャンペーンは全国で行われた）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "purchase",
+   "ja": "購入する",
+   "example": "Tickets can be purchased online.（チケットはオンラインで購入できる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "domestic",
+   "ja": "国内の、家庭の",
+   "example": "Domestic flights are cheaper than international ones.（国内線は国際線より安い）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "active",
+   "ja": "活動的な、活発な",
+   "example": "She stays active by walking every morning.（彼女は毎朝歩くことで活動的でい続けている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "knowledge",
+   "ja": "知識",
+   "example": "He has a wide knowledge of Japanese history.（彼は日本史について幅広い知識を持っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "purpose",
+   "ja": "目的",
+   "example": "The purpose of the survey was to understand local needs.（その調査の目的は地域のニーズを理解することだった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "growth",
+   "ja": "成長、増加",
+   "example": "The city has seen rapid population growth.（その市は急速な人口増加を経験した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "throughout",
+   "ja": "〜の間ずっと、〜の至る所に",
+   "example": "The festival is known throughout the country.（その祭りは国中で知られている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "campus",
+   "ja": "大学の構内、キャンパス",
+   "example": "The university campus is located near the station.（大学のキャンパスは駅の近くにある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "pandemic",
+   "ja": "パンデミック、世界的流行",
+   "example": "Travel dropped sharply during the pandemic.（パンデミックの間、旅行は激減した）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "wildlife",
+   "ja": "野生生物",
+   "example": "The national park protects a rich variety of wildlife.（その国立公園は豊かな野生生物を保護している）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "elderly",
+   "ja": "高齢の、高齢者",
+   "example": "The service is designed for elderly people living alone.（そのサービスは一人暮らしの高齢者のために設計されている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "electronic",
+   "ja": "電子の",
+   "example": "Electronic payments are becoming more common in Japan.（日本では電子決済がより一般的になっている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "international",
+   "ja": "国際的な",
+   "example": "The airport serves many international flights.（その空港には多くの国際線が就航している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "effective",
+   "ja": "効果的な",
+   "example": "Group study can be an effective way to learn.（グループ学習は効果的な学習方法になりうる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "advice",
+   "ja": "助言、アドバイス",
+   "example": "The doctor gave me useful advice about sleep.（医師は睡眠について役立つ助言をくれた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "opportunity",
+   "ja": "機会、チャンス",
+   "example": "This job will give you an opportunity to use English.（この仕事は英語を使う機会を与えてくれる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "impact",
+   "ja": "影響、衝撃",
+   "example": "Climate change has a serious impact on agriculture.（気候変動は農業に深刻な影響を与える）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "career",
+   "ja": "職業、経歴",
+   "example": "She started her career as a nurse.（彼女は看護師としてキャリアを始めた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "consumption",
+   "ja": "消費",
+   "example": "Energy consumption rises during the summer.（エネルギー消費は夏に増える）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "competition",
+   "ja": "競争、大会",
+   "example": "He won first prize in the speech competition.（彼はスピーチコンテストで1位を取った）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "storage",
+   "ja": "保管、貯蔵",
+   "example": "This app offers free cloud storage.（このアプリは無料のクラウドストレージを提供している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "previous",
+   "ja": "前の、以前の",
+   "example": "The previous owner kept the house in good condition.（前の所有者は家を良い状態に保っていた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "elementary",
+   "ja": "初歩の、小学校の",
+   "example": "My sister teaches at an elementary school.（私の妹は小学校で教えている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "factor",
+   "ja": "要因、要素",
+   "example": "Cost is an important factor when choosing a hotel.（ホテルを選ぶとき、費用は重要な要素だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "charge",
+   "ja": "料金／充電する／担当",
+   "example": "Admission is free of charge for children.（子どもは入場無料だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "consumer",
+   "ja": "消費者",
+   "example": "Consumers are looking for cheaper and healthier food.（消費者はより安くて健康的な食品を求めている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "emergency",
+   "ja": "緊急事態、非常時",
+   "example": "In case of emergency, call this number.（緊急の場合はこの番号に電話してください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "temperature",
+   "ja": "気温、温度",
+   "example": "The temperature dropped below zero last night.（昨夜、気温は氷点下まで下がった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "individual",
+   "ja": "個人の、個々の",
+   "example": "Each individual has different needs.（個人個人でニーズは異なる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "established",
+   "ja": "設立された、定評のある",
+   "example": "The company was established in 1920.（その会社は1920年に設立された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "disaster",
+   "ja": "災害",
+   "example": "The town was badly damaged by the natural disaster.（その町は自然災害で大きな被害を受けた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "demand",
+   "ja": "需要、要求",
+   "example": "There is a growing demand for electric vehicles.（電気自動車への需要が高まっている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "annual",
+   "ja": "毎年の、年1回の",
+   "example": "The annual festival attracts many tourists.（毎年恒例の祭りは多くの観光客を引きつける）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "immediately",
+   "ja": "すぐに、直ちに",
+   "example": "Please contact us immediately if you find any problem.（問題が見つかったらすぐに連絡してください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "device",
+   "ja": "装置、機器",
+   "example": "This device measures air quality automatically.（この装置は空気の質を自動で測定する）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "risk",
+   "ja": "危険、リスク",
+   "example": "Smoking increases the risk of serious illness.（喫煙は深刻な病気のリスクを高める）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "standard",
+   "ja": "標準、基準",
+   "example": "The hotel maintains a high standard of service.（そのホテルは高い水準のサービスを維持している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "evidence",
+   "ja": "証拠、根拠",
+   "example": "There is little evidence to support this theory.（この説を裏付ける証拠はほとんどない）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "generation",
+   "ja": "世代",
+   "example": "Younger generations use smartphones for almost everything.（若い世代はほぼ全てのことにスマホを使う）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "crowded",
+   "ja": "混雑した",
+   "example": "The train was so crowded that I could not sit down.（電車がとても混んでいて座れなかった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "protect",
+   "ja": "守る、保護する",
+   "example": "Sunglasses protect your eyes from strong sunlight.（サングラスは強い日差しから目を守る）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "unique",
+   "ja": "独特の、唯一の",
+   "example": "Each region has its own unique culture.（それぞれの地域には独自の文化がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "maintain",
+   "ja": "維持する、保つ",
+   "example": "It is important to maintain a balanced diet.（バランスの取れた食事を維持することが大切だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "access",
+   "ja": "利用（アクセス）／利用する",
+   "example": "Students have free access to the library's database.（学生は図書館のデータベースを無料で利用できる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "suitable",
+   "ja": "適した、ふさわしい",
+   "example": "This book is suitable for beginners.（この本は初心者に適している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "comfortable",
+   "ja": "快適な、心地よい",
+   "example": "The hotel room was clean and comfortable.（ホテルの部屋は清潔で快適だった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "responsible",
+   "ja": "責任がある、責任感のある",
+   "example": "He is responsible for the safety of the tour.（彼はツアーの安全に責任を持っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "finding",
+   "ja": "（調査の）結果、発見",
+   "example": "The findings of the survey were surprising.（その調査結果は驚くべきものだった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "entire",
+   "ja": "全体の、全部の",
+   "example": "The entire village took part in the festival.（村全体が祭りに参加した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "expert",
+   "ja": "専門家",
+   "example": "Experts say that sleep is essential for memory.（専門家は、睡眠が記憶に不可欠だと言う）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "rapidly",
+   "ja": "急速に",
+   "example": "The town is growing rapidly.（その町は急速に成長している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "roughly",
+   "ja": "およそ、だいたい",
+   "example": "The journey takes roughly three hours by train.（その旅は電車でおよそ3時間かかる）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "agriculture",
+   "ja": "農業",
+   "example": "Agriculture is the main industry in this area.（農業はこの地域の主要産業だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "electric",
+   "ja": "電気の、電動の",
+   "example": "More people are switching to electric cars.（電動自動車に乗り換える人が増えている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "specific",
+   "ja": "特定の、具体的な",
+   "example": "Please give me a specific example.（具体的な例を挙げてください）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "mental",
+   "ja": "心の、精神の",
+   "example": "Exercise is good for both physical and mental health.（運動は身体と心の両方の健康に良い）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "strict",
+   "ja": "厳しい、厳格な",
+   "example": "The school has strict rules about uniforms.（その学校には制服について厳しい規則がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "excited",
+   "ja": "わくわくした、興奮した",
+   "example": "The children were excited about the school trip.（子どもたちは修学旅行にわくわくしていた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "damage",
+   "ja": "損害、被害／傷つける",
+   "example": "The storm caused serious damage to the crops.（嵐は作物に深刻な被害をもたらした）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "encourage",
+   "ja": "励ます、促す",
+   "example": "Teachers encourage students to ask questions.（教師は生徒に質問するよう促す）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "exchange",
+   "ja": "交換（する）、交流",
+   "example": "The program offers students a chance for cultural exchange.（そのプログラムは学生に文化交流の機会を提供する）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "employee",
+   "ja": "従業員、社員",
+   "example": "The company has about five hundred employees.（その会社には約500人の従業員がいる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "majority",
+   "ja": "大多数、過半数",
+   "example": "The majority of students agreed with the plan.（学生の大多数がその計画に賛成した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "rental",
+   "ja": "レンタル、貸し出し",
+   "example": "Bicycle rental is available near the station.（駅の近くで自転車のレンタルができる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "instrument",
+   "ja": "楽器、器具",
+   "example": "She plays three musical instruments.（彼女は3つの楽器を演奏する）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "percentage",
+   "ja": "割合、パーセンテージ",
+   "example": "A high percentage of visitors come from overseas.（訪問者の高い割合が海外から来ている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "commercial",
+   "ja": "商業の、営利の",
+   "example": "The area has become a busy commercial district.（その地域はにぎやかな商業地区になった）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "challenge",
+   "ja": "課題、挑戦",
+   "example": "Reducing waste is a major challenge for the city.（ごみを減らすことは市にとって大きな課題だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "senior",
+   "ja": "年上の、上級の",
+   "example": "Senior students help the new students on campus.（上級生がキャンパスで新入生を手伝う）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "imagine",
+   "ja": "想像する",
+   "example": "Can you imagine life without smartphones?（スマホのない生活を想像できますか）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "extinction",
+   "ja": "絶滅",
+   "example": "Many species are in danger of extinction.（多くの種が絶滅の危機にある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "recognition",
+   "ja": "認識、認知（度）",
+   "example": "The small town gained recognition for its food.（その小さな町は食で知られるようになった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "expression",
+   "ja": "表現、表情",
+   "example": "Music is a form of expression.（音楽は表現の一形態だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "useful",
+   "ja": "役に立つ、有用な",
+   "example": "This app is very useful for learning vocabulary.（このアプリは語彙学習にとても役立つ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "expand",
+   "ja": "拡大する、広がる",
+   "example": "The company plans to expand its business overseas.（その会社は海外へ事業を拡大する計画だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "recommend",
+   "ja": "勧める、推薦する",
+   "example": "I recommend visiting the castle in the morning.（午前中にその城を訪れることをおすすめする）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "apartment",
+   "ja": "マンション、アパート",
+   "example": "She lives in an apartment near the university.（彼女は大学の近くのアパートに住んでいる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "engage",
+   "ja": "従事する、関わる",
+   "example": "Students engage in volunteer activities on weekends.（学生は週末にボランティア活動に従事する）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "published",
+   "ja": "出版された、公表された",
+   "example": "The results were published in a scientific journal.（結果は科学誌に公表された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "robotics",
+   "ja": "ロボット工学",
+   "example": "He is studying robotics at a technical university.（彼は工業大学でロボット工学を学んでいる）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "valuable",
+   "ja": "貴重な、価値のある",
+   "example": "The museum displays many valuable old documents.（その博物館は多くの貴重な古文書を展示している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "economic",
+   "ja": "経済の、経済的な",
+   "example": "Tourism brings economic benefits to the region.（観光は地域に経済的な恩恵をもたらす）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "conclusion",
+   "ja": "結論",
+   "example": "The study reached an interesting conclusion.（その研究は興味深い結論に達した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "increasingly",
+   "ja": "ますます、よりいっそう",
+   "example": "Online shopping is becoming increasingly popular.（オンラインショッピングはますます人気になっている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "luxury",
+   "ja": "贅沢（な）、高級（な）",
+   "example": "They stayed at a luxury hotel for their honeymoon.（彼らは新婚旅行で高級ホテルに泊まった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "lifestyle",
+   "ja": "生活様式、ライフスタイル",
+   "example": "A healthy lifestyle includes regular sleep and exercise.（健康的なライフスタイルには規則的な睡眠と運動が含まれる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "industrial",
+   "ja": "産業の、工業の",
+   "example": "The city was once an industrial center.（その市はかつて工業の中心地だった）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "promotion",
+   "ja": "宣伝、促進、昇進",
+   "example": "The city is working on the promotion of local food.（市は地元食の宣伝に取り組んでいる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "behavior",
+   "ja": "行動、振る舞い",
+   "example": "The study examines the behavior of wild deer.（その研究は野生の鹿の行動を調べている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "artificial",
+   "ja": "人工の、人造の",
+   "example": "The lake is artificial, not natural.（その湖は自然のものではなく人工だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "affordable",
+   "ja": "手頃な価格の",
+   "example": "The restaurant offers affordable lunch sets.（そのレストランは手頃なランチセットを提供している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "protection",
+   "ja": "保護、防御",
+   "example": "The law provides protection for endangered animals.（その法律は絶滅危惧種の動物を保護している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "gradually",
+   "ja": "徐々に、次第に",
+   "example": "The number of visitors is gradually recovering.（訪問者の数は徐々に回復している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "discount",
+   "ja": "割引",
+   "example": "Students can get a discount at this theater.（学生はこの劇場で割引を受けられる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "pollution",
+   "ja": "汚染、公害",
+   "example": "Air pollution is a serious problem in large cities.（大気汚染は大都市の深刻な問題だ）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "threatened",
+   "ja": "絶滅の危機にある、脅かされた",
+   "example": "This bird is a threatened species.（この鳥は絶滅の危機にある種だ）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "intelligence",
+   "ja": "知能、知性",
+   "example": "Dogs are known for their intelligence.（犬は知能の高さで知られている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "affect",
+   "ja": "影響を与える",
+   "example": "Weather can affect the taste of the crops.（天候は作物の味に影響することがある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "sustainable",
+   "ja": "持続可能な",
+   "example": "We need to build a sustainable society.（私たちは持続可能な社会を築く必要がある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "digital",
+   "ja": "デジタルの",
+   "example": "Digital tickets are now accepted at the gate.（デジタルチケットが今は改札で使える）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "reasonable",
+   "ja": "手頃な、合理的な",
+   "example": "The hotel offers good service at a reasonable price.（そのホテルは手頃な価格で良いサービスを提供する）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "employment",
+   "ja": "雇用、就職",
+   "example": "The new factory will create more employment in the town.（新しい工場は町により多くの雇用を生むだろう）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "destination",
+   "ja": "目的地、観光地",
+   "example": "Kyoto is a popular destination for school trips.（京都は修学旅行の人気の目的地だ）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "disposal",
+   "ja": "処分、処理",
+   "example": "Proper disposal of plastic waste is important.（プラスチックごみの適切な処理は重要だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "frequently",
+   "ja": "頻繁に、しばしば",
+   "example": "This train frequently runs late in winter.（この電車は冬によく遅れる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "dangerous",
+   "ja": "危険な",
+   "example": "It is dangerous to swim in this river.（この川で泳ぐのは危険だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "therefore",
+   "ja": "したがって、それゆえ",
+   "example": "The museum is closed today; therefore, we will visit it tomorrow.（博物館は今日休館だ。したがって明日訪れる）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "eventually",
+   "ja": "最終的に、結局",
+   "example": "He eventually decided to study abroad.（彼は最終的に留学することを決めた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "festival",
+   "ja": "祭り、フェスティバル",
+   "example": "The summer festival attracts thousands of visitors.（その夏祭りは何千人もの訪問者を引きつける）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "emotional",
+   "ja": "感情の、感動的な",
+   "example": "Music can have a strong emotional effect on people.（音楽は人に強い感情的な影響を与えることがある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "advantage",
+   "ja": "利点、強み",
+   "example": "One advantage of living in the city is convenient transport.（都会に住む利点の一つは交通の便の良さだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "profit",
+   "ja": "利益、収益",
+   "example": "The shop made a small profit last year.（その店は去年わずかな利益を上げた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "difficulty",
+   "ja": "困難、難しさ",
+   "example": "He had difficulty finding a job in the city.（彼は市内で仕事を見つけるのに苦労した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "typical",
+   "ja": "典型的な、代表的な",
+   "example": "A typical breakfast in Japan includes rice and miso soup.（典型的な日本の朝食にはご飯と味噌汁が含まれる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "approximately",
+   "ja": "およそ、約",
+   "example": "The tour takes approximately two hours.（そのツアーはおよそ2時間かかる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "climate",
+   "ja": "気候",
+   "example": "The climate of this region is warm and dry.（この地域の気候は温暖で乾燥している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "transportation",
+   "ja": "交通機関、輸送",
+   "example": "Public transportation is convenient in Osaka.（大阪では公共交通機関が便利だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "participation",
+   "ja": "参加",
+   "example": "Student participation is important for the event's success.（学生の参加がイベントの成功には重要だ）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "achieve",
+   "ja": "達成する、成し遂げる",
+   "example": "You can achieve your goal if you keep practicing.（練習を続ければ目標を達成できる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "survive",
+   "ja": "生き残る、生き延びる",
+   "example": "Some plants can survive in very dry areas.（乾燥した地域でも生き残れる植物がある）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "influence",
+   "ja": "影響（力）",
+   "example": "Social media has a strong influence on young people.（SNSは若者に強い影響力を持っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "professional",
+   "ja": "専門の、プロの",
+   "example": "She received training from professional chefs.（彼女はプロのシェフから訓練を受けた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "replace",
+   "ja": "置き換える、交換する",
+   "example": "The old machines were replaced with new ones.（古い機械は新しいものに交換された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "creativity",
+   "ja": "創造性、創造力",
+   "example": "Art classes help children develop creativity.（美術の授業は子どもの創造性を育てるのに役立つ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "productivity",
+   "ja": "生産性",
+   "example": "Short breaks can improve your productivity.（短い休憩は生産性を高めることがある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "supermarket",
+   "ja": "スーパーマーケット",
+   "example": "There is a large supermarket in front of the station.（駅前に大きなスーパーがある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "construction",
+   "ja": "建設、工事",
+   "example": "The construction of the new bridge will finish next year.（新しい橋の建設は来年終わる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "appearance",
+   "ja": "外見、現れること",
+   "example": "The appearance of the town has changed a lot.（町の外観は大きく変わった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "successful",
+   "ja": "成功した、うまくいった",
+   "example": "The event was successful, with over a thousand visitors.（そのイベントは千人以上の来場者で成功した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "adult",
+   "ja": "大人、成人",
+   "example": "The ticket for adults costs 1,000 yen.（大人用のチケットは1,000円だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "describe",
+   "ja": "描写する、説明する",
+   "example": "Can you describe the person you saw?（見た人物を説明できますか）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "content",
+   "ja": "内容、中身",
+   "example": "The content of the lecture was easy to understand.（講義の内容は分かりやすかった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "unusual",
+   "ja": "珍しい、普通でない",
+   "example": "It is unusual for it to snow in April here.（ここで4月に雪が降るのは珍しい）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "widely",
+   "ja": "広く、広範囲に",
+   "example": "The book is widely read by high school students.（その本は高校生に広く読まれている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "characteristic",
+   "ja": "特徴、特性",
+   "example": "A key characteristic of this fabric is its lightness.（この生地の主な特徴は軽さだ）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "be based on",
+   "ja": "〜に基づいている",
+   "example": "The movie is based on a true story.（その映画は実話に基づいている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "according to",
+   "ja": "〜によると、〜に従って",
+   "example": "According to the survey, most students walk to school.（調査によると、ほとんどの生徒は歩いて通学している）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "be located in",
+   "ja": "〜に位置している",
+   "example": "The shrine is located in the mountains.（その神社は山の中に位置している）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "be known for",
+   "ja": "〜で知られている",
+   "example": "The region is known for its delicious seafood.（その地域はおいしい海産物で知られている）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be interested in",
+   "ja": "〜に興味がある",
+   "example": "She is interested in traditional Japanese culture.（彼女は日本の伝統文化に興味がある）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take part in",
+   "ja": "〜に参加する",
+   "example": "Over a hundred students took part in the contest.（100人以上の生徒がそのコンテストに参加した）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take care of",
+   "ja": "〜の世話をする、面倒を見る",
+   "example": "He takes care of his younger sister after school.（彼は放課後、妹の面倒を見ている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "look forward to",
+   "ja": "〜を楽しみにしている",
+   "example": "I'm looking forward to seeing you again.（また会えるのを楽しみにしている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "be responsible for",
+   "ja": "〜に責任がある、〜を担当する",
+   "example": "He is responsible for planning the school festival.（彼は文化祭の企画を担当している）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be covered with",
+   "ja": "〜で覆われている",
+   "example": "The mountain is covered with snow in winter.（その山は冬、雪で覆われる）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be filled with",
+   "ja": "〜でいっぱいだ",
+   "example": "The hall was filled with music and laughter.（ホールは音楽と笑い声でいっぱいだった）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be made of",
+   "ja": "〜でできている（材料が見て分かる）",
+   "example": "This table is made of wood.（このテーブルは木でできている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be made from",
+   "ja": "〜から作られる（材料が見て分からない）",
+   "example": "Cheese is made from milk.（チーズは牛乳から作られる）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be worried about",
+   "ja": "〜を心配している",
+   "example": "She is worried about the upcoming exam.（彼女は近づく試験を心配している）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be good at",
+   "ja": "〜が得意だ",
+   "example": "He is good at remembering people's names.（彼は人の名前を覚えるのが得意だ）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be different from",
+   "ja": "〜と異なる",
+   "example": "Japanese customs are different from those in other countries.（日本の習慣は他国のものと異なる）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be similar to",
+   "ja": "〜に似ている",
+   "example": "This plant is similar to the one we saw yesterday.（この植物は昨日見たものに似ている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be related to",
+   "ja": "〜と関係がある",
+   "example": "Lack of sleep is related to poor memory.（睡眠不足は記憶力の低下と関係がある）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be divided into",
+   "ja": "〜に分けられる",
+   "example": "The class is divided into four groups.（クラスは4つのグループに分けられる）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "consist of",
+   "ja": "〜から成る、構成される",
+   "example": "The team consists of five members.（そのチームは5人のメンバーから成る）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "result in",
+   "ja": "〜という結果になる、引き起こす",
+   "example": "The heavy rain resulted in serious flooding.（大雨は深刻な洪水を引き起こした）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "lead to",
+   "ja": "〜につながる、招く",
+   "example": "Hard work often leads to success.（努力はしばしば成功につながる）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "come up with",
+   "ja": "（考え・案を）思いつく",
+   "example": "She came up with a brilliant idea.（彼女は素晴らしいアイデアを思いついた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "catch up with",
+   "ja": "〜に追いつく",
+   "example": "He ran fast to catch up with his friends.（彼は友達に追いつくために速く走った）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "keep up with",
+   "ja": "〜に遅れずついていく",
+   "example": "It's hard to keep up with the latest technology.（最新の技術についていくのは難しい）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "find out",
+   "ja": "分かる、見つけ出す",
+   "example": "I found out that the museum is closed on Tuesdays.（博物館が火曜休館だと分かった）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "point out",
+   "ja": "指摘する",
+   "example": "The teacher pointed out several mistakes in my essay.（先生は私の作文のいくつかのミスを指摘した）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "come true",
+   "ja": "実現する、本当になる",
+   "example": "His dream of becoming a pilot came true.（パイロットになる彼の夢は実現した）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "get along with",
+   "ja": "〜と仲良くやる",
+   "example": "She gets along well with her classmates.（彼女はクラスメートと仲良くやっている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "get rid of",
+   "ja": "〜を取り除く、処分する",
+   "example": "We need to get rid of old furniture.（古い家具を処分する必要がある）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "get used to",
+   "ja": "〜に慣れる",
+   "example": "He soon got used to living alone.（彼はすぐに一人暮らしに慣れた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "make sure",
+   "ja": "確かめる、必ず〜する",
+   "example": "Make sure to lock the door when you leave.（出かけるときは必ず鍵をかけて）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "make sense",
+   "ja": "意味をなす、理にかなう",
+   "example": "His explanation didn't make sense to me.（彼の説明は私には理解できなかった）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "make use of",
+   "ja": "〜を活用する",
+   "example": "We should make use of this opportunity.（この機会を活用すべきだ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "take advantage of",
+   "ja": "〜を利用する、活用する",
+   "example": "Take advantage of the free Wi-Fi at the station.（駅の無料Wi-Fiを利用して）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take action",
+   "ja": "行動を起こす、対策を取る",
+   "example": "The government took action to reduce plastic waste.（政府はプラスチックごみ削減の対策を取った）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "have an effect on",
+   "ja": "〜に影響を与える",
+   "example": "Music can have a positive effect on your mood.（音楽は気分に良い影響を与えることがある）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "in addition",
+   "ja": "さらに、そのうえ",
+   "example": "In addition, the ticket includes a free guide book.（さらに、そのチケットには無料のガイドブックが含まれている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in fact",
+   "ja": "実は、実際は",
+   "example": "In fact, the castle was rebuilt after the war.（実は、その城は戦後に再建された）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "for example",
+   "ja": "例えば",
+   "example": "Some animals, for example pandas, eat only certain plants.（パンダなど一部の動物は、特定の植物しか食べない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "such as",
+   "ja": "〜のような、〜など",
+   "example": "Fruits such as apples and oranges are rich in vitamins.（リンゴやオレンジなどの果物はビタミンが豊富だ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "because of",
+   "ja": "〜のために（原因）",
+   "example": "The flight was canceled because of the storm.（嵐のために飛行機が欠航した）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "thanks to",
+   "ja": "〜のおかげで",
+   "example": "Thanks to the new system, waiting time was cut in half.（新しいシステムのおかげで、待ち時間は半分になった）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in order to",
+   "ja": "〜するために",
+   "example": "She got up early in order to catch the first train.（彼女は始発に乗るために早起きした）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "as well as",
+   "ja": "〜だけでなく…も",
+   "example": "The tour includes lunch as well as transportation.（そのツアーには交通費だけでなく昼食も含まれている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "a variety of",
+   "ja": "さまざまな、多種多様な",
+   "example": "The shop sells a variety of local products.（その店はさまざまな地元産品を売っている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "a number of",
+   "ja": "たくさんの、多数の",
+   "example": "A number of visitors complained about the long lines.（多くの訪問者が長い行列に不満を述べた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "plenty of",
+   "ja": "たくさんの、十分な",
+   "example": "There are plenty of seats on the early train.（早い電車には座席がたくさんある）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be full of",
+   "ja": "〜でいっぱいだ",
+   "example": "The park was full of families on Sunday.（日曜日、公園は家族連れでいっぱいだった）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be willing to",
+   "ja": "喜んで〜する、〜する気がある",
+   "example": "Many students are willing to help with the event.（多くの学生が喜んでイベントを手伝おうとしている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be likely to",
+   "ja": "〜しそうだ、〜する可能性が高い",
+   "example": "It is likely to rain this afternoon.（今日の午後は雨が降りそうだ）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be supposed to",
+   "ja": "〜することになっている、〜するはずだ",
+   "example": "The meeting is supposed to start at nine.（会議は9時に始まることになっている）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be expected to",
+   "ja": "〜すると予想される、期待される",
+   "example": "The number of tourists is expected to grow.（観光客の数は増えると予想されている）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be allowed to",
+   "ja": "〜することが許されている",
+   "example": "Visitors are not allowed to take photos here.（訪問者はここで写真を撮ることを許されていない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in recent years",
+   "ja": "近年は、ここ数年",
+   "example": "In recent years, more people have started working from home.（近年、自宅で働く人が増えた）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in general",
+   "ja": "一般的に",
+   "example": "In general, Japanese trains are very punctual.（一般的に、日本の電車はとても時間に正確だ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in particular",
+   "ja": "特に、とりわけ",
+   "example": "I love Japanese food, in particular sushi.（私は日本食、特に寿司が大好きだ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in total",
+   "ja": "合計で",
+   "example": "In total, over 500 people joined the event.（合計で500人以上がイベントに参加した）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in short",
+   "ja": "要するに、簡単に言うと",
+   "example": "In short, the plan was a great success.（要するに、その計画は大成功だった）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in other words",
+   "ja": "言い換えれば、つまり",
+   "example": "In other words, practice is the key to success.（言い換えれば、練習が成功の鍵だ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "at first",
+   "ja": "最初は、初めのうちは",
+   "example": "At first, I found the work difficult.（最初は、その仕事が難しいと感じた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "at last",
+   "ja": "ついに、やっと",
+   "example": "The long winter came to an end at last.（長い冬がついに終わった）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "at least",
+   "ja": "少なくとも",
+   "example": "You should sleep at least seven hours a day.（1日少なくとも7時間は寝るべきだ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "at the same time",
+   "ja": "同時に",
+   "example": "The hotel is quiet and, at the same time, close to the station.（そのホテルは静かで、同時に駅にも近い）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "on average",
+   "ja": "平均して",
+   "example": "On average, students spend two hours on homework.（平均して、生徒は宿題に2時間かけている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "on the other hand",
+   "ja": "一方で、他方では",
+   "example": "Trains are fast. On the other hand, they can be crowded.（電車は速い。一方で、混雑することもある）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "by the way",
+   "ja": "ところで、ちなみに",
+   "example": "By the way, the museum is free for students.（ところで、その博物館は学生は無料だ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "due to",
+   "ja": "〜が原因で、〜のために",
+   "example": "The delay was due to heavy snow.（遅れは大雪が原因だった）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "instead of",
+   "ja": "〜の代わりに、〜せずに",
+   "example": "Let's walk instead of taking a taxi.（タクシーに乗る代わりに歩こう）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in spite of",
+   "ja": "〜にもかかわらず",
+   "example": "In spite of the rain, many people joined the tour.（雨にもかかわらず、多くの人がツアーに参加した）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in front of",
+   "ja": "〜の前に",
+   "example": "There is a small park in front of the station.（駅の前に小さな公園がある）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in charge of",
+   "ja": "〜を担当して、〜の責任者で",
+   "example": "She is in charge of the school library.（彼女は学校の図書室を担当している）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in favor of",
+   "ja": "〜に賛成して、〜を支持して",
+   "example": "Most residents are in favor of the new plan.（住民の多くが新しい計画に賛成している）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in search of",
+   "ja": "〜を求めて、探して",
+   "example": "They traveled around Japan in search of good food.（彼らはおいしい食べ物を求めて日本中を旅した）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in need of",
+   "ja": "〜を必要として",
+   "example": "The old building is in need of repair.（その古い建物は修理が必要だ）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in terms of",
+   "ja": "〜の点では、〜に関して",
+   "example": "In terms of cost, trains are better than planes.（費用の点では、電車は飛行機より優れている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in the end",
+   "ja": "結局、最後に",
+   "example": "In the end, we decided to stay one more night.（結局、もう一泊することに決めた）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "in the long run",
+   "ja": "長い目で見れば、長期的には",
+   "example": "In the long run, saving energy saves money too.（長い目で見れば、省エネはお金の節約にもなる）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "more and more",
+   "ja": "ますます多くの、どんどん",
+   "example": "More and more people are using cashless payments.（キャッシュレス決済を使う人がますます増えている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "not only A but also B",
+   "ja": "AだけでなくBも",
+   "example": "The festival is popular not only with locals but also with tourists.（その祭りは地元の人だけでなく観光客にも人気だ）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "as soon as",
+   "ja": "〜するとすぐに",
+   "example": "Please call me as soon as you arrive.（着いたらすぐに電話して）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "as long as",
+   "ja": "〜する限り、〜しさえすれば",
+   "example": "You can stay here as long as you like.（好きなだけここにいていいよ）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "so that",
+   "ja": "〜するために、〜できるように",
+   "example": "I wrote down his address so that I wouldn't forget it.（忘れないように彼の住所を書き留めた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "even if",
+   "ja": "たとえ〜でも",
+   "example": "Even if it rains, the event will be held.（たとえ雨でも、イベントは開催される）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "even though",
+   "ja": "〜だけれども（事実）",
+   "example": "Even though she was tired, she kept working.（疲れていたけれど、彼女は働き続けた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "as if",
+   "ja": "まるで〜のように",
+   "example": "He talks as if he knew everything.（彼はまるで全てを知っているかのように話す）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "no longer",
+   "ja": "もはや〜ない",
+   "example": "This train no longer stops at that station.（この電車はもはやその駅には停まらない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "once in a while",
+   "ja": "ときどき、たまに",
+   "example": "I go to the movies once in a while.（私はときどき映画を見に行く）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "from time to time",
+   "ja": "ときどき、時々",
+   "example": "We still meet from time to time.（私たちは今でもときどき会っている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "one by one",
+   "ja": "1つずつ、1人ずつ",
+   "example": "The students entered the hall one by one.（生徒たちは1人ずつホールに入った）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "have trouble doing",
+   "ja": "〜するのに苦労する",
+   "example": "He had trouble finding the station.（彼は駅を見つけるのに苦労した）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "spend time doing",
+   "ja": "〜して時間を過ごす",
+   "example": "She spends her weekends reading books.（彼女は週末を読書して過ごす）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "one less thing to worry about",
+   "ja": "心配事が一つ減る",
+   "example": "With the tickets booked, that's one less thing to worry about.（チケットを予約したので、心配事が一つ減った）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "Would you mind if I ...?",
+   "ja": "〜してもいいですか（丁寧な許可）",
+   "example": "Would you mind if I opened the window?（窓を開けてもいいですか）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "I'm afraid ...",
+   "ja": "残念ながら〜、〜と思います（丁寧な前置き）",
+   "example": "I'm afraid the museum is closed today.（残念ながら、博物館は今日休館です）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "That sounds great.",
+   "ja": "それはいいね、楽しそうだね",
+   "example": "A picnic by the river? That sounds great.（川辺でピクニック？ それはいいね）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "I'd love to.",
+   "ja": "ぜひそうしたい",
+   "example": "Would you like to join us? — I'd love to.（一緒に来る？ ― ぜひ行きたい）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Let me see.",
+   "ja": "ええと、見せて／考えさせて",
+   "example": "Let me see... the train leaves at 10:15.（ええと…電車は10時15分発だ）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "Just a moment.",
+   "ja": "少々お待ちを",
+   "example": "Just a moment. I'll check the schedule.（少々お待ちを。スケジュールを確認します）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "Feel free to ...",
+   "ja": "遠慮なく〜してね",
+   "example": "Feel free to ask me any questions.（遠慮なく何でも聞いてね）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Help yourself.",
+   "ja": "ご自由にどうぞ（食べて・取って）",
+   "example": "Please help yourself to the snacks.（お菓子はご自由にどうぞ）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Why don't we ...?",
+   "ja": "〜しない？（提案）",
+   "example": "Why don't we take a break here?（ここで休憩しない？）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Why don't you ...?",
+   "ja": "〜したらどう？（提案）",
+   "example": "Why don't you try the local noodles?（地元の麺を食べてみたらどう？）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Shall we ...?",
+   "ja": "〜しましょうか",
+   "example": "Shall we start the tour now?（今からツアーを始めましょうか）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "May I ...?",
+   "ja": "〜してもいいですか（丁寧）",
+   "example": "May I take a photo here?（ここで写真を撮ってもいいですか）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Can I help you?",
+   "ja": "いらっしゃいませ、お手伝いしましょうか",
+   "example": "Can I help you? Are you looking for something?（いらっしゃいませ。何かお探しですか）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "It depends.",
+   "ja": "場合によるよ、それによるよ",
+   "example": "It depends on the weather tomorrow.（それは明日の天気によるよ）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "I see.",
+   "ja": "なるほど、分かった",
+   "example": "I see. So the shop opens at ten.（なるほど。店は10時に開くんだね）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "That makes sense.",
+   "ja": "なるほど、理にかなっている",
+   "example": "That makes sense. Let's leave earlier to avoid the crowds.（なるほど。混雑を避けるため早めに出よう）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "Are you sure?",
+   "ja": "本当に？ 確かなの？",
+   "example": "Are you sure this is the right train?（本当にこの電車で合っているの？）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "To be honest,",
+   "ja": "正直に言うと",
+   "example": "To be honest, I don't really like spicy food.（正直に言うと、辛い食べ物はあまり好きじゃない）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "In my opinion,",
+   "ja": "私の意見では",
+   "example": "In my opinion, spring is the best season to visit.（私の意見では、春が訪れるのに一番良い季節だ）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "Not at all.",
+   "ja": "全然（〜ない）、どういたしまして",
+   "example": "Do you mind if I sit here? — Not at all.（ここに座ってもいい？ ― 全然かまわないよ）",
+   "tag": "会話表現",
+   "uni": "oit"
+  },
+  {
+   "en": "Long time no see.",
+   "ja": "久しぶり",
+   "example": "Long time no see! How have you been?（久しぶり！ 元気にしていた？）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "Take care.",
+   "ja": "気をつけてね、元気でね",
+   "example": "See you next week. Take care.（来週会おう。元気でね）",
+   "tag": "会話表現",
+   "uni": "common"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "As was so often the case after the snow had stopped falling, everything could be seen very clearly.",
+   "seq": [
+    "often",
+    "the case",
+    "after",
+    "the snow",
+    "had",
+    "stopped"
+   ],
+   "before": "As was so ",
+   "after": " falling, everything could be seen very clearly.",
+   "hint": "as was so often the case（よくあることだが）という決まった言い回し。after the snow had stopped falling（雪が降りやんだ後）と続ける（30番＝the case、31番＝had）",
+   "source": "近大2011一般 前期A 1/29 英語 [A]（問30・31）",
+   "translation": "雪の降りやんだ後ではよくあることだが，あらゆるものが非常に澄みきって見えた。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "often",
+    "the case",
+    "after",
+    "the snow",
+    "had",
+    "stopped"
+   ]
+  },
+  {
+   "answer": "The letter I mailed two days ago ought to have reached my mother by this time.",
+   "seq": [
+    "ought",
+    "to",
+    "have",
+    "reached",
+    "my mother",
+    "by"
+   ],
+   "before": "The letter I mailed two days ago ",
+   "after": " this time.",
+   "hint": "ought to have ＋過去分詞（〜したはずだ）という形。reached my mother by this time（今頃は母のところに届いている）と続ける（32番＝ought、33番＝have）",
+   "source": "近大2011一般 前期A 1/29 英語 [B]（問32・33）",
+   "translation": "私が2日前に投函した手紙は，今頃母のところに届いているはずだ。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "ought",
+    "to",
+    "have",
+    "reached",
+    "my mother",
+    "by"
+   ]
+  },
+  {
+   "answer": "I cannot walk along this street without running into someone I know.",
+   "seq": [
+    "cannot",
+    "walk along",
+    "this street",
+    "without",
+    "running into",
+    "someone"
+   ],
+   "before": "I ",
+   "after": " I know.",
+   "hint": "cannot 〜 without doing（〜すれば必ず…してしまう）の形。walk along this street without running into someone と続ける（34番＝walk along、35番＝without）",
+   "source": "近大2011一般 前期A 1/29 英語 [C]（問34・35）",
+   "translation": "この通りを歩くと，必ず知り合いに出会ってしまう。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "cannot",
+    "walk along",
+    "this street",
+    "without",
+    "running into",
+    "someone"
+   ]
+  },
+  {
+   "answer": "After nine o'clock, those under 18 are not allowed to enter unless accompanied by their parents.",
+   "seq": [
+    "those",
+    "under 18",
+    "are not",
+    "allowed",
+    "to enter",
+    "unless"
+   ],
+   "before": "After nine o'clock, ",
+   "after": " accompanied by their parents.",
+   "hint": "those under 18（18歳以下の人）を主語にし、are not allowed to enter（入ることはできない）と続ける。最後は unless（〜でなければ）で締める（36番＝under 18、37番＝unless）",
+   "source": "近大2011一般 前期A 1/29 英語 [D]（問36・37）",
+   "translation": "9時以降，18歳以下の人は親同伴でなければ入ることはできない。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "those",
+    "under 18",
+    "are not",
+    "allowed",
+    "to enter",
+    "unless"
+   ]
+  }
+ ]
+}

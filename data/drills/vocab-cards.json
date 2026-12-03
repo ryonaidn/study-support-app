@@ -1,0 +1,844 @@
+{
+ "cards": [
+  {
+   "en": "accessible",
+   "ja": "近づきやすい、手に入りやすい",
+   "example": "This library is accessible by bus from the station.（この図書館は駅からバスで行きやすい）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "norm",
+   "ja": "規範、標準",
+   "example": "Working from home has become the norm in many companies.（在宅勤務は多くの会社で標準になった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "habitat",
+   "ja": "生息地",
+   "example": "This forest is a natural habitat for many birds.（この森は多くの鳥の自然の生息地だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "overlook",
+   "ja": "見落とす（見渡す、の意味もある）",
+   "example": "I overlooked an important mistake in the report.（私はレポートの大事なミスを見落とした）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "resign",
+   "ja": "辞職する",
+   "example": "He decided to resign from his job last month.（彼は先月、仕事を辞職することに決めた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "assorted",
+   "ja": "多種多様な、盛り合わせの",
+   "example": "She bought a box of assorted chocolates.（彼女は詰め合わせのチョコレートを1箱買った）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "objection",
+   "ja": "異議、反対",
+   "example": "No one raised an objection to the plan.（誰もその計画に異議を唱えなかった）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "typically",
+   "ja": "たいてい、通常は",
+   "example": "He typically gets up at six in the morning.（彼はたいてい朝6時に起きる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "summarize",
+   "ja": "要約する",
+   "example": "Can you summarize the story in one sentence?（その話を一文で要約できる？）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "emergence",
+   "ja": "出現、台頭",
+   "example": "The emergence of new technology changed our lives.（新しい技術の出現が私たちの生活を変えた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "conspiracy",
+   "ja": "陰謀",
+   "example": "Some people believed the accident was part of a conspiracy.（その事故は陰謀の一部だと信じる人もいた）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "independent",
+   "ja": "独立した",
+   "example": "She wants to be independent from her parents.（彼女は両親から独立したいと思っている）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "conflict",
+   "ja": "紛争、対立",
+   "example": "Many people were killed in the conflict.（その紛争で多くの人が殺された）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "inconvenience",
+   "ja": "迷惑、不便",
+   "example": "I'm sorry for the inconvenience I caused you.（ご迷惑をおかけしてすみません）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "catastrophic",
+   "ja": "壊滅的な",
+   "example": "The flood had a catastrophic effect on the town.（その洪水は町に壊滅的な影響を与えた）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "considerate",
+   "ja": "思いやりのある",
+   "example": "It was considerate of you to help the old woman.（お年寄りを助けるなんて、あなたは思いやりがあるね）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "inclination",
+   "ja": "〜したい気持ち、傾向",
+   "example": "I have no inclination to go out today.（今日は出かける気分ではない）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "eloquent",
+   "ja": "雄弁な",
+   "example": "She gave an eloquent speech at the ceremony.（彼女は式典で雄弁なスピーチをした）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "implication",
+   "ja": "含意、言外の意味",
+   "example": "The implication of his words was clear.（彼の言葉の含意は明らかだった）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "intake",
+   "ja": "摂取量",
+   "example": "You should reduce your salt intake.（塩分の摂取量を減らすべきだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "contradictory",
+   "ja": "矛盾した",
+   "example": "The two reports gave contradictory information.（2つの報告は矛盾した情報を伝えた）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "conversely",
+   "ja": "逆に",
+   "example": "Conversely, skipping meals can make you gain weight.（逆に、食事を抜くと太ることもある）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "antibiotic",
+   "ja": "抗生物質",
+   "example": "The doctor gave me an antibiotic for the infection.（医者は感染症のために抗生物質をくれた）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "bleach",
+   "ja": "漂白する、色を抜く",
+   "example": "The sun bleached her hair during the summer.（夏の間に太陽が彼女の髪の色を抜いた）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "cumbersome",
+   "ja": "かさばる、扱いにくい",
+   "example": "This old suitcase is too cumbersome to carry.（この古いスーツケースはかさばって持ち運べない）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "disclose",
+   "ja": "公表する、明らかにする",
+   "example": "The company did not disclose the details of the accident.（その会社は事故の詳細を公表しなかった）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "solidarity",
+   "ja": "連帯",
+   "example": "The workers showed solidarity with each other.（労働者たちは互いに連帯を示した）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "earner",
+   "ja": "所得を得ている人、稼ぎ手",
+   "example": "He is the main earner in his family.（彼は家族の主な稼ぎ手だ）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "sympathy",
+   "ja": "同情",
+   "example": "I felt sympathy for the victims of the disaster.（私は災害の被災者に同情した）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "concrete",
+   "ja": "確かな、具体的な",
+   "example": "We need concrete evidence, not just guesses.（推測ではなく、確かな証拠が必要だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "abruptly",
+   "ja": "突然に",
+   "example": "The car stopped abruptly in front of us.（車は私たちの前で突然止まった）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "applicant",
+   "ja": "応募者、志願者",
+   "example": "Every applicant must take an interview.（応募者は全員、面接を受けなければならない）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "dismiss",
+   "ja": "解雇する",
+   "example": "The company dismissed him for stealing money.（会社はお金を盗んだ彼を解雇した）",
+   "tag": "単語",
+   "uni": "kindai"
+  },
+  {
+   "en": "approach",
+   "ja": "取り組み方、接近",
+   "example": "We need a new approach to this problem.（この問題への新しい取り組み方が必要だ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "attract",
+   "ja": "引き寄せる",
+   "example": "Bright flowers attract bees.（明るい色の花はハチを引き寄せる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "admire",
+   "ja": "尊敬する、感心する",
+   "example": "I admire her honesty and courage.（私は彼女の正直さと勇気を尊敬している）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "remarkable",
+   "ja": "注目に値する、目覚ましい",
+   "example": "He made a remarkable recovery after the accident.（彼は事故の後、目覚ましい回復を見せた）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "resident",
+   "ja": "居住者",
+   "example": "A former resident left this furniture here.（前の住人がこの家具をここに残していった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "defeat",
+   "ja": "打ち負かす",
+   "example": "Our team defeated the champions yesterday.（私たちのチームは昨日、王者を打ち負かした）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "drawback",
+   "ja": "欠点、難点",
+   "example": "The plan has one big drawback: it costs too much.（その計画には大きな欠点が一つある。高すぎるのだ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "awesome",
+   "ja": "すばらしい",
+   "example": "The view from the top of the mountain was awesome.（山頂からの景色はすばらしかった）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "uneven",
+   "ja": "偏りのある、不均等な",
+   "example": "The distribution of doctors in this country is uneven.（この国では医師の分布に偏りがある）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "echo",
+   "ja": "繰り返す、同調する",
+   "example": "I'd like to echo what she said about safety.（安全性についての彼女の発言を繰り返したい）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "comprehensive",
+   "ja": "包括的な",
+   "example": "He has comprehensive knowledge of history.（彼は歴史について包括的な知識を持っている）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "whereas",
+   "ja": "〜である一方で",
+   "example": "I like reading at home, whereas my brother enjoys outdoor sports.（私は家で読書が好きな一方、弟は屋外スポーツを楽しむ）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "available",
+   "ja": "利用できる",
+   "example": "This app is available to all students.（このアプリは全生徒が利用できる）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "untouched",
+   "ja": "手つかずの",
+   "example": "This beach is still untouched by tourists.（この浜辺はまだ観光客の手が入っていない）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "inhospitable",
+   "ja": "住みにくい、厳しい",
+   "example": "Few people live in such an inhospitable land.（そんな住みにくい土地に住む人はほとんどいない）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "unravel",
+   "ja": "ほどける、（比喩で）崩れていく",
+   "example": "The old sweater began to unravel at the sleeve.（古いセーターは袖口からほどけ始めた）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "unthinkable",
+   "ja": "考えられない、とんでもない",
+   "example": "It is unthinkable to put salt in tea for them.（彼らにとって紅茶に塩を入れるなんて考えられない）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "dump",
+   "ja": "投げ捨てる、ドサッと落とす",
+   "example": "He dumped the old books into the box.（彼は古い本を箱の中へ投げ入れた）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "address",
+   "ja": "（人に）話しかける、対処する",
+   "example": "She addressed the audience in a clear voice.（彼女ははっきりした声で聴衆に話しかけた）",
+   "tag": "単語",
+   "uni": "oit"
+  },
+  {
+   "en": "found",
+   "ja": "〜だと分かる（founded＝設立する、と区別）",
+   "example": "The team found that the tool was almost perfectly accurate.（チームはその道具がほぼ完璧に正確だと分かった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "despite",
+   "ja": "〜にもかかわらず",
+   "example": "Despite the high taxes, people's habits did not change.（高い税金にもかかわらず、人々の習慣は変わらなかった）",
+   "tag": "単語",
+   "uni": "both"
+  },
+  {
+   "en": "take into account",
+   "ja": "〜を考慮する",
+   "example": "The teacher took everyone's busy schedule into account.（先生はみんなの忙しい予定を考慮した）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "long for",
+   "ja": "〜を恋しく思う、切望する",
+   "example": "The dog longed for its owner to come home.（犬は飼い主の帰りを恋しく思った）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "wrap up",
+   "ja": "終わらせる、まとめる",
+   "example": "Let's wrap up the meeting by five.（5時までに会議を終わらせよう）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "fail to do",
+   "ja": "〜しそこなう",
+   "example": "Many companies fail to succeed in developing new products.（多くの企業が新製品の開発に成功しそこなう）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "matter to",
+   "ja": "〜にとって重要である",
+   "example": "What matters to me is your health.（私にとって重要なのはあなたの健康だ）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "be worthy of",
+   "ja": "〜に値する",
+   "example": "Her brave action is worthy of praise.（彼女の勇敢な行動は称賛に値する）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "take it for granted that",
+   "ja": "〜を当然のことと思う",
+   "example": "I took it for granted that my friends would be there.（友人たちがいてくれるのを当然のことと思っていた）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "come across",
+   "ja": "偶然出会う、偶然見つける",
+   "example": "I came across an old friend in the park.（公園で偶然、旧友に出会った）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "manage to do",
+   "ja": "なんとか〜する、〜し遂げる",
+   "example": "He managed to find his wallet by retracing his steps.（彼は自分の足取りをたどって、なんとか財布を見つけた）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "a wide range of",
+   "ja": "幅広い〜",
+   "example": "The office receives a wide range of complaints.（その事務所には幅広い苦情が寄せられる）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "hardly any",
+   "ja": "ほとんど〜ない",
+   "example": "There was hardly any fuel left in the tank.（タンクには燃料がほとんど残っていなかった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "interfere with",
+   "ja": "〜を妨げる、邪魔する",
+   "example": "Too much hunger can interfere with this system.（空腹すぎるとこの仕組みを妨げることがある）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "get something done",
+   "ja": "〜してもらう",
+   "example": "She got her hair done at a new salon.（彼女は新しい美容院で髪をやってもらった）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "break the bank",
+   "ja": "大金がかかる",
+   "example": "This trip won't break the bank.（この旅行は大金がかかるほどではない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "catch it",
+   "ja": "叱られる",
+   "example": "You'll catch it if you eat Grandma's pie without asking.（おばあちゃんのパイを勝手に食べたら叱られるよ）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "cut and dried",
+   "ja": "決まりきった、分かりきった",
+   "example": "The recipe was simple and cut and dried.（そのレシピは単純で分かりきったものだった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "fall short of",
+   "ja": "〜に届かない、及ばない",
+   "example": "His score fell short of the winning line.（彼の点数は優勝ラインに届かなかった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "object to",
+   "ja": "〜に反対する",
+   "example": "She did not object to the proposal.（彼女はその提案に反対しなかった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "prevent someone from doing",
+   "ja": "人が〜するのを妨げる",
+   "example": "The security measures prevented me from entering the building.（セキュリティ対策のため、私はその建物に入れなかった）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "It will not be long before",
+   "ja": "間もなく〜するだろう",
+   "example": "It will not be long before the flowers start to bloom.（間もなく花が咲き始めるだろう）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "pick up",
+   "ja": "迎えに行く、取りに行く",
+   "example": "I'll pick you up at the station at six.（6時に駅へ迎えに行くよ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "be put out",
+   "ja": "気を悪くする、むっとする",
+   "example": "He was a little put out at not being invited.（彼は招待されなかったことに少し気を悪くした）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "to a fault",
+   "ja": "度を越して、〜すぎるほど",
+   "example": "My father is generous to a fault.（父は度を越して気前がよい）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "have it coming",
+   "ja": "自業自得である",
+   "example": "He ignored the traffic rules, so he had it coming.（彼は交通ルールを無視したのだから、自業自得だ）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "ring a bell",
+   "ja": "思い当たる、聞き覚えがある",
+   "example": "That name rings a bell, but I can't remember where I heard it.（その名前には聞き覚えがあるが、どこで聞いたか思い出せない）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "let down",
+   "ja": "失望させる",
+   "example": "He let his parents down by lying to them.（彼はうそをついて両親を失望させた）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "adhere to",
+   "ja": "（規則などに）従う",
+   "example": "All employees must adhere to the dress code.（従業員は全員、服装規定に従わなければならない）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "in due course",
+   "ja": "しかるべき時に、やがて",
+   "example": "You will receive the results in due course.（結果はしかるべき時に届きます）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "dispense with",
+   "ja": "〜なしで済ます、省く",
+   "example": "They decided to dispense with the speeches at the party.（彼らはパーティーでスピーチをなしにすることに決めた）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "turn out to be",
+   "ja": "結局〜であることが分かる",
+   "example": "The book turned out to be popular.（その本は結局、人気があることが分かった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "keep something secret from someone",
+   "ja": "〜を人に内緒にする",
+   "example": "We kept the party secret from the graduates.（私たちはパーティーを卒業生に内緒にした）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "All things considered",
+   "ja": "すべてを考え合わせると",
+   "example": "All things considered, the trip was a success.（すべてを考え合わせると、その旅行は成功だった）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "talk someone out of doing",
+   "ja": "人を説得して〜するのをやめさせる",
+   "example": "She talked her husband out of buying the house.（彼女は夫を説得して、その家を買うのをやめさせた）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be bound to do",
+   "ja": "きっと〜する、〜するはずだ",
+   "example": "He is bound to win the race.（彼はきっとそのレースに勝つはずだ）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "go out of one's way to do",
+   "ja": "わざわざ〜する",
+   "example": "She went out of her way to help the tourists.（彼女はわざわざ観光客を手伝った）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "save up",
+   "ja": "お金をためる",
+   "example": "I am saving up to buy a new bike.（新しい自転車を買うためにお金をためている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "cut down on",
+   "ja": "〜を削減する、切り詰める",
+   "example": "He is cutting down on daily expenses.（彼は日常の出費を切り詰めている）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "discourage someone from doing",
+   "ja": "人に〜するのをやめさせる",
+   "example": "I discouraged him from driving because he was tired.（彼が疲れていたので、運転するのをやめさせた）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "far outweigh",
+   "ja": "はるかに上回る",
+   "example": "The benefits of cycling far outweigh the risks.（自転車に乗る利益はリスクをはるかに上回る）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "be associated with",
+   "ja": "〜と結びつけられる",
+   "example": "Cycling is often associated with danger.（自転車は危険と結びつけられがちだ）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "be proud of",
+   "ja": "〜を誇りに思う",
+   "example": "She is proud of the app she made during her internship.（彼女はインターン中に作ったアプリを誇りに思っている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be famous for",
+   "ja": "〜で有名である",
+   "example": "This restaurant is famous for its Italian food.（このレストランはイタリア料理で有名だ）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be yet to do",
+   "ja": "まだ〜していない",
+   "example": "The new model is yet to be sold to the public.（その新モデルはまだ一般向けに販売されていない）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "deal with",
+   "ja": "〜に対処する",
+   "example": "We must deal with this health problem.（私たちはこの健康問題に対処しなければならない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "in one sitting",
+   "ja": "一気に、休まずに",
+   "example": "He finished the painting in one sitting.（彼はその絵を一気に仕上げた）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "take over",
+   "ja": "〜を引き継ぐ",
+   "example": "Robots may take over jobs that lack workers.（ロボットが人手不足の仕事を引き継ぐかもしれない）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "figure out",
+   "ja": "理解する、解き明かす",
+   "example": "Scientists tried to figure out the reason.（科学者たちはその理由を解き明かそうとした）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "when it comes to",
+   "ja": "〜のこととなると",
+   "example": "When it comes to tea, we are united.（紅茶のこととなると、私たちは一つだ）",
+   "tag": "熟語",
+   "uni": "both"
+  },
+  {
+   "en": "under inspection",
+   "ja": "検査中",
+   "example": "The robot arm is still under inspection.（そのロボットアームはまだ検査中だ）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be involved in",
+   "ja": "〜に関わる、参加している",
+   "example": "He was not involved in the research.（彼はその研究には関わっていなかった）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "be designed to do",
+   "ja": "〜するよう設計されている",
+   "example": "This system is designed to identify faces in pictures.（このシステムは写真の中の顔を識別するよう設計されている）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "draw a parallel",
+   "ja": "類似点を見出す、たとえる",
+   "example": "She drew a parallel between parkour and martial arts.（彼女はパルクールと武道の類似点を見出した）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "mind one's own business",
+   "ja": "他人のことに干渉しない",
+   "example": "You should mind your own business.（他人のことに干渉すべきではない）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "be all thumbs",
+   "ja": "不器用である",
+   "example": "I'm all thumbs when it comes to wrapping presents.（プレゼントを包むとなると、私は不器用だ）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "I wouldn't be surprised if",
+   "ja": "〜でも不思議はない、たぶん〜だ",
+   "example": "I wouldn't be surprised if that runner was him.（あのランナーが彼でも不思議はない）",
+   "tag": "熟語",
+   "uni": "kindai"
+  },
+  {
+   "en": "It was not until ... that",
+   "ja": "〜して初めて…した",
+   "example": "It was not until the end of summer that he told me his dream.（夏の終わりになって初めて、彼は私に夢を語った）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "appear to be",
+   "ja": "〜のように思われる",
+   "example": "There appears to be no difference between the two products.（2つの製品には違いがないように思われる）",
+   "tag": "熟語",
+   "uni": "oit"
+  },
+  {
+   "en": "cause someone inconvenience",
+   "ja": "人に迷惑をかける",
+   "example": "I hope I didn't cause you any inconvenience.（ご迷惑をおかけしなかったらよいのですが）",
+   "tag": "熟語",
+   "uni": "common"
+  },
+  {
+   "en": "Make yourself at home",
+   "ja": "くつろいでください",
+   "example": "Please come in and make yourself at home.（どうぞ入って、くつろいでください）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "How come?",
+   "ja": "なぜ？どうして？（口語）",
+   "example": "How come you don't get a discount?（なぜ割引が受けられないの？）",
+   "tag": "会話表現",
+   "uni": "common"
+  },
+  {
+   "en": "Me, neither",
+   "ja": "私も（〜ない）",
+   "example": "A: I don't like staying at strangers' houses. B: Me, neither.（A：見知らぬ人の家に泊まるのは好きじゃない。B：私も）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "That sounds like a plan",
+   "ja": "いいね、その計画でいこう",
+   "example": "A: Let's meet at the station at nine. B: That sounds like a plan.（A：9時に駅で会おう。B：いいね、その計画でいこう）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "I wish I could",
+   "ja": "〜できたらよかったのに",
+   "example": "I wish I could tell you it was just a rumor.（それがただの噂だと言えたらよかったのに）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "I was afraid of that",
+   "ja": "やっぱりそうか、そうだろうと思った",
+   "example": "A: The rumor was true. B: I was afraid of that.（A：その噂は本当だった。B：やっぱりそうか）",
+   "tag": "会話表現",
+   "uni": "kindai"
+  },
+  {
+   "en": "Please feel free to",
+   "ja": "遠慮なく〜してください",
+   "example": "Please feel free to ask me any questions.（ご質問があれば遠慮なくどうぞ）",
+   "tag": "会話表現",
+   "uni": "both"
+  },
+  {
+   "en": "No, absolutely not",
+   "ja": "絶対に違います、とんでもない",
+   "example": "A: Do we need any special equipment? B: No, absolutely not.（A：特別な道具は必要ですか？B：いいえ、絶対に必要ありません）",
+   "tag": "会話表現",
+   "uni": "oit"
+  }
+ ]
+}

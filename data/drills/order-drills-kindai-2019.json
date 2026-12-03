@@ -1,0 +1,300 @@
+{
+ "drills": [
+  {
+   "answer": "Clare's mother must always remind her daughter to take her keys with her.",
+   "hint": "remind 人 to do（人に〜するよう注意する）の形。must always の後ろに remind her daughter to take her keys と続ける（30番＝remind、31番＝to）",
+   "source": "近大2019一般 前期A 1/26 英語 [A]（問30・31）",
+   "translation": "クレアの母はいつも娘に鍵を忘れないよう注意しなければならない。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "her daughter",
+    "her keys",
+    "must always",
+    "remind",
+    "take",
+    "to"
+   ]
+  },
+  {
+   "answer": "We are sending you a copy of the book in acknowledgement of your contribution to its completion.",
+   "hint": "in acknowledgement of 〜（〜へのお礼として）という決まった言い方を使う。the book の後ろに in acknowledgement of your contribution と続ける（32番＝in、33番＝contribution）",
+   "source": "近大2019一般 前期A 1/26 英語 [B]（問32・33）",
+   "translation": "本の完成に貢献してくれたお礼として一冊お送りします。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "acknowledgement",
+    "contribution",
+    "in",
+    "of",
+    "the book",
+    "your"
+   ]
+  },
+  {
+   "answer": "The people Ben worked with thought he was a man to be relied upon.",
+   "hint": "Ben worked with（ベンと一緒に働いた）が people を修飾し、その後ろに thought he was a man と続ける（34番＝with、35番＝thought）",
+   "source": "近大2019一般 前期A 1/26 英語 [C]（問34・35）",
+   "translation": "ベンとともに仕事をした人々は彼が信頼に足る人物だと思った。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "a man",
+    "he",
+    "thought",
+    "was",
+    "with",
+    "worked"
+   ]
+  },
+  {
+   "answer": "There is space for another few passengers in the back of the boat.",
+   "hint": "space for 〜（〜のためのスペース）から始め、another few passengers（さらに数人の乗客）と続ける（36番＝another、37番＝few）",
+   "source": "近大2019一般 前期A 1/26 英語 [D]（問36・37）",
+   "translation": "ボートの後部座席にさらに何人かの乗客が座ることができる。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "another",
+    "few",
+    "for",
+    "in",
+    "passengers",
+    "space"
+   ]
+  },
+  {
+   "answer": "He advised her not to walk across the park by herself because people have been mugged there.",
+   "hint": "advise 人 not to do（人に〜しないよう助言する）の形。her not to walk across the park by herself と続ける（30番＝not to、31番＝by）",
+   "source": "近大2019一般 前期A 1/27 英語 [A]（問30・31）",
+   "translation": "強盗事件が起こっているので彼は彼女に公園を一人で横切らないように助言した。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "across",
+    "by",
+    "her",
+    "not to",
+    "the park",
+    "walk"
+   ]
+  },
+  {
+   "answer": "Alcohol is carried through the bloodstream and delivered to nearly every cell in the human body.",
+   "hint": "carried と delivered を and で並べ、delivered to 〜（〜へ運ばれる）につなぐ（32番＝delivered、33番＝nearly every）",
+   "source": "近大2019一般 前期A 1/27 英語 [B]（問32・33）",
+   "translation": "アルコールは血液を通して、体のほとんどすべての細胞に運ばれる。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "and",
+    "cell",
+    "delivered",
+    "in",
+    "nearly every",
+    "to"
+   ]
+  },
+  {
+   "answer": "His parents were eager for him to outgrow his childish behavior.",
+   "hint": "be eager for 人 to do（人に〜してほしくてたまらない）の形。for him to outgrow his childish behavior と続ける（34番＝him、35番＝outgrow）",
+   "source": "近大2019一般 前期A 1/27 英語 [C]（問34・35）",
+   "translation": "両親は彼が幼稚なふるまいから脱却してくれるのを切望している。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "eager",
+    "for",
+    "him",
+    "his",
+    "outgrow",
+    "to"
+   ]
+  },
+  {
+   "answer": "Students were urged to do their utmost to make the event a great success.",
+   "hint": "were urged to do（〜するよう求められた）の受け身から始め、do their utmost（全力を尽くす）につなぐ（36番＝were、37番＝utmost）",
+   "source": "近大2019一般 前期A 1/27 英語 [D]（問36・37）",
+   "translation": "学生達はイベントを成功させるため全力を尽くすように求められた。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "their",
+    "to do",
+    "to make",
+    "urged",
+    "utmost",
+    "were"
+   ]
+  },
+  {
+   "answer": "Although we have numerous new words entering into the English language, some words we used before are no longer used today.",
+   "hint": "we used before（私たちが以前使っていた）が words を修飾し、are no longer used today（今はもう使われていない）と続ける（30番＝used before、31番＝no）",
+   "source": "近大2019一般 前期B 2/13 英語 [A]（問30・31）",
+   "translation": "いろいろな新しい単語が英語に入ってくるが、以前私たちが使っていたいくつかの単語は現在もう使われていない。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "are",
+    "longer",
+    "no",
+    "used before",
+    "used today",
+    "we"
+   ]
+  },
+  {
+   "answer": "You need not have come to the station so early because the trains leave every 15 minutes.",
+   "hint": "need not have done（〜する必要はなかったのに）という形。need not have come to the station と続ける（32番＝not、33番＝come）",
+   "source": "近大2019一般 前期B 2/13 英語 [B]（問32・33）",
+   "translation": "列車は15分おきに出ているので、君は駅までそんなに早く来る必要はなかったのに。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "come",
+    "have",
+    "need",
+    "not",
+    "the station",
+    "to"
+   ]
+  },
+  {
+   "answer": "During my visit to a rural town in Russia, I experienced new customs, many of which I found extremely interesting.",
+   "hint": "many of which 〜（その多くは…）という関係代名詞の形。of which の後ろは I found extremely interesting と続ける（34番＝which、35番＝extremely）",
+   "source": "近大2019一般 前期B 2/13 英語 [C]（問34・35）",
+   "translation": "ロシアの田舎の町に行った時、新しい習慣を経験し、その多くを実に興味深く思った。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "extremely",
+    "found",
+    "I",
+    "interesting",
+    "of",
+    "which"
+   ]
+  },
+  {
+   "answer": "It remains to be proven whether life exists on other planets.",
+   "hint": "It remains to be proven 〜（〜はまだ証明されないままだ）という形。whether life exists（生物が存在するかどうか）につなぐ（36番＝to、37番＝proven）",
+   "source": "近大2019一般 前期B 2/13 英語 [D]（問36・37）",
+   "translation": "他の惑星に生物が存在するかどうかは、今はまだ証明されないままである。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "be",
+    "life",
+    "proven",
+    "remains",
+    "to",
+    "whether"
+   ]
+  },
+  {
+   "answer": "Abraham Lincoln was as clever a person as America has ever seen and changed the course of American history.",
+   "before": "Abraham Lincoln was as",
+   "seq": [
+    "clever",
+    "a",
+    "person",
+    "as",
+    "America",
+    "has ever seen"
+   ],
+   "after": " and changed the course of American history.",
+   "hint": "as clever a person as 〜（〜ほど賢い人）という同等比較の形。as 〜 as の間には clever a person が入る（30番＝a、31番＝as）",
+   "source": "近大2019一般 前期B 2/14 英語 [A]（問30・31）",
+   "translation": "エイブラハム・リンカーンはアメリカ史上まれに見る賢人であり、アメリカの歴史の流れを変えました。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "a",
+    "America",
+    "as",
+    "clever",
+    "has ever seen",
+    "person"
+   ]
+  },
+  {
+   "answer": "The famous person who he thought was dead is in fact alive.",
+   "before": "The famous",
+   "seq": [
+    "person",
+    "who",
+    "he thought",
+    "was",
+    "dead",
+    "is"
+   ],
+   "after": " in fact alive.",
+   "hint": "person who he thought was dead（彼が死んだと思っていた人）の形。関係詞節の中に he thought が入り込む（32番＝was、33番＝is）",
+   "source": "近大2019一般 前期B 2/14 英語 [B]（問32・33）",
+   "translation": "彼が亡くなったと思っていた有名人は、実は生きています。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "dead",
+    "he thought",
+    "is",
+    "person",
+    "was",
+    "who"
+   ]
+  },
+  {
+   "answer": "I will give you an idea of what typical schools are like in the United Kingdom.",
+   "before": "I will give you an idea of",
+   "seq": [
+    "what",
+    "typical schools",
+    "are",
+    "like",
+    "in",
+    "the"
+   ],
+   "after": " United Kingdom.",
+   "hint": "what 〜 are like（〜はどのようなものか）の形。in the United Kingdom と場所が続く（34番＝typical schools、35番＝like）",
+   "source": "近大2019一般 前期B 2/14 英語 [C]（問34・35）",
+   "translation": "イギリスの典型的な学校とはどういうものかを教えましょう。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "are",
+    "in",
+    "like",
+    "the",
+    "typical schools",
+    "what"
+   ]
+  },
+  {
+   "answer": "Better medicine is being developed to help us stay healthy.",
+   "before": "Better medicine is",
+   "seq": [
+    "being",
+    "developed",
+    "to",
+    "help",
+    "us",
+    "stay healthy"
+   ],
+   "after": ".",
+   "hint": "is being developed（開発されつつある）という受け身の進行形から、to help us stay healthy と続ける（36番＝being、37番＝us）",
+   "source": "近大2019一般 前期B 2/14 英語 [D]（問36・37）",
+   "translation": "より良い医薬品が開発されており、私たちが健康でいられるのに役立っています。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "being",
+    "developed",
+    "help",
+    "stay healthy",
+    "to",
+    "us"
+   ]
+  }
+ ]
+}

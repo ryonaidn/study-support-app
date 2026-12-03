@@ -1,0 +1,564 @@
+{
+  "drills": [
+    {
+      "source": "近大2026公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "companies",
+        "fail",
+        "in",
+        "in which",
+        "succeed",
+        "to"
+      ],
+      "answer": "We have seen many cases in which companies fail to succeed in developing their new products.",
+      "unused": null,
+      "hint": "cases の後ろは in which（前置詞＋関係代名詞）で続ける",
+      "translation": "私たちは、会社が新製品の開発に成功するのを逃している多くの事例を見てきた。"
+    },
+    {
+      "source": "近大2026公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "any",
+        "could",
+        "in the sky",
+        "nor",
+        "the ground",
+        "up"
+      ],
+      "answer": "Neither on the ground nor up in the sky could any birds be seen.",
+      "unused": null,
+      "hint": "Neither A nor B のペアと、could＋主語の倒置に注目する",
+      "translation": "地面にも空にも、鳥は一羽も見られなかった。"
+    },
+    {
+      "source": "近大2026公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "contact",
+        "don't",
+        "get",
+        "to",
+        "you",
+        "your accountant"
+      ],
+      "answer": "How come you don't get your accountant to contact the tax office?",
+      "unused": null,
+      "hint": "How come の後は平叙文の語順（主語＋動詞）になる",
+      "translation": "あなたはなぜ、会計士に税務署へ連絡をさせないのですか。"
+    },
+    {
+      "source": "近大2026公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "about",
+        "matters",
+        "that",
+        "them",
+        "to",
+        "what"
+      ],
+      "answer": "People are usually concerned about what matters to them that affects their health and finance.",
+      "unused": null,
+      "hint": "concerned about の後に名詞節を導く what を置く",
+      "translation": "人はたいてい、自分に関係があり、健康や経済状況に影響することを気にする。"
+    },
+    {
+      "source": "近大2026公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "it",
+        "of",
+        "that",
+        "the end",
+        "until",
+        "was not"
+      ],
+      "answer": "It was not until the end of that summer that he told me of the life he had dreamed for himself since he was a boy.",
+      "unused": null,
+      "hint": "It was not until 〜 that …（〜して初めて…）の強調構文を作る",
+      "translation": "その夏の終わりになって初めて、彼は少年の時から夢見た人生について僕に話してくれた。"
+    },
+    {
+      "source": "近大2026公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "appears",
+        "be",
+        "no",
+        "significant",
+        "there",
+        "to"
+      ],
+      "answer": "There appears to be no significant difference in quality between the two products.",
+      "unused": null,
+      "hint": "There appears to be 〜（〜があるようだ）の形から組み立てる",
+      "translation": "二つの製品の間には、品質に大きな差はないようだ。"
+    },
+    {
+      "source": "近大2026公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "borrow",
+        "brother",
+        "insisted",
+        "my",
+        "not",
+        "that"
+      ],
+      "answer": "My father insisted that my brother not borrow large amounts of money at such a young age.",
+      "unused": null,
+      "hint": "insisted that の後は「主語＋not＋動詞の原形」になる",
+      "translation": "父は兄に、そのような若い時に多額の借金をするなと強く言った。"
+    },
+    {
+      "source": "近大2026公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "as",
+        "cause",
+        "inconvenience",
+        "little",
+        "to",
+        "you"
+      ],
+      "answer": "Knowing that your time is valuable, I hope to cause you as little inconvenience as possible.",
+      "unused": null,
+      "hint": "as 〜 as possible の間に little inconvenience をはさむ",
+      "translation": "あなたの時間は貴重であることを承知の上で、できるだけご迷惑をおかけしないようにしたいと思います。"
+    },
+    {
+      "source": "近大2025公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "a man",
+        "around",
+        "guests",
+        "observed",
+        "the house",
+        "wandering"
+      ],
+      "answer": "During the party, guests observed a man wandering around the house, admiring the intricate wood carvings.",
+      "unused": null,
+      "hint": "まず主語＋動詞（guests observed）の骨格を確定させる",
+      "translation": "パーティーの間、客たちは精巧な木彫りに見惚れながら家の中をうろうろしている男がいるのに気づいた。"
+    },
+    {
+      "source": "近大2025公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "for",
+        "granted",
+        "it",
+        "our friends",
+        "take",
+        "that"
+      ],
+      "answer": "We often take it for granted that our friends will be there to support us in times of need.",
+      "unused": null,
+      "hint": "take it for granted that 〜（〜を当然のことと思う）を塊で作る",
+      "translation": "私たちはしばしば、困ったときには友人たちが助けてくれることを当然のことと考えている。"
+    },
+    {
+      "source": "近大2025公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "be",
+        "before",
+        "it",
+        "long",
+        "not",
+        "will"
+      ],
+      "answer": "It will not be long before the flowers in the garden start to bloom.",
+      "unused": null,
+      "hint": "It will not be long before 〜（まもなく〜する）の定型表現",
+      "translation": "庭の花が咲き始めるまで、そう長くはかからないでしょう。"
+    },
+    {
+      "source": "近大2025公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "entering",
+        "from",
+        "me",
+        "measures",
+        "prevented",
+        "the building"
+      ],
+      "answer": "The strict security measures prevented me from entering the building without proper identification.",
+      "unused": null,
+      "hint": "prevent 人 from 〜ing（人が〜するのを防ぐ）の形を作る",
+      "translation": "厳重なセキュリティ対策により、適切な身分証明書なしではその建物に入ることはできなかった。"
+    },
+    {
+      "source": "近大2025公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "be",
+        "did not",
+        "I",
+        "must",
+        "that",
+        "why"
+      ],
+      "answer": "I was watching a TV show when you called, and that must be why I did not hear the phone ring.",
+      "unused": null,
+      "hint": "that must be why 〜（きっと〜だからだ）で理由をつなぐ",
+      "translation": "あなたが電話をしたとき私はテレビ番組を見ていて、そのために着信音に気が付かなかったに違いない。"
+    },
+    {
+      "source": "近大2025公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "escape",
+        "it",
+        "more",
+        "seems",
+        "the",
+        "to"
+      ],
+      "answer": "The more we chase happiness, the more it seems to escape us.",
+      "unused": null,
+      "hint": "the 比較級 〜, the 比較級 … の構文を前半とそろえる",
+      "translation": "幸せは追いかけるほど遠ざかるようだ。"
+    },
+    {
+      "source": "近大2025公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "and",
+        "been",
+        "has",
+        "heard",
+        "never",
+        "of since"
+      ],
+      "answer": "He left his hometown three years ago, and has never been heard of since.",
+      "unused": null,
+      "hint": "has never been heard of（それ以来消息がない）の受動態を作る",
+      "translation": "彼は故郷を3年前に出たきりで、その後何の消息もありません。"
+    },
+    {
+      "source": "近大2025公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "considering",
+        "its impact",
+        "on",
+        "particularly",
+        "so",
+        "when"
+      ],
+      "answer": "Social media algorithms providing people with extreme content is worrying in general, but particularly so when considering its impact on young people.",
+      "unused": null,
+      "hint": "but particularly so（しかし特にそうだ）で前文の内容を受ける",
+      "translation": "一般的に、過激なコンテンツを見せるソーシャルメディアのアルゴリズムは懸念すべきことだが、若者への影響という観点から言えば、特にそうだ。"
+    },
+    {
+      "source": "近大2024公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "how",
+        "it",
+        "lasted",
+        "long",
+        "matter",
+        "no"
+      ],
+      "answer": "No matter how long it lasted, the people kept listening to her presentation.",
+      "unused": null,
+      "hint": "no matter how の後は「形容詞＋主語＋動詞」の順になる",
+      "translation": "どんなに時間がかかっても、人々は彼女のスピーチに耳を傾け続けた。"
+    },
+    {
+      "source": "近大2024公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "be",
+        "once",
+        "out",
+        "popular",
+        "to",
+        "turned"
+      ],
+      "answer": "The book turned out to be popular once published.",
+      "unused": null,
+      "hint": "turn out to be 〜（〜であることが分かる・〜になる）を作る",
+      "translation": "出版されると、すぐにその本は人気になった。"
+    },
+    {
+      "source": "近大2024公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "from",
+        "in",
+        "keep",
+        "secret",
+        "the graduates",
+        "the party"
+      ],
+      "answer": "We plan to keep the party secret from the graduates in order to surprise them.",
+      "unused": null,
+      "hint": "keep A secret from B（BにAを秘密にする）の形を作る",
+      "translation": "卒業生を驚かせるために、パーティーは彼らに内緒で行う予定だ。"
+    },
+    {
+      "source": "近大2024公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "her",
+        "it",
+        "realize",
+        "takes",
+        "to",
+        "whatever"
+      ],
+      "answer": "Whatever it takes to realize her dream, Judy is determined to do it.",
+      "unused": null,
+      "hint": "Whatever it takes（どんなことが必要だとしても）を文頭に置く",
+      "translation": "夢を実現するために、どんなことが必要だとしても、ジュディはそれをする覚悟でいる。"
+    },
+    {
+      "source": "近大2024公募 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "by",
+        "cutting down on",
+        "daily expenses",
+        "saving",
+        "so",
+        "up"
+      ],
+      "answer": "I am saving up by cutting down on daily expenses so I can buy an expensive, high-performance computer.",
+      "unused": null,
+      "hint": "save up（お金をためる）に by 〜ing（〜することで）をつなぐ",
+      "translation": "高額で高性能なパソコンを買えるように、日常経費を削減することでお金をためている。"
+    },
+    {
+      "source": "近大2024公募 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "a way of",
+        "has recently",
+        "increased",
+        "popularity",
+        "whose",
+        "working"
+      ],
+      "answer": "Remote working is a way of working whose popularity has recently increased all over the world.",
+      "unused": null,
+      "hint": "whose popularity（その人気が）で関係代名詞の塊を作る",
+      "translation": "リモートワークは最近世界中で人気が高まっている働き方である。"
+    },
+    {
+      "source": "近大2024公募 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "how",
+        "it",
+        "matters",
+        "say",
+        "that",
+        "you"
+      ],
+      "answer": "When apologizing, it is not necessarily what you say but how you say it that matters.",
+      "unused": null,
+      "hint": "not what 〜 but how 〜（何を言うかではなく、どのように言うか）",
+      "translation": "謝罪するとき、大切なのは必ずしも何を言うかではなく、どのように言うかだ。"
+    },
+    {
+      "source": "近大2024公募 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "as",
+        "driving",
+        "from",
+        "he was obviously",
+        "to safely",
+        "too tired"
+      ],
+      "answer": "I discouraged Jim from driving as he was obviously too tired to safely make the journey.",
+      "unused": null,
+      "hint": "discourage 人 from 〜ing（人に〜するのを思いとどまらせる）の形",
+      "translation": "ジムは明らかに疲れすぎていて安全に旅を続けられそうになかったので、私は彼に運転をやめた方がいいと勧めた。"
+    },
+    {
+      "source": "大工大2026公募 英語 問13",
+      "type": "並べ替え",
+      "words": [
+        "clinics",
+        "doctors",
+        "own",
+        "who",
+        "their",
+        "run"
+      ],
+      "answer": "doctors who run their own clinics",
+      "unused": null,
+      "hint": "名詞＋関係代名詞 who＋動詞の塊を先に作る",
+      "translation": "自分の診療所を経営している医師たち"
+    },
+    {
+      "source": "大工大2026公募 英語 問14",
+      "type": "並べ替え",
+      "words": [
+        "their",
+        "choose",
+        "clinical",
+        "to",
+        "free",
+        "are"
+      ],
+      "answer": "Doctors are free to choose their clinical departments and workplaces.",
+      "unused": null,
+      "hint": "be free to do（自由に〜できる）の塊を見つける",
+      "translation": "医師は診療科や職場を自由に選ぶことができる。"
+    },
+    {
+      "source": "大工大2026公募 英語 問29",
+      "type": "並べ替え",
+      "words": [
+        "hard",
+        "he",
+        "how",
+        "matter",
+        "no",
+        "tried"
+      ],
+      "answer": "No matter how hard he tried",
+      "unused": null,
+      "hint": "no matter how の後は「形容詞＋主語＋動詞」の順になる",
+      "translation": "どんなに一生懸命やってみても"
+    },
+    {
+      "source": "大工大2025公募 英語 問11",
+      "type": "並べ替え",
+      "words": [
+        "can",
+        "do",
+        "make",
+        "it",
+        "a human's work",
+        "a robot"
+      ],
+      "answer": "if it can make a robot do a human's work",
+      "unused": null,
+      "hint": "make＋目的語＋動詞の原形（〜に…させる）の形を探す",
+      "translation": "ロボットに人間の仕事をさせることができるなら"
+    },
+    {
+      "source": "大工大2025公募 英語 問19",
+      "type": "並べ替え",
+      "words": [
+        "to increase",
+        "what",
+        "to try",
+        "no",
+        "they do",
+        "matter"
+      ],
+      "answer": "no matter what they do to try to increase it",
+      "unused": null,
+      "hint": "no matter what の後は「主語＋動詞」を続ける",
+      "translation": "（体重を）増やそうと何をしても"
+    },
+    {
+      "source": "大工大2025公募 英語 問20",
+      "type": "並べ替え",
+      "words": [
+        "alive",
+        "have",
+        "to stay",
+        "using",
+        "they",
+        "everything"
+      ],
+      "answer": "using everything they have to stay alive",
+      "unused": null,
+      "hint": "everything they have（持っているものすべて）の塊を作る",
+      "translation": "生き延びるために、持てるものすべてを使っている"
+    },
+    {
+      "source": "大工大2024公募 英語 問3",
+      "type": "並べ替え",
+      "words": [
+        "motionless",
+        "to",
+        "trained",
+        "were",
+        "down",
+        "lie"
+      ],
+      "answer": "Kun-kun and others were trained to lie down motionless in a brain scanner for several minutes.",
+      "unused": null,
+      "hint": "be trained to do（〜するよう訓練される）を骨格にする",
+      "translation": "クンクンと他の犬たちは、脳スキャナーの中で数分間じっと横たわるよう訓練された。"
+    },
+    {
+      "source": "大工大2024公募 英語 問4",
+      "type": "並べ替え",
+      "words": [
+        "their brain",
+        "allowing",
+        "how",
+        "compare",
+        "researchers",
+        "to"
+      ],
+      "answer": "allowing researchers to compare how their brain reacted",
+      "unused": null,
+      "hint": "allow＋目的語＋to do（〜が…できるようにする）の形を作る",
+      "translation": "研究者が、（犬の）脳がどう反応したかを比較できるようにした"
+    },
+    {
+      "source": "大工大2024公募 英語 問5",
+      "type": "並べ替え",
+      "words": [
+        "the two languages",
+        "their brain",
+        "between",
+        "the",
+        "distinguished",
+        "better"
+      ],
+      "answer": "The older the dogs were, the better their brain distinguished between the two languages.",
+      "unused": null,
+      "hint": "the 比較級 〜, the 比較級 … の構文を前半とそろえる",
+      "translation": "犬は年を取るほど、脳が2つの言語をよりよく区別した。"
+    },
+    {
+      "source": "大工大2024公募 英語 問21",
+      "type": "並べ替え",
+      "words": [
+        "designed",
+        "identify",
+        "the",
+        "to",
+        "face",
+        "is"
+      ],
+      "answer": "SealNet is designed to identify the face in a picture.",
+      "unused": null,
+      "hint": "be designed to do（〜するよう設計されている）の定型表現",
+      "translation": "SealNetは写真の中の顔を識別するよう設計されている。"
+    },
+    {
+      "source": "大工大2024公募 英語 問29",
+      "type": "不要語",
+      "words": [
+        "we visitors",
+        "without",
+        "walked",
+        "from",
+        "difficulty",
+        "which"
+      ],
+      "answer": "a clear path on which we visitors walked without difficulty to the glacier wall",
+      "unused": "from",
+      "hint": "前置詞＋関係代名詞（on which）の塊を先に固める。最後に残った語が不要語",
+      "translation": "私たち訪問者が難なく歩いた、氷河の壁へと続くはっきりした道"
+    }
+  ]
+}

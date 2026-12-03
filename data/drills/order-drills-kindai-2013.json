@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "At no time have I been more nervous in my life than I am at this time.",
+   "before": "At ",
+   "seq": [
+    "no",
+    "time",
+    "have",
+    "I",
+    "been",
+    "more nervous"
+   ],
+   "after": " in my life than I am at this time.",
+   "hint": "At no time 〜 と否定の言葉が前に出ると倒置になり、have I been と続ける。more nervous 〜 than で「今回ほど緊張したことはない」（30番＝no、31番＝I）",
+   "source": "近大2013一般 前期A 1/28 英語 [A]（問30・31）",
+   "translation": "今回ほど緊張したことはこれまでになかった。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "no",
+    "time",
+    "have",
+    "I",
+    "been",
+    "more nervous"
+   ]
+  },
+  {
+   "answer": "The results of this research will be published in such a way that no examinee is identified.",
+   "before": "The results of this research will be published ",
+   "seq": [
+    "in such",
+    "a",
+    "way",
+    "that",
+    "no",
+    "examinee"
+   ],
+   "after": " is identified.",
+   "hint": "in such a way that 〜（〜するような方法で）という形。no examinee is identified（被験者が特定されない）と続ける（32番＝way、33番＝no）",
+   "source": "近大2013一般 前期A 1/28 英語 [B]（問32・33）",
+   "translation": "この調査の結果は被験者が特定されないようにして公表されます。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "in such",
+    "a",
+    "way",
+    "that",
+    "no",
+    "examinee"
+   ]
+  },
+  {
+   "answer": "Don't forget to make sure she can get this book by this Friday.",
+   "before": "Don't ",
+   "seq": [
+    "forget",
+    "to",
+    "make",
+    "sure",
+    "she can",
+    "get"
+   ],
+   "after": " this book by this Friday.",
+   "hint": "Don't forget to do（〜するのを忘れるな）から始め、make sure she can get 〜（必ず彼女が受け取れるようにする）と続ける（34番＝make、35番＝she can）",
+   "source": "近大2013一般 前期A 1/28 英語 [C]（問34・35）",
+   "translation": "今週の金曜日までに必ず彼女にこの本を渡してください。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "forget",
+    "to",
+    "make",
+    "sure",
+    "she can",
+    "get"
+   ]
+  },
+  {
+   "answer": "She pretended not to know that he was a famous singer.",
+   "before": "She ",
+   "seq": [
+    "pretended",
+    "not to",
+    "know",
+    "that",
+    "he",
+    "was"
+   ],
+   "after": " a famous singer.",
+   "hint": "pretend not to do（〜しないふりをする）の形。know that 〜（〜ということを知る）と続ける（36番＝not to、37番＝that）",
+   "source": "近大2013一般 前期A 1/28 英語 [D]（問36・37）",
+   "translation": "彼女は彼女が有名な歌手であることを知らないふりをした。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "pretended",
+    "not to",
+    "know",
+    "that",
+    "he",
+    "was"
+   ]
+  }
+ ]
+}

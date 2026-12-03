@@ -1,0 +1,116 @@
+{
+  "drills": [
+    {
+      "source": "近大2024一般 前期A 1/27 英語 [A]（問30・31）",
+      "type": "並べ替え",
+      "words": [
+        "busier",
+        "David",
+        "day",
+        "is",
+        "no",
+        "other"
+      ],
+      "answer": "On no other day is David busier than Monday.",
+      "unused": null,
+      "hint": "文頭の On の後ろは no other day と続け、その後ろは is David busier と倒置になる（no other 〜 で始まる文の倒置）",
+      "translation": "デービッドは月曜日が一番忙しい。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "decide",
+        "it",
+        "leave",
+        "Mary",
+        "to",
+        "up to"
+      ],
+      "answer": "I'll leave it up to Mary to decide since I trust her.",
+      "unused": null,
+      "hint": "leave it up to 人 to do（人に〜するのを委ねる）の形にする。I'll の後ろは leave から始める",
+      "translation": "私はメアリーを信頼しているので，彼女に決断を委ねます。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "all",
+        "being",
+        "equal",
+        "except",
+        "for",
+        "things"
+      ],
+      "answer": "All things being equal, except for the cost, I prefer a private to a shared room.",
+      "unused": null,
+      "hint": "all things being equal（すべての条件が同じなら）という決まった言い方で始め、後ろは except for（〜を除いて）につなぐ",
+      "translation": "予算以外の条件がすべて同じなら，相部屋よりも個室のほうが好きだ。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/27 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "about",
+        "at",
+        "remark",
+        "with",
+        "you",
+        "your"
+      ],
+      "answer": "Olivia was angry with you about your remark at the party.",
+      "unused": null,
+      "hint": "angry with 人（人に怒る）→ about 事（〜のことで）→ at the party（パーティーで）の順に並べる",
+      "translation": "オリビアは君がパーティーで言ったことに怒っていた。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 [B]（問32・33）",
+      "type": "並べ替え",
+      "words": [
+        "an elaborate",
+        "being",
+        "besides",
+        "handcrafted",
+        "to",
+        "work"
+      ],
+      "answer": "Besides being an elaborate work handcrafted to the smallest detail, the doll is valuable in terms of historical importance.",
+      "unused": null,
+      "hint": "besides being 〜（〜であることに加えて）で始め、an elaborate work（精巧な作品）を handcrafted to ...（〜まで手作りされた）につなぐ",
+      "translation": "細部まで手作りされた精巧な作品であることに加えて、この人形は歴史的価値という点でも貴重だ。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 [C]（問34・35）",
+      "type": "並べ替え",
+      "words": [
+        "come",
+        "decided",
+        "how",
+        "join",
+        "to",
+        "you"
+      ],
+      "answer": "How come you decided to join the party, even though you did not want to?",
+      "unused": null,
+      "hint": "How come の後ろは平叙文の語順（主語＋動詞）になる。how の後ろに come が来て How come となり、you decided to join と続ける",
+      "translation": "嫌がっていたのに、パーティーに参加することにしたのはどういうわけですか。"
+    },
+    {
+      "source": "近大2024一般 前期A 1/28 英語 [D]（問36・37）",
+      "type": "並べ替え",
+      "words": [
+        "Diego",
+        "found",
+        "jogging in",
+        "the park",
+        "to",
+        "was"
+      ],
+      "answer": "Every night, Diego was found jogging in the park to get healthier.",
+      "unused": null,
+      "hint": "文頭の Every night, の後ろは Diego was found jogging in the park（公園でジョギングしているのが見られた）の形にし、最後は to get healthier（より元気になるために）",
+      "translation": "毎晩、ディエゴはより元気でいるために公園でジョギングをしていた。"
+    }
+  ]
+}

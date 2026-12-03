@@ -1,0 +1,172 @@
+{
+ "drills": [
+  {
+   "answer": "It's 15 years old and it's causing me a lot of problems.",
+   "choices": [
+    "It's 15 years old and it's causing me a lot of problems.",
+    "It's too small for our growing family.",
+    "My wife wants a car that's easier to drive.",
+    "We need a bigger car with more power."
+   ],
+   "reason": "後ろで B が「修理は高くつくよね」と言っているので、今の車は古くて問題が多いという内容が入る。",
+   "sentence": "A: I've been thinking about buying a new car. B: What's wrong with the one you have now? A: ＿＿ B: Fixing the car can be expensive, can't it?",
+   "source": "近大2010一般 前期A 1/30 英語 問1"
+  },
+  {
+   "answer": "A small used one that is economical.",
+   "choices": [
+    "A small used one that is economical.",
+    "I'd prefer to get a sports car.",
+    "Something with a powerful engine.",
+    "We're thinking of getting a luxury European model."
+   ],
+   "reason": "後ろで B が「たぶん一番安い選択だね」と言っているので、経済的な小型の中古車という内容が入る。",
+   "sentence": "B: What kind of car would you like to get? A: ＿＿ B: That's probably the cheapest choice.",
+   "source": "近大2010一般 前期A 1/30 英語 問2"
+  },
+  {
+   "answer": "I'll get an automatic.",
+   "choices": [
+    "I have to ask my wife first.",
+    "I haven't decided yet.",
+    "I'll get an automatic.",
+    "I'll probably get a manual."
+   ],
+   "reason": "後ろで「そうすれば妻も運転できる」と言い、B も「私も妻と同じでマニュアルは運転できない」と答えているので、オートマを選ぶ内容が入る。",
+   "sentence": "B: Are you going to get an automatic or a manual? A: ＿＿ That way my wife can drive it.",
+   "source": "近大2010一般 前期A 1/30 英語 問3"
+  },
+  {
+   "answer": "I'm not sure yet,",
+   "choices": [
+    "I have some idea,",
+    "I'm not sure yet,",
+    "I've decided,",
+    "Not until later in the year,"
+   ],
+   "reason": "but の後ろで「2月に行きたいと思っている」と希望を述べているので、まだはっきり決まっていないという内容が入る。",
+   "sentence": "A: When are you planning to go overseas to study? B: ＿＿ but I'm hoping to go in February.",
+   "source": "近大2010一般 前期A 1/30 英語 問4"
+  },
+  {
+   "answer": "Have you been accepted there?",
+   "choices": [
+    "Can you come back here in the next few days?",
+    "Could you tell me who to contact at the university?",
+    "Have you been accepted there?",
+    "When did you apply to go there?"
+   ],
+   "reason": "後ろで B が「近々返事が来るはず」と言っているので、もう合格したのかを尋ねる内容が入る。",
+   "sentence": "B: I'm going to go to Canberra University in Australia. A: ＿＿ B: I'm expecting to hear back from them any day now.",
+   "source": "近大2010一般 前期A 1/30 英語 問5"
+  },
+  {
+   "answer": "Yes, it'll give me over three months.",
+   "choices": [
+    "Yes, I should have handed in my application form already.",
+    "Yes, I'll have to start packing soon.",
+    "Yes, I'm sorry I didn't come here earlier.",
+    "Yes, it'll give me over three months."
+   ],
+   "reason": "準備する時間は十分あると言われ、2月出発まで3か月以上あるという内容が入る。",
+   "sentence": "A: There'll be enough time to get ready. B: ＿＿ A: Well, if your application is successful, you'll need to fill in this form.",
+   "source": "近大2010一般 前期A 1/30 英語 問6"
+  },
+  {
+   "answer": "Bill said",
+   "choices": [
+    "Bill said",
+    "Bill will have said",
+    "did Bill say",
+    "has Bill said"
+   ],
+   "reason": "間接疑問文では疑問詞の後ろは普通の文の語順（主語＋動詞）になるので Bill said。",
+   "sentence": "Could you tell me when ＿＿ that?",
+   "source": "近大2010一般 前期A 1/30 英語 問13"
+  },
+  {
+   "answer": "the moment",
+   "choices": [
+    "although",
+    "even if",
+    "however",
+    "the moment"
+   ],
+   "reason": "「車を始動させようとした瞬間に、エンジンの調子がおかしいと分かった」という意味になる the moment（〜した瞬間）。",
+   "sentence": "I knew something was wrong with the engine ＿＿ I tried to start the car.",
+   "source": "近大2010一般 前期A 1/30 英語 問14"
+  },
+  {
+   "answer": "buying",
+   "choices": [
+    "being bought",
+    "buying",
+    "to be bought",
+    "to buy"
+   ],
+   "reason": "put off の後ろには動名詞（doing）が続くので buying。",
+   "sentence": "We have decided to put off ＿＿ a new Blu-ray Disc player.",
+   "source": "近大2010一般 前期A 1/30 英語 問15"
+  },
+  {
+   "answer": "had been waiting",
+   "choices": [
+    "had been waiting",
+    "have been waiting",
+    "wait",
+    "would wait"
+   ],
+   "reason": "船が入ってきた過去の時点まで2時間以上待ち続けていたので、過去完了進行形 had been waiting。",
+   "sentence": "We ＿＿ more than two hours when the ship came in.",
+   "source": "近大2010一般 前期A 1/30 英語 問16"
+  },
+  {
+   "answer": "what",
+   "choices": [
+    "how",
+    "that",
+    "what",
+    "whose"
+   ],
+   "reason": "what little 〜 は「わずかだが〜の全て」という意味。持っていたわずかなお金の全てをあげた、という内容になる。",
+   "sentence": "I gave the poor woman ＿＿ little money I had.",
+   "source": "近大2010一般 前期A 1/30 英語 問17"
+  },
+  {
+   "answer": "quite simple",
+   "choices": [
+    "by far simply",
+    "much simple",
+    "quite simple",
+    "very simply"
+   ],
+   "reason": "seem の後ろには形容詞が来るので simple を修飾する quite simple。",
+   "sentence": "The math test seemed ＿＿ to me.",
+   "source": "近大2010一般 前期A 1/30 英語 問18"
+  },
+  {
+   "answer": "no",
+   "choices": [
+    "never",
+    "no",
+    "none",
+    "not"
+   ],
+   "reason": "「ひどい出来事は一つもなかった」という意味にするには、名詞 incidents を直接否定する no。",
+   "sentence": "In this neighborhood, we have had ＿＿ terrible incidents for a long time.",
+   "source": "近大2010一般 前期A 1/30 英語 問19"
+  },
+  {
+   "answer": "believed",
+   "choices": [
+    "believe",
+    "believed",
+    "believing",
+    "to believe"
+   ],
+   "reason": "惑星は「信じられている」側なので、受け身の意味を持つ過去分詞 believed（＝which are believed to have 〜）。",
+   "sentence": "Earth and Pluto are the only two planets ＿＿ to have a single moon.",
+   "source": "近大2010一般 前期A 1/30 英語 問20"
+  }
+ ]
+}

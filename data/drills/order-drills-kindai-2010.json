@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "Who is it that you want me to see at the party?",
+   "seq": [
+    "who",
+    "is",
+    "it",
+    "that",
+    "you want",
+    "me"
+   ],
+   "before": "",
+   "after": " to see at the party?",
+   "hint": "who is it that 〜（〜なのはだれですか）という強調の形。you want me to see（あなたが私に会わせたい）と続ける（30番＝is、31番＝you want）",
+   "source": "近大2010一般 前期A 1/30 英語 [A]（問30・31）",
+   "translation": "あなたが今度のパーティーで私に会わせたい人はだれですか？",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "who",
+    "is",
+    "it",
+    "that",
+    "you want",
+    "me"
+   ]
+  },
+  {
+   "answer": "I regard it as a huge honor that the manager chose me to start in the first game.",
+   "seq": [
+    "regard",
+    "it",
+    "as",
+    "a huge",
+    "honor",
+    "that"
+   ],
+   "before": "I ",
+   "after": " the manager chose me to start in the first game.",
+   "hint": "regard it as 〜（それを〜とみなす）という形。a huge honor（大きな名誉）と続ける（32番＝it、33番＝a huge）",
+   "source": "近大2010一般 前期A 1/30 英語 [B]（問32・33）",
+   "translation": "監督が第1戦の先発メンバーに私を選んでくれたことは，監督からの大きな評価だと受け止めています。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "regard",
+    "it",
+    "as",
+    "a huge",
+    "honor",
+    "that"
+   ]
+  },
+  {
+   "answer": "He has three times as many books as I used to.",
+   "seq": [
+    "three times",
+    "as",
+    "many",
+    "books",
+    "as I",
+    "used"
+   ],
+   "before": "He has ",
+   "after": " to.",
+   "hint": "three times as many 〜 as …（…の3倍の〜）という倍数の形。as I used to（私が以前持っていた）と続ける（34番＝many、35番＝used）",
+   "source": "近大2010一般 前期A 1/30 英語 [C]（問34・35）",
+   "translation": "彼は，私がかつて持っていたよりも3倍の本を持っている。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "three times",
+    "as",
+    "many",
+    "books",
+    "as I",
+    "used"
+   ]
+  },
+  {
+   "answer": "Rick has been busy getting files organized as he is transferring to another office.",
+   "seq": [
+    "has",
+    "been busy",
+    "getting files",
+    "organized",
+    "as he",
+    "is"
+   ],
+   "before": "Rick ",
+   "after": " transferring to another office.",
+   "hint": "has been busy doing（〜するのに忙しい）の形に getting files organized（ファイルを整理すること）を入れる。as he is transferring（引っ越しをするので）と続ける（36番＝getting files、37番＝as he）",
+   "source": "近大2010一般 前期A 1/30 英語 [D]（問36・37）",
+   "translation": "リックは，別の事務所に引っ越しをするので，ファイルを整理するのにとても忙しくしている。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "has",
+    "been busy",
+    "getting files",
+    "organized",
+    "as he",
+    "is"
+   ]
+  }
+ ]
+}

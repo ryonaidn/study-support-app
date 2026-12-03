@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "Though there is no room for doubt about his words, some people don't believe him.",
+   "seq": [
+    "is",
+    "no",
+    "room",
+    "for",
+    "doubt",
+    "about"
+   ],
+   "before": "Though there ",
+   "after": " his words, some people don't believe him.",
+   "hint": "there is no room for doubt about 〜（〜に疑いの余地はない）という決まった言い回し（30番＝no、31番＝for）",
+   "source": "近大2009一般 前期A 1/25 英語 [A]（問30・31）",
+   "translation": "彼の言葉に疑いの余地はないが，彼を信じない人もいる。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "is",
+    "no",
+    "room",
+    "for",
+    "doubt",
+    "about"
+   ]
+  },
+  {
+   "answer": "Many students who are caught skipping classes don't feel ashamed.",
+   "seq": [
+    "who",
+    "are",
+    "caught",
+    "skipping",
+    "classes",
+    "don't feel"
+   ],
+   "before": "Many students ",
+   "after": " ashamed.",
+   "hint": "who are caught skipping classes（授業をさぼっているのを見つけられた）という関係代名詞の節。don't feel ashamed（恥じない）と続ける（32番＝skipping、33番＝don't feel）",
+   "source": "近大2009一般 前期A 1/25 英語 [B]（問32・33）",
+   "translation": "授業をさぼっているのを見つけられても恥じない学生が多い。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "who",
+    "are",
+    "caught",
+    "skipping",
+    "classes",
+    "don't feel"
+   ]
+  },
+  {
+   "answer": "My inability to cope with stress prevented me from performing my daily tasks.",
+   "seq": [
+    "my inability",
+    "to",
+    "cope",
+    "with",
+    "stress",
+    "prevented"
+   ],
+   "before": "",
+   "after": " me from performing my daily tasks.",
+   "hint": "my inability to cope with stress（ストレスに対処できないこと）を主語にし、prevented（妨げた）と続ける（34番＝to、35番＝stress）",
+   "source": "近大2009一般 前期A 1/25 英語 [C]（問34・35）",
+   "translation": "ストレスに対処できず，日々の仕事をこなせなかった。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "my inability",
+    "to",
+    "cope",
+    "with",
+    "stress",
+    "prevented"
+   ]
+  },
+  {
+   "answer": "There is no traffic signal there, so we are forced to exercise our own judgment when crossing the road.",
+   "seq": [
+    "are",
+    "forced to",
+    "exercise",
+    "our own judgment",
+    "when",
+    "crossing"
+   ],
+   "before": "There is no traffic signal there, so we ",
+   "after": " the road.",
+   "hint": "are forced to exercise our own judgment（自分で判断せざるを得ない）という形。when crossing（渡るときに）と続ける（36番＝forced to、37番＝when）",
+   "source": "近大2009一般 前期A 1/25 英語 [D]（問36・37）",
+   "translation": "そこには信号がないので，自分で判断してその道路を渡らざるを得ない。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "are",
+    "forced to",
+    "exercise",
+    "our own judgment",
+    "when",
+    "crossing"
+   ]
+  }
+ ]
+}

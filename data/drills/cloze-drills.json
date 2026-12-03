@@ -1,0 +1,1000 @@
+{
+  "drills": [
+    {
+      "source": "近大2026公募 11/22 英語 問1",
+      "sentence": "I like it, but ＿＿.",
+      "choices": [
+        "at times I disagree with my manager’s way of thinking",
+        "I wasn’t really ready for my recent promotion",
+        "it’s a little lonely because I work by myself"
+      ],
+      "answer": "at times I disagree with my manager’s way of thinking",
+      "reason": "後ろで Lisa が「彼（上司）のしたことで嫌なことは？」と聞いているので、空所には上司への不満が入る。「時々上司の考え方に賛成できない」がその内容に合う。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問2",
+      "sentence": "＿＿",
+      "choices": [
+        "I think that working in teams is not a great system.",
+        "So your team works completely independent from the others.",
+        "To me, that sounds like a good method to make progress."
+      ],
+      "answer": "To me, that sounds like a good method to make progress.",
+      "reason": "後ろの返事が「Yes, it is.」と肯定なので、空所はプラスの評価を言う文のはず。「良い方法みたいだね」という肯定の文が合う。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問3",
+      "sentence": "＿＿",
+      "choices": [
+        "If that system’s been effective, then teamwork should end.",
+        "If you work slowly, you’ll make more mistakes.",
+        "So, his view of performance relates to time invested."
+      ],
+      "answer": "So, his view of performance relates to time invested.",
+      "reason": "後ろの「Yes, that’s right.」は、Lisa が Emiko の話を言い換えて確認したことへの同意。Emiko の説明（成果はかけた時間で判断される）を言い換えた文が正解。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問4",
+      "sentence": "I see. Well, ＿＿.",
+      "choices": [
+        "both are good quality because they’re the newest models",
+        "the Nova-M2 has a great sound which is perfect for watching movies",
+        "the Nova-X1 isn’t designed to support computer games"
+      ],
+      "answer": "the Nova-M2 has a great sound which is perfect for watching movies",
+      "reason": "客は「主に映画と読書に使う」と言っているので、店員は映画向きの長所を紹介するはず。「音が良くて映画に最適」が用途に合う。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問5",
+      "sentence": "The Nova-M2 is a bit more expensive. ＿＿",
+      "choices": [
+        "But it weighs less, which might be something to consider if price isn’t a concern.",
+        "So, if you’re looking to save money, then the Nova-X1 isn’t the best option.",
+        "That’s because it’s new while the other one is last year’s model."
+      ],
+      "answer": "But it weighs less, which might be something to consider if price isn’t a concern.",
+      "reason": "後ろの客の「それは大事だ（旅行で持ち歩くなら）」の「それ」は軽さのこと。「でも軽い」という文が自然につながる。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問6",
+      "sentence": "Yeah, I don’t need any extra technical features. ＿＿",
+      "choices": [
+        "And the cheaper the better.",
+        "Just something simple and reliable.",
+        "Only advanced gaming features."
+      ],
+      "answer": "Just something simple and reliable.",
+      "reason": "直前の「余分な機能はいらない」という希望の言い換えが入る。「シンプルで信頼できるものがいい」が同じ意味になる。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問13",
+      "sentence": "His graduation thesis is so long that it is almost twice ＿＿ what I wrote.",
+      "choices": [
+        "of length",
+        "of the length",
+        "the length",
+        "the length of"
+      ],
+      "answer": "the length of",
+      "reason": "「〜の2倍の長さ」は twice the length of 〜 という決まった形。of がないと「〜の長さ」という意味にならない。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問14",
+      "sentence": "Contrary to expectations, there ＿＿ audience in the open-air hall where the live event was held.",
+      "choices": [
+        "was a large",
+        "was much",
+        "were a lot of",
+        "were many"
+      ],
+      "answer": "was a large",
+      "reason": "audience（観客）は大勢を表しても文法上は単数扱いする集合名詞なので was を使う。a large audience で「大勢の観客」になる。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問15",
+      "sentence": "Participants at that conference have to choose from an ＿＿ selection of imported teas and give their opinion.",
+      "choices": [
+        "assort",
+        "assorted",
+        "assorting",
+        "assortment"
+      ],
+      "answer": "assorted",
+      "reason": "空所は名詞 selection を説明する位置なので、入るのは形容詞。assort の仲間で形容詞は assorted（多種多様な）だけ。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問16",
+      "sentence": "My mother woke me up at six, ＿＿ I could not have caught the train.",
+      "choices": [
+        "as",
+        "but for",
+        "I wish",
+        "otherwise"
+      ],
+      "answer": "otherwise",
+      "reason": "「母が起こしてくれた。＿＿電車に乗れなかっただろう」という流れなので、「そうでなければ」という意味の otherwise が入る。仮定法とセットでよく出る形。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問17",
+      "sentence": "The final report must ＿＿ by today if the group is to follow the project timeline.",
+      "choices": [
+        "be completed",
+        "be completing",
+        "complete",
+        "have completed"
+      ],
+      "answer": "be completed",
+      "reason": "主語の報告書は「完成させられる」側なので受動態にする。must の後ろなので be completed の形になる。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問18",
+      "sentence": "They wanted to expand the number of stores, ＿＿ the budget is simply too limited.",
+      "choices": [
+        "due to",
+        "even though",
+        "regardless of",
+        "wherever"
+      ],
+      "answer": "even though",
+      "reason": "前半と後半は逆向きの内容で、後ろに主語＋動詞の文が続くので、接続詞の even though（〜だけれども）が入る。due to や regardless of は後ろに名詞しか置けない。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問19",
+      "sentence": "＿＿ more thorough market research been conducted, the product launch might have created significantly better results.",
+      "choices": [
+        "Had",
+        "If",
+        "Though",
+        "Whether"
+      ],
+      "answer": "Had",
+      "reason": "後ろが「主語＋been conducted」と普通でない語順になっているのは、if を省略した仮定法の倒置。文頭には Had が来る。"
+    },
+    {
+      "source": "近大2026公募 11/22 英語 問20",
+      "sentence": "The lectures were long and difficult, but most students agreed they were ＿＿ of the time and effort.",
+      "choices": [
+        "the worth",
+        "worth",
+        "worthwhile",
+        "worthy"
+      ],
+      "answer": "worthy",
+      "reason": "後ろに of があるので、「〜に値する」は be worthy of 〜 の形にする。worth は of と一緒には使わない。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問1",
+      "sentence": "＿＿",
+      "choices": [
+        "You also need to feed them, and they need baths sometimes.",
+        "You said you’d take care of the houseplants too, and they all died.",
+        "You’ll still need to do daily chores, like washing the dishes."
+      ],
+      "answer": "You said you’d take care of the houseplants too, and they all died.",
+      "reason": "後ろで子どもが「水やりを忘れていた」と言っているので、母親は「植物の世話もできなかった」と責める内容を言ったはず。それに合う文が正解。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問2",
+      "sentence": "Well, a cat might be easier than a dog. ＿＿",
+      "choices": [
+        "And they also like to sleep a lot.",
+        "They don’t need to go for walks.",
+        "You’ll still need to feed them every day."
+      ],
+      "answer": "They don’t need to go for walks.",
+      "reason": "後ろの「心配事が1つ減る」がヒント。犬と比べて猫は散歩に行く必要がないので、その分心配が減るという流れになる。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問3",
+      "sentence": "Yes, sometimes. What about waiting a few months? ＿＿",
+      "choices": [
+        "Let’s see if you can help more around the house first.",
+        "We’ll need time to know what type of pet is best for you.",
+        "You can take better care of a pet when you’re older."
+      ],
+      "answer": "Let’s see if you can help more around the house first.",
+      "reason": "後ろで子どもが「家事をもっとやったら（ペットを飼える）？」と条件を言っているので、母親は直前で「まず家事を手伝えるか見てみよう」と条件を出したはず。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問4",
+      "sentence": "No problem. I can see that ＿＿.",
+      "choices": [
+        "it’s your first time exercising here this evening",
+        "you have a light workload this afternoon",
+        "you’re really busy around here this morning"
+      ],
+      "answer": "you’re really busy around here this morning",
+      "reason": "後ろでマネージャーが「スタッフの代わりをしている」と答えているので、スーザンは「忙しそうですね」と声をかけたはず。後の before lunch から午前中の話だと分かる。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問5",
+      "sentence": "They all sound enjoyable, though your least popular class seems interesting, as I’d like to ＿＿.",
+      "choices": [
+        "compete in a weightlifting event",
+        "learn about breathing before my retreat to India",
+        "prepare for next year’s half marathon"
+      ],
+      "answer": "prepare for next year’s half marathon",
+      "reason": "人気順は yoga → bodybuilding → treadmill jogging の順で、一番人気がないのはランニング系。後ろの「2時間以内に完走したい」という目標とも合う。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問6",
+      "sentence": "I see. So choosing the yearly option will ＿＿?",
+      "choices": [
+        "cost me the same as paying monthly for a year",
+        "give me a discount of more than $100",
+        "save me the equivalent of two monthly payments"
+      ],
+      "answer": "save me the equivalent of two monthly payments",
+      "reason": "計算すると月額 $50×12か月＝$600、年額は $500 で差額は $100。これは月額2回分と同額なので、「月額2回分が節約できる」が正解。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問13",
+      "sentence": "Are you still considering ＿＿ out of Osaka to get the job?",
+      "choices": [
+        "move",
+        "moving",
+        "to move",
+        "to moving"
+      ],
+      "answer": "moving",
+      "reason": "consider の後ろに置けるのは動名詞（〜ing）だけ。enjoy や finish も同じ仲間なので moving が入る。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問14",
+      "sentence": "The unemployment rate of her town is a secondary reason ＿＿ Rachel founding this company.",
+      "choices": [
+        "as",
+        "for",
+        "that",
+        "why"
+      ],
+      "answer": "for",
+      "reason": "「〜の理由」は reason for 〜 という決まった形。前置詞は for を使う。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問15",
+      "sentence": "＿＿ to be of interest, please feel free to ask me any questions.",
+      "choices": [
+        "Had you",
+        "If having",
+        "Just in case",
+        "Should this happen"
+      ],
+      "answer": "Should this happen",
+      "reason": "全体は「もしご興味がおありでしたら」という丁寧な仮定の文。if を省略した倒置で、Should this happen to be of interest の形になる。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問16",
+      "sentence": "This is ＿＿ problem to solve for high school students.",
+      "choices": [
+        "a too easy",
+        "so an easy",
+        "so easy",
+        "too easy a"
+      ],
+      "answer": "too easy a",
+      "reason": "形容詞と名詞の語順は too＋形容詞＋a＋名詞（too easy a problem＝簡単すぎる問題）が正しい形。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問17",
+      "sentence": "＿＿ on the counter for too long, the yogurt got moldy.",
+      "choices": [
+        "Been leaving",
+        "Had left",
+        "Leaving",
+        "Left"
+      ],
+      "answer": "Left",
+      "reason": "主語のヨーグルトは「置かれた」側なので受け身の意味になる。過去分詞の Left（置かれたまま）が入る。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問18",
+      "sentence": "I managed ＿＿ my wallet by retracing my steps.",
+      "choices": [
+        "finding",
+        "having found",
+        "to find",
+        "to have found"
+      ],
+      "answer": "to find",
+      "reason": "manage to do は「なんとか〜する」という熟語で、後ろは to 不定詞。to find が入る。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問19",
+      "sentence": "In ＿＿ other country of the world is more bluefin tuna consumed than in Japan.",
+      "choices": [
+        "all",
+        "any",
+        "neither",
+        "no"
+      ],
+      "answer": "no",
+      "reason": "後ろに than in Japan がある比較の文。「日本ほど〜な国は他にない」という意味にするには、否定の no を使って no other 〜 than の形にする。"
+    },
+    {
+      "source": "近大2026公募 11/23 英語 問20",
+      "sentence": "Marge discovered there was ＿＿ any fuel left in the tank.",
+      "choices": [
+        "hardly",
+        "less",
+        "little",
+        "no"
+      ],
+      "answer": "hardly",
+      "reason": "any とセットで使う hardly any 〜 は「ほとんど〜ない」という頻出表現。hardly が入る。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問1",
+      "sentence": "Morning, Peter. ＿＿",
+      "choices": [
+        "Don’t believe everything you hear.",
+        "I think someone has been making up stories.",
+        "I wish I could tell you it was.",
+        "There’s absolutely no truth to that gossip."
+      ],
+      "answer": "I wish I could tell you it was.",
+      "reason": "後ろで A が「やっぱりそうか」と残念そうに言っているので、B は噂を否定できなかったはず。「（噂だ）と告げられたらよかったのに」という I wish I could ... の文が、噂が本当だと認める形になる。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問2",
+      "sentence": "I have a lot of mixed emotions. I’m excited about my new job opportunity, but at the same time ＿＿.",
+      "choices": [
+        "eager to see the sights of the big city",
+        "look forward to a busy lifestyle",
+        "sad to leave this easygoing country lifestyle",
+        "worried about the boredom of country living"
+      ],
+      "answer": "sad to leave this easygoing country lifestyle",
+      "reason": "前は「新しい仕事にわくわく」、後ろに but があるので反対の気持ちが入る。のんびりした田舎暮らしを離れる寂しさを表す文が合う。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問3",
+      "sentence": "I’d never do that! ＿＿",
+      "choices": [
+        "I hope the buyers will appreciate the property.",
+        "I hope the renters enjoy living here as much as I did.",
+        "I’m sure I’ll enjoy life in the city.",
+        "I’m sure the new owners won’t mind living here."
+      ],
+      "answer": "I hope the renters enjoy living here as much as I did.",
+      "reason": "B は「家は売らない」と言っているので、留守の間は人に貸すはず。後ろの they（彼ら）が指せるのは「借り手（renters）」だけ。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問4",
+      "sentence": "I can imagine! ＿＿",
+      "choices": [
+        "Did the Japanese course you took in university help?",
+        "Did you join any tours led by English-speaking guides?",
+        "Were you able to communicate with the locals using English?",
+        "Were you able to find people to help translate things for you?"
+      ],
+      "answer": "Did the Japanese course you took in university help?",
+      "reason": "後ろの答え「あまり。基本的な言い回しは役立ったけど…」は、「役に立ったか」と聞かれたときの答え方。大学の日本語コースが役立ったか聞く文が合う。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問5",
+      "sentence": "Seeing the Colosseum in Rome. I’d seen pictures of it, but being there in person was so incredible. Did you ＿＿?",
+      "choices": [
+        "attend any local festivals or events",
+        "find any good places to buy souvenirs",
+        "try any of the authentic local foods",
+        "visit any spots that weren’t in the guidebook"
+      ],
+      "answer": "try any of the authentic local foods",
+      "reason": "後ろで B が「新しい料理は私にとっても（too）一番の思い出」と言っているので、A も食べ物の話をしていたはず。現地の食べ物を試したか聞く文が入る。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問6",
+      "sentence": "How did you ＿＿?",
+      "choices": [
+        "avoid buying too many gifts for your family",
+        "deal with being away from family and friends",
+        "figure out how to use the bus and train systems",
+        "manage to stay awake considering the time difference"
+      ],
+      "answer": "deal with being away from family and friends",
+      "reason": "B の答えの中の them は「家族や友人」のこと。「一番つらかった・気持ちが楽になった」は、家族や友人と離れていることにどう対処したか聞かれた答えになる。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問13",
+      "sentence": "Improvements are urgently needed in various aspects of community services, particularly ＿＿ relating to social welfare.",
+      "choices": [
+        "that",
+        "them",
+        "this",
+        "those"
+      ],
+      "answer": "those",
+      "reason": "空所は複数形 aspects を受ける言葉で、後ろに修飾の言葉が続くときの指示代名詞は those（＝the ones）。that・this は単数用。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問14",
+      "sentence": "Hermione got her hair ＿＿ by her sister.",
+      "choices": [
+        "do",
+        "doing",
+        "done",
+        "having done"
+      ],
+      "answer": "done",
+      "reason": "「〜してもらう」は get＋もの＋過去分詞で表す。髪は「切られる」側なので done が入る。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問15",
+      "sentence": "It was thoughtful ＿＿ her to bring homemade soup when I was ill.",
+      "choices": [
+        "as",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": "of",
+      "reason": "thoughtful のように人の性格を表す形容詞では、It is 〜 of 人 to do の形で前置詞は of を使う。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問16",
+      "sentence": "The concert hall sounded so nice; it was as if the music ＿＿ everyone.",
+      "choices": [
+        "enchant",
+        "enchanted",
+        "enchanting",
+        "is enchanted"
+      ],
+      "answer": "enchanted",
+      "reason": "as if の後ろは「まるで〜であるかのように」という仮の話なので、動詞を過去形にする（仮定法過去）。enchanted が入る。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問17",
+      "sentence": "＿＿ advancements in digital photography, some photographers still prefer using film cameras.",
+      "choices": [
+        "Although",
+        "But for",
+        "Despite",
+        "Except"
+      ],
+      "answer": "Despite",
+      "reason": "空所の後ろは名詞だけなので、入るのは前置詞。「〜にもかかわらず」の前置詞 Despite が正解。Although は後ろに文が必要。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問18",
+      "sentence": "Rachel, ＿＿ I recall had a passion for literature, is now pursuing a degree in English literature at university.",
+      "choices": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": "who",
+      "reason": "先行詞は人（Rachel）で、空所は主語の働きをするので who。コンマ付きの文では that は使えない。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問19",
+      "sentence": "By the time the repairman ＿＿, the washing machine will have flooded the entire basement.",
+      "choices": [
+        "arrived",
+        "arrives",
+        "have arrived",
+        "will arrive"
+      ],
+      "answer": "arrives",
+      "reason": "By the time で始まる「時」を表す文の中では、未来のことでも will を使わず現在形にする。arrives が入る。"
+    },
+    {
+      "source": "近大2025公募 11/16 英語 問20",
+      "sentence": "No sooner had they planted the seeds ＿＿ the garden began to flourish.",
+      "choices": [
+        "if",
+        "than",
+        "that",
+        "which"
+      ],
+      "answer": "than",
+      "reason": "No sooner ... than 〜 は「〜するとすぐに…」という決まった組み合わせ。sooner は比較級の仲間なので than と呼応する。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問1",
+      "sentence": "Thank you, Uncle Rick. I even received ＿＿.",
+      "choices": [
+        "a permanent teaching position at one of the largest universities in the country",
+        "scholarships from my university to continue my studies there as a graduate student",
+        "several high-paying job offers from multinational companies here and abroad",
+        "the Outstanding Student Award for achieving the highest grades in my faculty"
+      ],
+      "answer": "several high-paying job offers from multinational companies here and abroad",
+      "reason": "後ろで「そのうち1つを引き受ける（accept one）」と言っているので、空所には複数あるものが入る。「高給の仕事のオファーがいくつか」だけが複数を表す。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問2",
+      "sentence": "Actually, I have more great news. ＿＿",
+      "choices": [
+        "I’m planning on proposing to her sometime in the near future.",
+        "She’ll start working as a nurse at the local hospital next month.",
+        "We’re planning on living together now that we’ve both finished school.",
+        "We’re thinking about getting married in the next couple of years."
+      ],
+      "answer": "She’ll start working as a nurse at the local hospital next month.",
+      "reason": "後ろに「人を世話するのが好き」「彼女の新しい仕事」とあるので、彼女の仕事は看護師だと分かる。それを伝える文が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問3",
+      "sentence": "That’s very kind of you. ＿＿",
+      "choices": [
+        "After checking with Alison, I’ll send you a message to let you know when we’re free.",
+        "How about making reservations at that Italian restaurant we all went to last week?",
+        "Unfortunately, we’re just too busy now to meet, but I could give you and Aunt Susie a call next weekend.",
+        "Would you mind if I asked my parents to join us at the restaurant as well?"
+      ],
+      "answer": "After checking with Alison, I’ll send you a message to let you know when we’re free.",
+      "reason": "夕食に誘われてお礼を言った直後なので、次は日程調整の返事が自然。「Alison に確認して、空いている日を連絡する」が、後の「いいね、その計画で」ともつながる。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問4",
+      "sentence": "I’ve been running more recently, and sometimes I go that way. ＿＿",
+      "choices": [
+        "I couldn’t have known you jog that way.",
+        "I must’ve been jogging home from my night shift.",
+        "I only jog in that area after class these days.",
+        "I wouldn’t be surprised if that was me."
+      ],
+      "answer": "I wouldn’t be surprised if that was me.",
+      "reason": "B は見られたことを否定していないので、「たぶん僕だったと思う」という意味の I wouldn’t be surprised if that was me.（〜でも驚かない）が合う。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問5",
+      "sentence": "Well, ＿＿?",
+      "choices": [
+        "how about joining the Community Center’s fitness program for free",
+        "how about subscribing to a fitness application online for a small fee",
+        "why don’t you get a gym membership",
+        "why don’t you start jogging like me"
+      ],
+      "answer": "why don’t you start jogging like me",
+      "reason": "後ろの「タダで、いつでも、どこでもできる」はジョギングの長所の説明。だから空所ではジョギングに誘っているはず。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問6",
+      "sentence": "That’s true. In that case, ＿＿",
+      "choices": [
+        "I can recommend some supplements that can help you with weight loss.",
+        "I could give you some books that offer tips to improve your diet.",
+        "I have a pal working at a bicycle shop who could give you a discount.",
+        "I’ve got an extra pair of sneakers so you can join me."
+      ],
+      "answer": "I could give you some books that offer tips to improve your diet.",
+      "reason": "最後の「明日それら（them）を取りに行く」は、複数の物を借りる話。「何も飲まなくて済む」との対比から、飲む物（サプリ）ではなく本を貸す文が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問13",
+      "sentence": "If she had listened to her professor then, she ＿＿ a successful researcher now.",
+      "choices": [
+        "has been",
+        "is",
+        "will be",
+        "would be"
+      ],
+      "answer": "would be",
+      "reason": "条件は過去の仮定（had listened）だが、結果には now があるので「今ごろは〜だっただろう」という現在の推量になる。would＋原形の would be が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問14",
+      "sentence": "One piece of advice for those who will study abroad is to get used ＿＿ in uncomfortable and embarrassing situations.",
+      "choices": [
+        "by being",
+        "for being",
+        "to be",
+        "to being"
+      ],
+      "answer": "to being",
+      "reason": "get used to 〜（〜に慣れる）の to は前置詞なので、後ろは動名詞にする。to being が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問15",
+      "sentence": "David is the first biologist ＿＿ have qualified for government funding to study the rare disease.",
+      "choices": [
+        "for",
+        "may",
+        "to",
+        "who"
+      ],
+      "answer": "to",
+      "reason": "the first の後ろは to 不定詞が続く決まりの形。to have qualified（完了形の不定詞）で「すでに資格を得た最初の生物学者」になる。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問16",
+      "sentence": "＿＿ could I have imagined a better outcome.",
+      "choices": [
+        "Less",
+        "Much",
+        "Nothing",
+        "Scarcely"
+      ],
+      "answer": "Scarcely",
+      "reason": "後ろが could I have imagined と倒置になっているのは、否定の言葉が文頭に来たため。否定の意味を持つ Scarcely（ほとんど〜ない）が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問17",
+      "sentence": "The students have ＿＿ differing ideas about the new robot they are creating.",
+      "choices": [
+        "wide",
+        "widely",
+        "widen",
+        "wider"
+      ],
+      "answer": "widely",
+      "reason": "differing（異なっている）を説明するのは副詞。選択肢の中で副詞は widely だけで、widely differing（大きく異なる）という組み合わせになる。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問18",
+      "sentence": "I am proud of the way ＿＿ my diverse background has shaped my personality.",
+      "choices": [
+        "for how",
+        "in how",
+        "in which",
+        "which of"
+      ],
+      "answer": "in which",
+      "reason": "the way の後ろは in which で続けるのが決まりの形（the way in which 〜＝〜するやり方）。how は一緒に使えない。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問19",
+      "sentence": "No sooner ＿＿ left home than it began to snow.",
+      "choices": [
+        "did he",
+        "had he",
+        "he did",
+        "would he"
+      ],
+      "answer": "had he",
+      "reason": "No sooner ... than 〜 の形で、No sooner が文頭に来ると倒置して「had＋主語＋過去分詞」の順になる。had he が入る。"
+    },
+    {
+      "source": "近大2025公募 11/17 英語 問20",
+      "sentence": "As she had such a good voice, we all hoped ＿＿ and join the musical which we have been practicing for months.",
+      "choices": [
+        "her coming",
+        "her to come",
+        "she came",
+        "she would come"
+      ],
+      "answer": "she would come",
+      "reason": "hope の後ろは that 節が基本で、hope 人 to 〜 とは言わない。過去の時点から見た未来なので she would come になる。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問1",
+      "sentence": "＿＿",
+      "choices": [
+        "I can’t make it this weekend, but I can sometime next month.",
+        "I got injured in the last game, so I’m going to relax at the beach.",
+        "I heard that the weather is going to be bad.",
+        "I thought you had a football tournament this weekend."
+      ],
+      "answer": "I thought you had a football tournament this weekend.",
+      "reason": "後ろの返事は「試合は来月へ延期になった」という内容。だから空所は「今週末はサッカー大会があると思っていた」という驚きの文になる。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問2",
+      "sentence": "Yeah, that time is good. ＿＿ How were you thinking of getting there?",
+      "choices": [
+        "I have plans from Thursday to Sunday from noon.",
+        "I have work from Monday to Saturday, but other than that, I’m free.",
+        "I work weekdays, and that day, I have a morning dentist appointment.",
+        "I’m usually free on Saturdays, just this week is bad timing."
+      ],
+      "answer": "I work weekdays, and that day, I have a morning dentist appointment.",
+      "reason": "相手は「その時間でいい」と OK している。平日は仕事でも、その日は午前に歯医者があるだけなら土曜の午後は空くので矛盾しない。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問3",
+      "sentence": "Actually, ＿＿?",
+      "choices": [
+        "don’t the buses run directly to the beach this time of year",
+        "how about we go by train so we don’t have to worry about parking",
+        "if we drive, we can get there before most people arrive, can’t we",
+        "would you want to drive around the area after the beach"
+      ],
+      "answer": "how about we go by train so we don’t have to worry about parking",
+      "reason": "後半で待ち合わせ場所が「3番線のホーム」になるので、移動手段は電車だと分かる。駐車場を心配しなくてよい電車で行く案が合う。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問4",
+      "sentence": "I know you ＿＿, so it seems like you have the perfect set of skills for the senior center. But don’t you find the work difficult?",
+      "choices": [
+        "are athletic, like to read, and go shopping",
+        "can draw well, like visiting museums, and travel a lot",
+        "enjoy sewing, studying, and watching movies",
+        "take walks, make traditional foods, and play board games"
+      ],
+      "answer": "take walks, make traditional foods, and play board games",
+      "reason": "センターでの活動は散歩・料理・将棋などのボードゲーム。選択肢の中で散歩・伝統料理・ボードゲームがそろうのは1つだけ。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問5",
+      "sentence": "Well, I’ve learned a lot about myself through helping others. ＿＿",
+      "choices": [
+        "I’m volunteering just a couple of times a month so I can still keep my part-time job.",
+        "Volunteering a couple of days a week and keeping my part-time job still gives me some free time.",
+        "Volunteering and working part-time four days a week isn’t such a bad schedule.",
+        "Working twice a week and volunteering every Saturday and Sunday allows me enough time to study."
+      ],
+      "answer": "I’m volunteering just a couple of times a month so I can still keep my part-time job.",
+      "reason": "Ann のボランティアは第2・第3土曜だけ、つまり月に2回ほど。「月に数回だからパートも続けられる」が実際の生活と一致する。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問6",
+      "sentence": "Yeah, that’s all you need. So, ＿＿.",
+      "choices": [
+        "I can’t see any reason why you wouldn’t be able to do the tasks required",
+        "it’s going to be a bit of a challenge that’ll require creativity",
+        "we’ll have to make sure whether or not you are qualified for it",
+        "you may want to reconsider your decision to visit the senior center"
+      ],
+      "answer": "I can’t see any reason why you wouldn’t be able to do the tasks required",
+      "reason": "前で「特別な技能はいらない」と言われている流れなので、最後は相手を励ます文が自然。「できない理由はない」という前向きな文が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問13",
+      "sentence": "Since last month, the shop has remained ＿＿ due to a delay in the renovation.",
+      "choices": [
+        "closed",
+        "closing",
+        "closure",
+        "to close"
+      ],
+      "answer": "closed",
+      "reason": "remain の後ろには状態を表す言葉が来る。改装の遅れで店は「閉まったまま」なので closed が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問14",
+      "sentence": "＿＿ who think of employees as tools do not succeed as managers.",
+      "choices": [
+        "Another",
+        "Anyone",
+        "Such",
+        "Those"
+      ],
+      "answer": "Those",
+      "reason": "後ろに who think ... と続くので、「〜する人々」という意味を作る Those who 〜 の形にする。Those が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問15",
+      "sentence": "Jane was sitting with her eyes ＿＿ during the meeting.",
+      "choices": [
+        "having shut",
+        "shut",
+        "to shut",
+        "were shut"
+      ],
+      "answer": "shut",
+      "reason": "with＋もの＋過去分詞は「〜された状態で」という形。目は「閉じられた」状態なので過去分詞 shut が入る（shut は原形と過去分詞が同じ形）。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問16",
+      "sentence": "＿＿ in 1972, the capsule tower still stands as a representation of the unique vision of its architect.",
+      "choices": [
+        "Building",
+        "Built",
+        "To be built",
+        "To build"
+      ],
+      "answer": "Built",
+      "reason": "主語のタワーは建物で「建てられる側」なので、分詞構文では過去分詞を使う。Built in 1972（1972年に建てられて）が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問17",
+      "sentence": "When my daughter gets home, I will have her ＿＿ you back immediately.",
+      "choices": [
+        "call",
+        "called",
+        "calling",
+        "to call"
+      ],
+      "answer": "call",
+      "reason": "使役の have は「have＋人＋動詞の原形」で「人に〜させる」という形。call の原形が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問18",
+      "sentence": "Since all the residents are artists, it is as if the place ＿＿ together people with similar values.",
+      "choices": [
+        "draw",
+        "drawn",
+        "drew",
+        "is drawn"
+      ],
+      "answer": "drew",
+      "reason": "as if の後ろは仮の話なので、動詞を過去形にずらす（仮定法）。draw の過去形 drew が入る。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問19",
+      "sentence": "On ＿＿ account must you tell a lie to a person who trusts you deeply.",
+      "choices": [
+        "an",
+        "every",
+        "no",
+        "the"
+      ],
+      "answer": "no",
+      "reason": "On no account は「決して〜ない」という強い否定の決まった言い方で、no が必要。文頭の否定で後ろは倒置になる。"
+    },
+    {
+      "source": "近大2024公募 11/18 英語 問20",
+      "sentence": "＿＿ frightening in appearance, he is a gentle person who loves animals.",
+      "choices": [
+        "Although",
+        "Consequently",
+        "How",
+        "With"
+      ],
+      "answer": "Although",
+      "reason": "前半「見た目は恐ろしい」と後半「優しい人」は反対の内容なので、「〜だけれども」という譲歩の Although が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問1",
+      "sentence": "It’s never easy to find the right thing. ＿＿ I didn’t get any complaints!",
+      "choices": [
+        "I decided to get my sister a gift voucher last year.",
+        "I got mine a scarf with her initials on it last time.",
+        "This year, I gave my girlfriend a bouquet of flowers.",
+        "You could buy her some clothing in her favorite color."
+      ],
+      "answer": "I got mine a scarf with her initials on it last time.",
+      "reason": "後ろの「文句は出なかったよ！」は、前回プレゼントが喜ばれた話のはず。あとの名入れ（personalization）の話にもつながる「イニシャル入りのスカーフをあげた」が合う。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問2",
+      "sentence": "It’s a pretty good store. ＿＿",
+      "choices": [
+        "I noticed the other day that they’re having a sale.",
+        "I’ve bought a few things there and never had to spend much.",
+        "Their prices are reasonable for the quality of the stuff they sell.",
+        "They’ve never been particularly great value for money, though."
+      ],
+      "answer": "I noticed the other day that they’re having a sale.",
+      "reason": "後ろの「半年に一度しかない」が最大のヒント。半年に一度しか起きないのはセールなので、「セールをやっているのに気づいた」が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問3",
+      "sentence": "OK. ＿＿",
+      "choices": [
+        "I might cycle there today because the weather is so nice.",
+        "I might take the bus into town later to check.",
+        "I’ll probably borrow my mom’s car and go today.",
+        "I’ll probably go there by train this afternoon."
+      ],
+      "answer": "I might take the bus into town later to check.",
+      "reason": "後ろの It leaves（それは出発する）の It は乗り物のこと。バスで街へ行くという文なら、It＝バスとして自然につながる。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問4",
+      "sentence": "＿＿ But didn’t we think it seemed a little overpriced?",
+      "choices": [
+        "I agree with you that it was the perfect location.",
+        "I remember it was excellent for what it cost us.",
+        "Not having stayed there, it’s hard for me to say.",
+        "Yeah, my mom was particularly dissatisfied with it."
+      ],
+      "answer": "I agree with you that it was the perfect location.",
+      "reason": "直後に But があるので、前は相手への同意、後ろは別の意見という流れ。「立地は完璧だったという君の意見に同意する」が前に合う。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問5",
+      "sentence": "I can see the attraction, but ＿＿.",
+      "choices": [
+        "I don’t know how you get any information about them",
+        "I don’t really want to do the same thing as last time",
+        "I’d rather we didn’t have to make our own food",
+        "I’m not interested in getting a room in a stranger’s house"
+      ],
+      "answer": "I’m not interested in getting a room in a stranger’s house",
+      "reason": "後ろの Me, neither（私も〜ない）は、相手の否定文に同意するときの表現。だから空所には否定の内容「見知らぬ人の家の一室に泊まるのには興味がない」が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問6",
+      "sentence": "＿＿",
+      "choices": [
+        "I hope so, though we may need to make some compromises.",
+        "It’ll be impossible to find anywhere with all those features.",
+        "There’s a lot of demand for that kind of rental.",
+        "There’s only one place that matches your requirements."
+      ],
+      "answer": "I hope so, though we may need to make some compromises.",
+      "reason": "後ろの「あまり多くないといいけど（not too many）」で「多くない」ものは妥協の数。「いくつか妥協が必要かも」という文が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問13",
+      "sentence": "＿＿ annoys me most at a time like this is how complicated the software is to install.",
+      "choices": [
+        "It",
+        "That",
+        "What",
+        "Which"
+      ],
+      "answer": "What",
+      "reason": "文頭で文全体の主語になるには、「〜するもの・こと」という名詞のカタマリを作る What が必要。It や That ではこの形は作れない。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問14",
+      "sentence": "All things ＿＿, Joan thought her idea was the best.",
+      "choices": [
+        "be considered",
+        "consider",
+        "considered",
+        "to considering"
+      ],
+      "answer": "considered",
+      "reason": "All things considered は「すべてを考え合わせると」という、丸ごと覚える慣用句。things は「考えられる」側なので過去分詞 considered が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問15",
+      "sentence": "The employees proposed to the president that a staff meeting ＿＿ regularly.",
+      "choices": [
+        "be held",
+        "held",
+        "was holding",
+        "would hold"
+      ],
+      "answer": "be held",
+      "reason": "propose that の後ろでは動詞は原形にする決まり（仮定法現在）。会議は「開かれる」側なので受け身の原形 be held が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問16",
+      "sentence": "As Mr. White always seems to be spending a lot of money, he ＿＿ saved a lot before he retired.",
+      "choices": [
+        "has been",
+        "might have been",
+        "must have",
+        "should be"
+      ],
+      "answer": "must have",
+      "reason": "「いつもお金を使っている様子からすると、退職前にたくさん貯めていたに違いない」という過去への強い推量は、must have＋過去分詞で表す。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問17",
+      "sentence": "The dishes we used at the party need ＿＿ again because they are still dirty.",
+      "choices": [
+        "to wash",
+        "wash",
+        "washing",
+        "were washed"
+      ],
+      "answer": "washing",
+      "reason": "主語の皿は「洗われる」側。need＋動名詞（〜ing）は「〜される必要がある」という受け身の意味になるので washing が入る（need to be washed と同じ意味）。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問18",
+      "sentence": "The company spent a ＿＿ amount of money than usual on their annual party.",
+      "choices": [
+        "fewer",
+        "least",
+        "more",
+        "smaller"
+      ],
+      "answer": "smaller",
+      "reason": "amount は数えられない名詞なので、比較には smaller を使う。fewer は数えられる名詞に使う言葉。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問19",
+      "sentence": "Never ＿＿ so much before, Tom was so puzzled that he did not know how to react.",
+      "choices": [
+        "having been praised",
+        "having been praising",
+        "having praised",
+        "praising"
+      ],
+      "answer": "having been praised",
+      "reason": "Tom は「ほめられる」側で、「今までこんなにほめられたことはなかった」という完了の意味。受け身の完了形 having been praised が入る。"
+    },
+    {
+      "source": "近大2024公募 11/19 英語 問20",
+      "sentence": "The project team’s success is a result of each member performing at the ＿＿ best of their abilities.",
+      "choices": [
+        "far",
+        "most",
+        "much",
+        "very"
+      ],
+      "answer": "very",
+      "reason": "the very＋最上級は「まさに最高の」と最上級を強める決まった組み合わせ。at the very best で「能力の最大限で」という意味になる。"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "How long do you think it will be before Dan is allowed to go to a party with his friends?",
+   "before": "How long ",
+   "seq": [
+    "do you think",
+    "it",
+    "will",
+    "be",
+    "before",
+    "Dan"
+   ],
+   "after": " is allowed to go to a party with his friends?",
+   "hint": "do you think を文中に挟み、it will be before 〜（〜まであとどれくらいか）という形にする（30番＝will、31番＝before）",
+   "source": "近大2012一般 前期A 1/28 英語 [A]（問30・31）",
+   "translation": "いつになったらダンは友達とパーティーに行くことを許してもらえると思いますか。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "do you think",
+    "it",
+    "will",
+    "be",
+    "before",
+    "Dan"
+   ]
+  },
+  {
+   "answer": "He cannot imagine why she left without saying goodbye.",
+   "before": "He cannot ",
+   "seq": [
+    "imagine",
+    "why",
+    "she",
+    "left",
+    "without",
+    "saying"
+   ],
+   "after": " goodbye.",
+   "hint": "imagine why she left（なぜ彼女が去ってしまったのか想像する）の後ろに without saying goodbye（さよならも言わずに）をつける（32番＝why、33番＝without）",
+   "source": "近大2012一般 前期A 1/28 英語 [B]（問32・33）",
+   "translation": "彼女がなぜさよならも言わずに行ってしまったのか彼には想像できない。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "imagine",
+    "why",
+    "she",
+    "left",
+    "without",
+    "saying"
+   ]
+  },
+  {
+   "answer": "No sooner had the professor entered the classroom than all the students stopped chatting.",
+   "before": "No sooner ",
+   "seq": [
+    "had",
+    "the professor",
+    "entered",
+    "the classroom",
+    "than",
+    "all"
+   ],
+   "after": " the students stopped chatting.",
+   "hint": "No sooner had 〜 than …（〜するやいなや…）の形。No sooner が前に出るので had the professor entered と倒置になる（34番＝the professor、35番＝than）",
+   "source": "近大2012一般 前期A 1/28 英語 [C]（問34・35）",
+   "translation": "教授が教室に入るやいなや，学生たちは皆おしゃべりをやめた。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "had",
+    "the professor",
+    "entered",
+    "the classroom",
+    "than",
+    "all"
+   ]
+  },
+  {
+   "answer": "I had no desire to attend what might be a useless training session.",
+   "before": "I had ",
+   "seq": [
+    "no",
+    "desire",
+    "to",
+    "attend",
+    "what",
+    "might be"
+   ],
+   "after": " a useless training session.",
+   "hint": "have no desire to do（〜したいとは思わない）の形。attend what might be 〜（役に立たないかもしれないものに出席する）と続ける（36番＝desire、37番＝what）",
+   "source": "近大2012一般 前期A 1/28 英語 [D]（問36・37）",
+   "translation": "私は，役に立ちそうにない練習に参加したいとは思わなかった。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "no",
+    "desire",
+    "to",
+    "attend",
+    "what",
+    "might be"
+   ]
+  }
+ ]
+}

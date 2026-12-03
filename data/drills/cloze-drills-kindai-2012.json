@@ -1,0 +1,172 @@
+{
+ "drills": [
+  {
+   "answer": "I failed my violin test at school last week.",
+   "choices": [
+    "I failed my violin test at school last week.",
+    "I'm going to write a piece of music next week.",
+    "The sound of my violin is very poor.",
+    "This music gives me a really bad headache."
+   ],
+   "reason": "落ち込んでいる理由を聞かれて答える場面。後ろで先生が「次のテストでそうならないよう、どう手伝おうか」と言っているので、「先週、学校のバイオリンのテストに落ちた」が入る。",
+   "sentence": "A: Hi, Carl. Come on in. Are you ready for today's lesson? B: No, Mr. Smith, not really. I'm feeling a little disappointed. A: Oh? What's the matter? B: ＿＿ A: How can I help you with your next one so it doesn't happen again?",
+   "source": "近大2012一般 前期A 1/28 英語 問1"
+  },
+  {
+   "answer": "I played for the city orchestra for four years.",
+   "choices": [
+    "I began playing the violin when I was two.",
+    "I got a lot of practice working as a music teacher.",
+    "I played for the city orchestra for four years.",
+    "I studied the violin with a teacher in the city."
+   ],
+   "reason": "後ろで「地域を代表するのは本当に名誉なことだったでしょうね」と言っているので、市のオーケストラで4年間演奏したという内容が入る。",
+   "sentence": "B: And, did you achieve it? A: Yes. As you know, ＿＿ B: It must have been a real honor to represent the community.",
+   "source": "近大2012一般 前期A 1/28 英語 問2"
+  },
+  {
+   "answer": "do you play any other musical instruments?",
+   "choices": [
+    "do you also play the flute and the guitar?",
+    "do you play any other musical instruments?",
+    "how long do you play the flute every day?",
+    "what time do you begin practicing music?"
+   ],
+   "reason": "後ろで数が「2つ（Two）」と答えられ、フルートとギターが挙げられているので、「他に楽器は弾きますか？」という質問が入る。",
+   "sentence": "B: So, Mr. Smith, ＿＿ A: Two. When I was young, I learned to play the flute and the guitar.",
+   "source": "近大2012一般 前期A 1/28 英語 問3"
+  },
+  {
+   "answer": "I may want to do something related to tourism.",
+   "choices": [
+    "I may want to do something related to tourism.",
+    "I might travel overseas after I finish school.",
+    "I'm just going to keep studying for a while.",
+    "I'm not really interested in getting a job."
+   ],
+   "reason": "後ろで「ホテルや旅行会社で働きたいということ？」と聞き返されているので、観光に関係する仕事をしたいという内容が入る。",
+   "sentence": "A: What are you going to do after graduation, Mike? B: I haven't thought much about it. ＿＿ A: Does that mean you might want to work in a hotel or a travel agency?",
+   "source": "近大2012一般 前期A 1/28 英語 問4"
+  },
+  {
+   "answer": "I'd prefer working in the tourism industry.",
+   "choices": [
+    "becoming a teacher sounds good to me.",
+    "I don't like either teaching or tourism.",
+    "I'd prefer working in the tourism industry.",
+    "it's possible I'll find a job in teaching."
+   ],
+   "reason": "後ろで「それなら、ホテルの仕事のほうが君にはいいかもしれない」と返されているので、観光業界で働くほうを好むという内容が入る。",
+   "sentence": "A: Well, if you like teaching, then you should do the extra year. B: Honestly, ＿＿ A: In that case, a job at a hotel might be better for you.",
+   "source": "近大2012一般 前期A 1/28 英語 問5"
+  },
+  {
+   "answer": "A car dealer and a bank have offered me employment.",
+   "choices": [
+    "A car dealer and a bank have offered me employment.",
+    "A clothing store has offered me a job with a great salary.",
+    "I've accepted a position as a teacher at an elementary school.",
+    "I've been accepted into a law school program."
+   ],
+   "reason": "後ろで「おめでとう！どちらの内定を受けるの？」「まだ決めていない」と続くので、自動車販売店と銀行の2社から内定をもらったという内容が入る。",
+   "sentence": "B: What about you? What do you want to do in the future? A: ＿＿ B: Congratulations! Which job offer will you accept? A: I haven't decided yet.",
+   "source": "近大2012一般 前期A 1/28 英語 問6"
+  },
+  {
+   "answer": "saying",
+   "choices": [
+    "having said",
+    "saying",
+    "to have said",
+    "to say"
+   ],
+   "reason": "avoid doing（〜するのを避ける）の形。avoid の後ろは動名詞 saying。",
+   "sentence": "You should avoid ＿＿ hurtful things to others.",
+   "source": "近大2012一般 前期A 1/28 英語 問13"
+  },
+  {
+   "answer": "how",
+   "choices": [
+    "how",
+    "that",
+    "what",
+    "whatever"
+   ],
+   "reason": "「どれほど一生懸命に働くか」は how hard。by の後ろに how ＋形容詞で始まる節が入る。",
+   "sentence": "I am amazed by ＿＿ hard Terry works for his company.",
+   "source": "近大2012一般 前期A 1/28 英語 問14"
+  },
+  {
+   "answer": "to return",
+   "choices": [
+    "return",
+    "returned",
+    "returning",
+    "to return"
+   ],
+   "reason": "make 人 do の受け身は be made to do。能動では消えていた to が受け身で復活するのがポイント。",
+   "sentence": "The students were made ＿＿ home early because of the approaching storm.",
+   "source": "近大2012一般 前期A 1/28 英語 問15"
+  },
+  {
+   "answer": "he seems to",
+   "choices": [
+    "he seems",
+    "he seems to",
+    "it seems him to",
+    "it seems to him"
+   ],
+   "reason": "seem to be（〜のようだ）の形。as he seems to be very tired で「彼はとても疲れているようだから」。",
+   "sentence": "We should give him a rest as ＿＿ be very tired.",
+   "source": "近大2012一般 前期A 1/28 英語 問16"
+  },
+  {
+   "answer": "was spent",
+   "choices": [
+    "have spent",
+    "spent",
+    "was spent",
+    "were spent"
+   ],
+   "reason": "主語の the money は単数扱いで、「（お金が）使われた」という受け身になる。was spent が入る。",
+   "sentence": "About two thirds of the money ＿＿ on travel.",
+   "source": "近大2012一般 前期A 1/28 英語 問17"
+  },
+  {
+   "answer": "been paid attention to",
+   "choices": [
+    "been paid attention",
+    "been paid attention to",
+    "been paying attention",
+    "paid attention to"
+   ],
+   "reason": "pay attention to 〜（〜に注意を払う）の受け身は be paid attention to。had never been paid attention to で「一度も聞いてもらえなかった」。to を落とさないのがポイント。",
+   "sentence": "I was often upset that my advice had never ＿＿ by my younger brother.",
+   "source": "近大2012一般 前期A 1/28 英語 問18"
+  },
+  {
+   "answer": "provided",
+   "choices": [
+    "even",
+    "nevertheless",
+    "otherwise",
+    "provided"
+   ],
+   "reason": "provided (that) 〜 は「〜するならば」という条件を表す接続詞。「一緒に行ってくれるなら式に行く」という意味になる。",
+   "sentence": "I will go to the ceremony, ＿＿ you come with me.",
+   "source": "近大2012一般 前期A 1/28 英語 問19"
+  },
+  {
+   "answer": "the impossible",
+   "choices": [
+    "an impossible",
+    "impossible",
+    "impossibly",
+    "the impossible"
+   ],
+   "reason": "attempt の目的語になる名詞が必要。the impossible（不可能なこと）という決まった言い方。",
+   "sentence": "Some may say that I am attempting ＿＿, but I do not agree.",
+   "source": "近大2012一般 前期A 1/28 英語 問20"
+  }
+ ]
+}

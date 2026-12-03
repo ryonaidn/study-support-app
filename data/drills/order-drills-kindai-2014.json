@@ -1,0 +1,108 @@
+{
+ "drills": [
+  {
+   "answer": "No matter how many attempts the patient made to get up, he always failed.",
+   "before": "No matter ",
+   "seq": [
+    "how",
+    "many",
+    "attempts",
+    "the patient",
+    "made to",
+    "get up"
+   ],
+   "after": ", he always failed.",
+   "hint": "No matter how many 〜（何度〜しても）という形。how many attempts の後ろに the patient made to get up と続ける（30番＝attempts、31番＝made to）",
+   "source": "近大2014一般 前期A 1/28 英語 [A]（問30・31）",
+   "translation": "その患者は何度となく起き上がることを試みたが、毎回うまくいかなかった。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "attempts",
+    "get up",
+    "how",
+    "made to",
+    "many",
+    "the patient"
+   ]
+  },
+  {
+   "answer": "If Mary had been available, I would have asked her to go to the meeting.",
+   "before": "If Mary had been available, I ",
+   "seq": [
+    "would",
+    "have",
+    "asked",
+    "her",
+    "to",
+    "go"
+   ],
+   "after": " to the meeting.",
+   "hint": "仮定法過去完了の主節は would have ＋過去分詞。ask 人 to do の形で asked her to go と続ける（32番＝have、33番＝to）",
+   "source": "近大2014一般 前期A 1/28 英語 [B]（問32・33）",
+   "translation": "もしメアリーが行くことができたなら、彼女に会議に行くように頼んだだろうに。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "asked",
+    "go",
+    "have",
+    "her",
+    "to",
+    "would"
+   ]
+  },
+  {
+   "answer": "I was instructed not to leave the luggage unattended on the bus by my boss.",
+   "before": "I was ",
+   "seq": [
+    "instructed",
+    "not to",
+    "leave",
+    "the luggage",
+    "unattended",
+    "on"
+   ],
+   "after": " the bus by my boss.",
+   "hint": "be instructed not to do（〜しないよう指示される）という受け身の形。leave the luggage unattended（荷物を放置する）と続ける（34番＝not to、35番＝unattended）",
+   "source": "近大2014一般 前期A 1/28 英語 [C]（問34・35）",
+   "translation": "私はバスの中に荷物を放置しないよう上司から指示された。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "instructed",
+    "leave",
+    "not to",
+    "on",
+    "the luggage",
+    "unattended"
+   ]
+  },
+  {
+   "answer": "We are all aware of the difficulty we must face to build a bridge between the two islands.",
+   "before": "We are all aware of ",
+   "seq": [
+    "the difficulty",
+    "we",
+    "must",
+    "face",
+    "to",
+    "build"
+   ],
+   "after": " a bridge between the two islands.",
+   "hint": "aware of the difficulty（直面する困難が分かっている）から始め、we must face to build a bridge と続ける（36番＝must、37番＝to）",
+   "source": "近大2014一般 前期A 1/28 英語 [D]（問36・37）",
+   "translation": "その2つの島の間に橋を建設する際に直面するはずの困難について、私たちは皆分かっている。",
+   "type": "並べ替え",
+   "unused": null,
+   "words": [
+    "build",
+    "face",
+    "must",
+    "the difficulty",
+    "to",
+    "we"
+   ]
+  }
+ ]
+}

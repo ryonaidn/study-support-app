@@ -1,0 +1,628 @@
+{
+ "drills": [
+  {
+   "answer": "I ate some eggs for breakfast at a restaurant.",
+   "choices": [
+    "A couple of days ago I had a hamburger at a café.",
+    "I ate some eggs for breakfast at a restaurant.",
+    "Today I made myself some spicy soup.",
+    "Yesterday I brought a sandwich with me."
+   ],
+   "reason": "A の「24時間もたっていない」「そこではよく食べるの？」という反応に合うのは、今朝レストランで食べたという内容。「数日前」の話や、家で作った料理は合わない。",
+   "sentence": "A: Oh, that's too bad. What have you eaten recently? B: Let me think. ＿＿ A: I see. Well, it's been less than twenty-four hours. Do you often eat there?",
+   "source": "近大2019一般 前期A 1/26 英語 問1"
+  },
+  {
+   "answer": "Then, it's likely you have the stomach flu.",
+   "choices": [
+    "I think it's something you ate yesterday.",
+    "Then, it's likely you have the stomach flu.",
+    "Then, you probably don't have anything serious.",
+    "You look tired, so you aren't getting enough rest."
+   ],
+   "reason": "後ろで B が「その通りかも。急速に広がっていると聞く」と言っている。「広がる」のは胃腸炎（stomach flu）のような感染症の話。",
+   "sentence": "A: I see. Well, it's been less than twenty-four hours. Do you often eat there? B: About once a month. I've never had a problem before. A: ＿＿ B: Yes, you're probably right. I hear it's spreading quickly.",
+   "source": "近大2019一般 前期A 1/26 英語 問2"
+  },
+  {
+   "answer": "I recommend these pills to relieve the stomach pain.",
+   "choices": [
+    "I can only give you something after you see a doctor.",
+    "I recommend these pills to relieve the stomach pain.",
+    "It would be a good idea to take your temperature.",
+    "You should try to get some sleep this evening."
+   ],
+   "reason": "後ろで B が「今夜の夕食の後に1錠飲めばいい？」と聞いているので、A が薬（pills）を渡したことが分かる。",
+   "sentence": "B: I will, and thanks for your help. Is there any medicine you can give me now? A: ＿＿ B: Should I take one after dinner tonight? A: Yes, after every meal and please be sure to tell the doctor that you took them.",
+   "source": "近大2019一般 前期A 1/26 英語 問3"
+  },
+  {
+   "answer": "I could only book it for five nights",
+   "choices": [
+    "I could only book it for five nights",
+    "I couldn't get a larger room for us",
+    "the reservation is just for ten days",
+    "there isn't any room service available"
+   ],
+   "reason": "後ろで B が「1週間泊まるけれど、週末は別の部屋に移る」と説明している。この部屋が取れたのは5泊だけだった、という内容が合う。",
+   "sentence": "A: Wow, this is a beautiful hotel room! Look at that ocean view. What a great surprise! B: I'm glad you like it. But, ＿＿ A: Really, honey, that's too bad. I thought we were staying for at least a week. B: Yes, we are staying for a week. But for the weekend we'll need to move to another room.",
+   "source": "近大2019一般 前期A 1/26 英語 問4"
+  },
+  {
+   "answer": "Does it have the same view of the ocean?",
+   "choices": [
+    "Are we able to see the mountains from the room?",
+    "Can we still use the swimming pool at the hotel?",
+    "Does it have the same view of the ocean?",
+    "Is there a large balcony where we can sit?"
+   ],
+   "reason": "後ろで B が「水は見えないけれど、バルコニーから山が見える」と答えている。No で始まる答えは、「海の眺めは同じ？」という質問へのもの。",
+   "sentence": "B: Yes, we are staying for a week. But for the weekend we'll need to move to another room. A: ＿＿ B: No, we can't see the water, but we can see the mountains from the balcony.",
+   "source": "近大2019一般 前期A 1/26 英語 問5"
+  },
+  {
+   "answer": "There's only tea and snacks in this bag.",
+   "choices": [
+    "Here it is, so I'll put it on the bed for you.",
+    "I'll take a look in the larger suitcase.",
+    "It's missing from the bigger suitcase.",
+    "There's only tea and snacks in this bag."
+   ],
+   "reason": "後ろで A が「そこに入れたはず。大きなスーツケースを見て」と言っているので、そのバッグには水着がなかったことが分かる。",
+   "sentence": "A: Yes, that would be a fantastic idea! Could you give me my swimsuit? It's in that bag. B: Let me see. ＿＿ A: I'm sure I put it in there. Can you check the bigger suitcase? B: Oh, it's right here in the side pocket!",
+   "source": "近大2019一般 前期A 1/26 英語 問6"
+  },
+  {
+   "answer": "to phone",
+   "choices": [
+    "be phoning",
+    "phone",
+    "to phone",
+    "to phoning"
+   ],
+   "reason": "forget to do で「〜するのを忘れる」。forget doing は「〜したことを忘れる」なので、明日の朝の予定には to phone が入る。",
+   "sentence": "Do not forget ＿＿ Donald tomorrow morning!",
+   "source": "近大2019一般 前期A 1/26 英語 問13"
+  },
+  {
+   "answer": "in",
+   "choices": [
+    "by",
+    "in",
+    "over",
+    "till"
+   ],
+   "reason": "「3年ぶりに」は for the first time in three years と言う決まった形。",
+   "sentence": "I am visiting my hometown tomorrow for the first time ＿＿ three years.",
+   "source": "近大2019一般 前期A 1/26 英語 問14"
+  },
+  {
+   "answer": "that",
+   "choices": [
+    "how",
+    "that",
+    "what",
+    "when"
+   ],
+   "reason": "the thing の後ろに関係代名詞 that が続き、made の主語になる。what は先行詞がある文では使えない。",
+   "sentence": "I cannot imagine the thing ＿＿ made Mary get angry yesterday.",
+   "source": "近大2019一般 前期A 1/26 英語 問15"
+  },
+  {
+   "answer": "some",
+   "choices": [
+    "any",
+    "each",
+    "every",
+    "some"
+   ],
+   "reason": "「どこか〜で」は some 〜 or another という決まった言い方。",
+   "sentence": "I purchased this hand-knitted scarf in ＿＿ secondhand clothing shop or another.",
+   "source": "近大2019一般 前期A 1/26 英語 問16"
+  },
+  {
+   "answer": "will have finished",
+   "choices": [
+    "am finishing",
+    "finish",
+    "have finished",
+    "will have finished"
+   ],
+   "reason": "「あなたが戻ってくるまでには〜し終えているだろう」は未来完了形 will have finished。by the time の後ろが現在形（come back）なのもヒント。",
+   "sentence": "I ＿＿ making a copy of the document by the time you come back.",
+   "source": "近大2019一般 前期A 1/26 英語 問17"
+  },
+  {
+   "answer": "no knowing",
+   "choices": [
+    "no knowing",
+    "no known",
+    "not known",
+    "not to know"
+   ],
+   "reason": "There is no knowing 〜 は「〜かどうか分からない」という決まった言い方。",
+   "sentence": "There is ＿＿ whether John might have survived if he had had proper assistance.",
+   "source": "近大2019一般 前期A 1/26 英語 問18"
+  },
+  {
+   "answer": "walking",
+   "choices": [
+    "be walking",
+    "to walk",
+    "walked",
+    "walking"
+   ],
+   "reason": "have + 人 + -ing で「（人を）〜できる状態にする」という意味。「また歩けるようにします」という文になる。",
+   "sentence": "We will soon have you ＿＿ again, and you will be able to go home.",
+   "source": "近大2019一般 前期A 1/26 英語 問19"
+  },
+  {
+   "answer": "as",
+   "choices": [
+    "as",
+    "much",
+    "such",
+    "well"
+   ],
+   "reason": "just as successful で「ちょうど同じくらい成功する」という意味になる。",
+   "sentence": "Rob's first novel was in the best-seller list last year, and he hopes the second one will be just ＿＿ successful.",
+   "source": "近大2019一般 前期A 1/26 英語 問20"
+  },
+  {
+   "answer": "I don't want to move again",
+   "choices": [
+    "dad prefers the fifth floor apartment",
+    "I don't want to move again",
+    "I like living on the third floor",
+    "this is my first time to move"
+   ],
+   "reason": "後ろで B が「前回の引っ越し」の話をしているので、「また引っ越したくない」という気持ちが入る。again（また）が手がかり。",
+   "sentence": "A: I'm going to miss this neighborhood. I don't want to move to a new area. B: Dad needs to live closer to work. It takes him two hours to drive there now. A: I know, but ＿＿. B: Well, last time we only moved from the third to the fifth floor of the same building.",
+   "source": "近大2019一般 前期A 1/27 英語 問1"
+  },
+  {
+   "answer": "Do you want me to put these plates into this box?",
+   "choices": [
+    "Are these your classic comic books and magazines?",
+    "Can I use these boxes and tape for packaging?",
+    "Do you want me to put these plates into this box?",
+    "Shall I pack these expensive clothes into these bags?"
+   ],
+   "reason": "後ろで B が「昨日1つ落として粉々に割った」「新聞紙で包んで」と言っている。割れるものは皿（plates）なので、皿を箱に入れるか聞く内容が入る。",
+   "sentence": "A: I don't know where to begin. ＿＿ B: Yes, but be careful! I dropped one yesterday, and it smashed into tiny pieces. Could you wrap them in newspaper?",
+   "source": "近大2019一般 前期A 1/27 英語 問2"
+  },
+  {
+   "answer": "Please put it on the front seat of our van.",
+   "choices": [
+    "Could you let the moving company take it?",
+    "Let's take the computer with us on the subway.",
+    "Please put it on the front seat of our van.",
+    "Why don't we put it in the trunk of the car?"
+   ],
+   "reason": "後ろで A が「運転中に私が持っている」と言っている。助手席（front seat）に置けば隣で持っていられる。トランクでは持てない。",
+   "sentence": "A: OK, I can do that. And, where do you want me to put your laptop computer? B: ＿＿ A: That's a good idea. I can hold it while you drive.",
+   "source": "近大2019一般 前期A 1/27 英語 問3"
+  },
+  {
+   "answer": "What does he like to listen to?",
+   "choices": [
+    "Can I show you our opera music section?",
+    "Do you know any classical musicians?",
+    "What classical music do you like?",
+    "What does he like to listen to?"
+   ],
+   "reason": "後ろで B がお父さんの好み（オペラやクラシック）を答えているので、「お父さんは何を聴くのが好きですか」という質問が入る。",
+   "sentence": "A: Hello. May I help you? B: Thank you. I'm looking for some CDs for my father. It's his birthday. A: I see. ＿＿ B: Well, do you have any opera music? He loves that and other kinds of classical music.",
+   "source": "近大2019一般 前期A 1/27 英語 問4"
+  },
+  {
+   "answer": "I'm not sure, so I'll need to do a search on our computer",
+   "choices": [
+    "I'm not sure, so I'll need to do a search on our computer",
+    "I'm really sorry to say we don't have any live concert music",
+    "we have many live concert CDs, and they're all on that shelf",
+    "we're sold out of that music, so you'll have to wait a week"
+   ],
+   "reason": "後ろで B が「少しくらい待つのは構わない」と言っている。「コンピュータで検索するので待ってほしい」という内容が合う。",
+   "sentence": "B: Thank you. Do you have any live symphony concert music? A: Actually, ＿＿. B: Oh, I don't mind waiting for a moment. Can you also check for Mozart CDs?",
+   "source": "近大2019一般 前期A 1/27 英語 問5"
+  },
+  {
+   "answer": "He'll be very happy if I get him four discs.",
+   "choices": [
+    "Actually, I'll buy only one CD today.",
+    "He'll be very happy if I get him four discs.",
+    "I think I'll come back tomorrow for the sale.",
+    "I'd like to get the twenty percent discount."
+   ],
+   "reason": "後ろで A が「2枚より多く買うと20%引きになる」と言っている。4枚買うという答えなら、その説明につながる。",
+   "sentence": "A: I'm certain you'll find Mozart in that corner. And, how many CDs will you be purchasing? B: ＿＿ A: Then, you'll get twenty percent off. Only today there is a sale for shoppers who buy more than two CDs.",
+   "source": "近大2019一般 前期A 1/27 英語 問6"
+  },
+  {
+   "answer": "Knowing",
+   "choices": [
+    "Being known",
+    "Knowing",
+    "To be known",
+    "To know"
+   ],
+   "reason": "「しばらく通院できないと知って」という分詞構文。主語の Tom が「知る」側なので Knowing that 〜 が入る。",
+   "sentence": "＿＿ that he will not be able to visit the clinic for a while, Tom requested the doctor to write a prescription for four weeks.",
+   "source": "近大2019一般 前期A 1/27 英語 問13"
+  },
+  {
+   "answer": "told",
+   "choices": [
+    "are told",
+    "be told",
+    "have been told",
+    "told"
+   ],
+   "reason": "would rather you 〜 の後ろは過去形を使う決まり（仮定法）。「率直に言ってほしい」ので told が入る。",
+   "sentence": "I would rather you ＿＿ me frankly what you think.",
+   "source": "近大2019一般 前期A 1/27 英語 問14"
+  },
+  {
+   "answer": "be given",
+   "choices": [
+    "be given",
+    "gave",
+    "to be given",
+    "were given"
+   ],
+   "reason": "propose that 〜 の後ろは (should) be 〜 と動詞の原形を使う決まり。部門が「優先権を与えられる」ので受け身の原形 be given が入る。",
+   "sentence": "The committee proposed that the marketing department ＿＿ priority.",
+   "source": "近大2019一般 前期A 1/27 英語 問15"
+  },
+  {
+   "answer": "Whichever",
+   "choices": [
+    "Any",
+    "The",
+    "Which",
+    "Whichever"
+   ],
+   "reason": "「どちらのチームが〜しても」の Whichever team が、文全体の主語になる形。",
+   "sentence": "＿＿ team scores another goal moves on to the championship match.",
+   "source": "近大2019一般 前期A 1/27 英語 問16"
+  },
+  {
+   "answer": "could we afford",
+   "choices": [
+    "could we afford",
+    "should we be afforded",
+    "we could be afforded",
+    "we should afford"
+   ],
+   "reason": "Only 〜 が文頭に出た倒置文で、could we afford と助動詞が主語の前に出る。afford to do（〜する余裕がある）の形。",
+   "sentence": "Only by working extremely long and hard ＿＿ to get three meals a day.",
+   "source": "近大2019一般 前期A 1/27 英語 問17"
+  },
+  {
+   "answer": "Should",
+   "choices": [
+    "Could",
+    "Might",
+    "Should",
+    "Would"
+   ],
+   "reason": "「万一〜なら」は Should you 〜 と、if を省略して倒置で表す決まった形。",
+   "sentence": "＿＿ you be in trouble, please do not hesitate to ask me.",
+   "source": "近大2019一般 前期A 1/27 英語 問18"
+  },
+  {
+   "answer": "were never to meet",
+   "choices": [
+    "never meeting",
+    "never to meet",
+    "were never met",
+    "were never to meet"
+   ],
+   "reason": "「二度と会うことはない運命だった」は be to の形で were never to meet。過去の時点から見た未来の出来事を表す。",
+   "sentence": "I said goodbye to my best friend, not aware that we ＿＿ again.",
+   "source": "近大2019一般 前期A 1/27 英語 問19"
+  },
+  {
+   "answer": "disguised",
+   "choices": [
+    "disguised",
+    "disguising",
+    "to disguise",
+    "to disguising"
+   ],
+   "reason": "「老婆に変装して」は disguised as 〜 という決まった形。彼は「変装した」状態で逃げたので過去分詞 disguised が入る。",
+   "sentence": "He is considered to have fled the crime scene ＿＿ as an old woman.",
+   "source": "近大2019一般 前期A 1/27 英語 問20"
+  },
+  {
+   "answer": "she has to leave school at the end of the year",
+   "choices": [
+    "she has to leave school at the end of the year",
+    "she is going to be transferred to another high school next year",
+    "she'll continue to teach here for another two years",
+    "she'll need to teach until next year even though she wants to retire"
+   ],
+   "reason": "後ろに「ちょうど定年退職の年齢に達した」とあるので、年度末で学校を去らなければならない、という内容が入る。",
+   "sentence": "A: By the way, have you heard the news about her? B: No, I haven't. I hope nothing bad has happened. Is she OK? A: She's fine, but ＿＿. She just reached the retirement age. B: That's too bad. She's my favorite teacher, and I'm really going to miss her.",
+   "source": "近大2019一般 前期B 2/13 英語 問1"
+  },
+  {
+   "answer": "spent a lot of her vacations here at school with the band",
+   "choices": [
+    "hardly spent any time at school with the band",
+    "should've spent more time here when she had the chance",
+    "spent a lot of her vacations here at school with the band",
+    "spent most of her weekends at home with her children"
+   ],
+   "reason": "後ろに「今も土日のほとんどに来ている」とある。休暇の多くを学校でバンドと過ごした、という内容が合う。",
+   "sentence": "A: It's going to be a big shock for her next year when she stops teaching. B: I know what you mean. The school band was a big part of her life. A: She ＿＿. And she still comes in most Saturdays and Sundays.",
+   "source": "近大2019一般 前期B 2/13 英語 問2"
+  },
+  {
+   "answer": "She's been a member of a folk band for many years, hasn't she?",
+   "choices": [
+    "Doesn't she like going to that folk music festival downtown?",
+    "Doesn't she sometimes perform as a solo folk artist?",
+    "She's been a member of a folk band for many years, hasn't she?",
+    "She's finally going to form a folk band in retirement, isn't she?"
+   ],
+   "reason": "後ろで A がバンド名まで挙げて同意している。「長年フォークバンドのメンバーだよね」という確認が入る。",
+   "sentence": "B: I wonder what she's going to do with all of her free time next year. A: I know she plays the acoustic guitar because I've heard her play it. B: ＿＿ A: Yeah, and it's pretty good. It's called “Folksy Singers,” and she's the lead guitarist and sings background vocals, too.",
+   "source": "近大2019一般 前期B 2/13 英語 問3"
+  },
+  {
+   "answer": "How was your overseas flight from Los Angeles to Osaka?",
+   "choices": [
+    "Did your luggage arrive in Osaka when you transferred flights?",
+    "How was your overseas flight from Los Angeles to Osaka?",
+    "You had a one-hour train ride from the airport into Osaka, didn't you?",
+    "What did you think of the short bus ride from Osaka airport?"
+   ],
+   "reason": "後ろで A が映画や食事について答えているので、飛行機がどうだったかという質問が入る。",
+   "sentence": "A: Well, I've been in Japan now for a week, and everything is going great. B: ＿＿ A: It wasn't bad. I was able to watch a few movies, and the meals were good.",
+   "source": "近大2019一般 前期B 2/13 英語 問4"
+  },
+  {
+   "answer": "Luckily, my homestay father is a professional cook in a restaurant.",
+   "choices": [
+    "And my homestay mother is really great in the kitchen.",
+    "Breakfast and lunch are provided, but I have to buy my own dinner.",
+    "Luckily, my homestay father is a professional cook in a restaurant.",
+    "My homestay parents are working, so I've been eating instant food."
+   ],
+   "reason": "後ろで A が「彼（he）がパスタやシチューも作ってくれた」と言っている。その彼が料理人だという内容が合う。",
+   "sentence": "B: I suppose you don't have any more jet lag. So, how's your living situation? A: I'm living with a young couple with two young kids. ＿＿ B: What do you eat mostly, Japanese or Western food? A: Mostly Japanese, but he's also made pasta and stew for dinner.",
+   "source": "近大2019一般 前期B 2/13 英語 問5"
+  },
+  {
+   "answer": "How are your language classes going?",
+   "choices": [
+    "Have you made any friends at your university yet?",
+    "How are your language classes going?",
+    "What do you think of your Japanese teachers?",
+    "What exactly will you be studying?"
+   ],
+   "reason": "後ろで A が「明日始まる」と答えている。始まるのは語学の授業なので、その質問が入る。",
+   "sentence": "B: You're too thin anyway, so that'll be good for you. ＿＿ A: They'll begin tomorrow. But I've already met my teachers, and I think I'll really like Tanaka-sensei.",
+   "source": "近大2019一般 前期B 2/13 英語 問6"
+  },
+  {
+   "answer": "mine",
+   "choices": [
+    "me",
+    "mine",
+    "my",
+    "myself"
+   ],
+   "reason": "of mine は「私の〜のうち」という意味の決まった形（二重所有格）。my は of の後ろに置けない。",
+   "sentence": "Two uncles of ＿＿ living in America gave me some suggestions before I decided where to stay in New York.",
+   "source": "近大2019一般 前期B 2/13 英語 問13"
+  },
+  {
+   "answer": "while",
+   "choices": [
+    "during",
+    "over",
+    "to",
+    "while"
+   ],
+   "reason": "「滞在している間」は while staying と表す。during は後ろに名詞が必要。",
+   "sentence": "Here are a few ideas of what you can do ＿＿ staying in Osaka.",
+   "source": "近大2019一般 前期B 2/13 英語 問14"
+  },
+  {
+   "answer": "so",
+   "choices": [
+    "or",
+    "otherwise",
+    "so",
+    "such"
+   ],
+   "reason": "so that の that が省略された形で、「〜できるように」という目的を表す。",
+   "sentence": "He studies hard ＿＿ he may enter one of the finest universities in Japan.",
+   "source": "近大2019一般 前期B 2/13 英語 問15"
+  },
+  {
+   "answer": "What",
+   "choices": [
+    "How",
+    "How much",
+    "What",
+    "What kind of"
+   ],
+   "reason": "感嘆文で後ろに名詞が来るので What + 形容詞 + 名詞 の形になる。",
+   "sentence": "＿＿ nice furniture, clocks, and paintings you have in your apartment!",
+   "source": "近大2019一般 前期B 2/13 英語 問16"
+  },
+  {
+   "answer": "won't",
+   "choices": [
+    "aren't",
+    "don't",
+    "haven't",
+    "won't"
+   ],
+   "reason": "依頼の命令文の付加疑問は won't you が定番の形。",
+   "sentence": "Please ask your mother to visit me in the near future, ＿＿ you?",
+   "source": "近大2019一般 前期B 2/13 英語 問17"
+  },
+  {
+   "answer": "played",
+   "choices": [
+    "play",
+    "played",
+    "playing",
+    "to play"
+   ],
+   "reason": "バイオリンは演奏される側なので、hear + 物 + 過去分詞の形になる。",
+   "sentence": "Midori is a famous international violinist, and I have never heard the violin ＿＿ so beautifully.",
+   "source": "近大2019一般 前期B 2/13 英語 問18"
+  },
+  {
+   "answer": "was a large",
+   "choices": [
+    "was a large",
+    "was a lot of",
+    "were many",
+    "were much"
+   ],
+   "reason": "audience は a large audience の形で「大きな聴衆」と表す。",
+   "sentence": "There ＿＿ audience in the reception hall for an international conference.",
+   "source": "近大2019一般 前期B 2/13 英語 問19"
+  },
+  {
+   "answer": "should have hidden",
+   "choices": [
+    "had better hide",
+    "have to hide",
+    "ought to hide",
+    "should have hidden"
+   ],
+   "reason": "should have + 過去分詞で「〜すべきだったのに（しなかった）」という過去への後悔を表す。",
+   "sentence": "I ＿＿ the letter from my aunt before my mother read it.",
+   "source": "近大2019一般 前期B 2/13 英語 問20"
+  },
+  {
+   "answer": "I'd like to get the exact same ones if possible.",
+   "choices": [
+    "Any brand is OK if they are a size 34 and fit me well.",
+    "I was thinking of the new lightweight one with a hood.",
+    "I'd like to get the exact same ones if possible.",
+    "Yes, I'd like the same brand but with long sleeves."
+   ],
+   "reason": "「今はいているのと同じブランドがいいか」と聞かれ、後ろで店員が「それは日曜までセール中」と答えている。「まったく同じものがほしい」が合う。サイズ34と言い切る選択肢は、後の「サイズが分からない」という発言と食い違う。",
+   "sentence": "A: Do you want the same brand as the ones you're wearing now? B: ＿＿ A: We are having a sale on those through Sunday. What's your size?",
+   "source": "近大2019一般 前期B 2/14 英語 問1"
+  },
+  {
+   "answer": "You know, it's so old and faded that I can't read it.",
+   "choices": [
+    "I don't need to check it because I know your size.",
+    "The ones you're wearing look great so let's try the same size.",
+    "The tag says your waist is 36 inches and the length is 34 inches.",
+    "You know, it's so old and faded that I can't read it."
+   ],
+   "reason": "タグを見てほしいと頼まれた店員の返事。後ろで客が「ジャケットを脱ぐので測ってください」と言っているので、タグが古くて色あせていて読めない、という内容が入る。",
+   "sentence": "B: I'm not really sure. Maybe you can check the tag on these. A: ＿＿ B: In that case, I'd better take off my down jacket so you can measure me.",
+   "source": "近大2019一般 前期B 2/14 英語 問2"
+  },
+  {
+   "answer": "How much do I have to pay for these?",
+   "choices": [
+    "How much are you going to spend for them?",
+    "How much do I have to pay for these?",
+    "What's the discount going to be after this weekend?",
+    "What's the price of these when not on sale?"
+   ],
+   "reason": "後ろで店員が「セール中なので100ドル以下で買えます」と金額に答え、客も「予算内だ」と返している。金額を尋ねる「いくら払えばいいですか」が入る。",
+   "sentence": "B: That's great. ＿＿ A: You'll be able to get them for under $100 since they're on sale. B: Luckily, that's well within my budget.",
+   "source": "近大2019一般 前期B 2/14 英語 問3"
+  },
+  {
+   "answer": "still thinks he can drive safely around town",
+   "choices": [
+    "does very little around the house",
+    "only watches TV from morning until night",
+    "still thinks he can drive safely around town",
+    "stopped working, so I think he's bored"
+   ],
+   "reason": "祖父は耳も目も良くないのに、後ろで「彼にとっても歩行者にとっても危険だ」という反応が返ってくる。「まだ安全に運転できると思っている」が入る。",
+   "sentence": "B: My grandfather doesn't hear or see so well. And he ＿＿. A: That sounds pretty dangerous for him and the pedestrians there.",
+   "source": "近大2019一般 前期B 2/14 英語 問4"
+  },
+  {
+   "answer": "drive my grandparents around town whenever needed",
+   "choices": [
+    "clean their house several times a week",
+    "drive my grandparents around town whenever needed",
+    "prepare healthy meals for my grandparents",
+    "work in the garden and do some light maintenance"
+   ],
+   "reason": "雇った人の仕事を尋ねる場面。後ろで「祖父母や道路のほかの人にとってもずっと安全になる」と言っているので、運転の手伝いだと分かる。",
+   "sentence": "A: What are these people going to do? B: I know one of them will ＿＿. But I'm not sure about the other.",
+   "source": "近大2019一般 前期B 2/14 英語 問6"
+  },
+  {
+   "answer": "such",
+   "choices": [
+    "in",
+    "on",
+    "so",
+    "such"
+   ],
+   "reason": "be such that 〜 で「とても〜なので…」という結果を表す。so の後ろには形容詞が必要だが、ここにはないので such が入る。",
+   "sentence": "A diamond is ＿＿ that it can be used to polish or cut all hard materials.",
+   "source": "近大2019一般 前期B 2/14 英語 問13"
+  },
+  {
+   "answer": "every few",
+   "choices": [
+    "a few",
+    "almost a few",
+    "every few",
+    "quite a few"
+   ],
+   "reason": "every few days で「数日ごとに」という頻度を表す決まった言い方。a few days は「数日間」という期間になる。",
+   "sentence": "My grandfather goes to karaoke with his friends ＿＿ days.",
+   "source": "近大2019一般 前期B 2/14 英語 問14"
+  },
+  {
+   "answer": "examined",
+   "choices": [
+    "examine",
+    "examined",
+    "examining",
+    "to examine"
+   ],
+   "reason": "have＋物＋過去分詞で「〜してもらう」という形。目を医者に診てもらうので examined が入る。",
+   "sentence": "I had better have my eyes ＿＿ by the doctor because I cannot read the small print in the newspaper.",
+   "source": "近大2019一般 前期B 2/14 英語 問16"
+  },
+  {
+   "answer": "any",
+   "choices": [
+    "any",
+    "most",
+    "no",
+    "some"
+   ],
+   "reason": "hardly は「ほとんど〜ない」という否定の意味を持つ語なので、some ではなく any を使う。",
+   "sentence": "There was hardly ＿＿ food left in the refrigerator in our house.",
+   "source": "近大2019一般 前期B 2/14 英語 問19"
+  },
+  {
+   "answer": "to work with",
+   "choices": [
+    "in working",
+    "in working with",
+    "to work",
+    "to work with"
+   ],
+   "reason": "「人＋be difficult to 〜」で「〜しにくい」。work は with が必要な動詞（work with 人）なので、to work with が入る。",
+   "sentence": "Tommy is difficult ＿＿ because he is a very strict person.",
+   "source": "近大2019一般 前期B 2/14 英語 問20"
+  }
+ ]
+}
