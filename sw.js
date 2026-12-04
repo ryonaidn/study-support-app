@@ -2,7 +2,7 @@
    方針: アプリ本体（HTML/CSS/JS）はキャッシュ優先、データJSONは
    ネットワーク優先→失敗時キャッシュ（stale-while-revalidate相当）。
    データ更新時は CACHE_VER を上げることで全キャッシュを入れ替える。 */
-const CACHE_VER = "ssa-v1.7.0";
+const CACHE_VER = "ssa-v1.9.0";
 const CORE = [
   "./", "./index.html", "./app.js", "./features.js", "./style.css",
   "./data/catalog.json", "./data/expl-index.json", "./data/drills-index.json",

@@ -227,3 +227,87 @@ body.onehand nav.tabs{position:fixed;left:0;right:0;bottom:0;top:auto;background
 body.onehand .wrap{padding-bottom:120px}
 body.onehand .big-btn{padding:14px 22px;font-size:1.05rem}
 body.onehand .btn-row{justify-content:center}
+
+/* 模試フォーム・距離表示（おすすめ13） */
+.mock-form{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.mock-form input,.mock-form select{font-family:inherit;font-size:.95rem;padding:7px 10px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.mock-subj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mock-subj{border:2px solid var(--line);border-radius:12px;padding:8px}
+.mock-subj b{display:block;margin-bottom:6px}
+.mock-subj .row{display:flex;gap:6px;align-items:center}
+.mock-subj input{width:64px}
+.mock-dist{border-left:5px solid var(--accent,#f90);padding:6px 10px;margin:8px 0;background:rgba(255,159,28,.07);border-radius:0 10px 10px 0}
+.mock-row{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;border-bottom:1px dashed var(--line);padding:7px 0}
+.mock-row .grow{flex:1;min-width:180px}
+/* 消化率マップ（おすすめ34） */
+.xmap-wrap{overflow-x:auto;margin:8px 0 14px}
+table.xmap{border-collapse:collapse;font-size:.82rem;min-width:520px}
+table.xmap th,table.xmap td{border:1.5px solid var(--line);padding:5px;vertical-align:top}
+table.xmap th{background:rgba(255,159,28,.12);white-space:nowrap}
+.xmap-chip{display:inline-block;margin:2px;padding:4px 8px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit;font-size:.78rem;cursor:pointer;line-height:1.25;text-align:left}
+.xmap-chip.done{background:#e2543e;border-color:#e2543e;color:#fff}
+.xmap-chip.done.mid{background:#ff9f1c;border-color:#ff9f1c;color:#fff}
+.xmap-chip small{display:block;font-size:.68rem;opacity:.85}
+.xmap-rate{font-weight:700}
+
+/* ============ デザイン刷新 v1.9（紙のような落ち着いた雰囲気へ） ============ */
+:root{
+  --bg:#f5f1e8; --card:#fffdf7; --ink:#2e2a24; --muted:#6f675a;
+  --math:#a8503c; --chem:#3e7d5f; --eng:#3d5a80; --jpn:#77556e;
+  --line:#ddd2bd; --accent:#33526b; --ok:#3e7d5f; --ng:#a8503c;
+}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;
+  line-height:1.85;font-size:1.02rem;letter-spacing:.01em}
+header.site{text-align:left;padding:18px 2px 2px}
+header.site h1,.card h2,section.blk h2,.group-title,.trend-subj{
+  font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","Noto Serif JP",serif;font-weight:600}
+header.site h1{font-size:1.55rem;letter-spacing:.04em}
+.card h2{font-size:1.18rem;padding-bottom:7px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:18px 20px;margin:16px 0;box-shadow:0 1px 3px rgba(62,50,32,.05)}
+.card.accent-top{border-top:3px solid var(--accent)}
+section.blk{border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px rgba(62,50,32,.05)}
+section.blk h2{border-bottom:1px solid var(--line)}
+nav.tabs{justify-content:flex-start;gap:2px;border-bottom:1px solid var(--line);padding-bottom:6px}
+nav.tabs button{border:none;background:transparent;border-radius:0;padding:5px 12px;font-size:.95rem}
+nav.tabs button.on{background:transparent;border-bottom:3px solid var(--accent);color:var(--ink);font-weight:700}
+.big-btn{background:var(--accent);border-radius:8px;padding:8px 18px;font-weight:600;box-shadow:none}
+.big-btn.sub{background:transparent;border:1px solid var(--line);color:var(--ink)}
+button.card-link,.card-link{border:1px solid var(--line);border-radius:10px;border-top:3px solid var(--accent);box-shadow:0 1px 3px rgba(62,50,32,.05)}
+.card-link:hover{transform:none;box-shadow:0 2px 8px rgba(62,50,32,.10)}
+.set-btn{background:var(--card);border:1px solid var(--line);border-radius:8px}
+.set-btn:hover{border-color:var(--accent)}
+.uni-bar{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.uni-check input{accent-color:var(--accent)}
+.cd{background:#faf6ec;border:1px solid var(--line);border-radius:10px}
+.cd-days{color:var(--math)}
+.flashcard{background:#faf6ec;border:1px solid var(--line);border-radius:10px}
+.score-box{background:#faf6ec;border:1px solid var(--line);border-radius:10px}
+.chip{background:#faf6ec;border:1px solid var(--line)}
+.chip.self{background:#f6e8e2}
+.words .word{background:#faf6ec;border:1px solid var(--line);border-radius:6px}
+.passage{background:#fffefa;border:1px solid var(--line);border-radius:8px;line-height:1.9}
+.q-no{background:var(--accent);border-radius:5px}
+.ans-chip{background:var(--eng);border-radius:5px}
+details.ans summary{background:var(--eng);border-radius:6px;padding:2px 12px}
+details.ans .ans-body{background:#f4f2ea;border-radius:8px}
+ol.choices button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+ol.choices button.sel{background:#e9eef3}
+ol.choices button.right{background:#e9f2ec}
+ol.choices button.wrong{background:#f7ebe7}
+.ck-cell{border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.ck-cell.right{background:#e9f2ec}
+.ck-cell.wrong{background:#f7ebe7}
+.picks button{border:1px solid var(--line);background:var(--card);border-radius:6px}
+.picks button.cur{background:#e9eef3}
+select{border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.app-link{background:var(--accent);border-radius:8px}
+.item.uni-on{background:#faf6ec}
+.mock-subj{border:1px solid var(--line);border-radius:8px}
+.mock-dist{border-left:3px solid var(--accent);background:rgba(51,82,107,.05);border-radius:0 8px 8px 0}
+table.xmap th{background:rgba(51,82,107,.07)}
+.xmap-chip{border:1px solid var(--line);border-radius:8px}
+.xmap-chip.done{background:#a8503c;border-color:#a8503c}
+.xmap-chip.done.mid{background:#c07f3e;border-color:#c07f3e}
+.mock-form input,.mock-form select{border:1px solid var(--line);border-radius:8px}
+footer.site{border-top:1px solid var(--line);padding-top:14px;margin-top:36px}

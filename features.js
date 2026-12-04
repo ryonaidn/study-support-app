@@ -958,7 +958,7 @@ checkSet = function () {
     stopExamTimer();
     const r = lsGet("ghResume.v1", {}); delete r.exam; lsSet("ghResume.v1", r);
   }
-  drawReviewHome(); drawAlert(); drawBadges(); drawGraph(); drawWeekly();
+  drawReviewHome(); drawAlert(); drawBadges(); drawGraph(); drawWeekly(); drawExamMap();
 };
 
 /* 本番モード（機能3）・見直しフラグ（34）・マークシート（35）・時間配分（37） */
@@ -1514,3 +1514,317 @@ const vtWait = setInterval(() => {
   if (drillsIndex && $("#vt-home")) { clearInterval(vtWait); drawVtHome(); }
 }, 400);
 setTimeout(() => clearInterval(vtWait), 20000);
+
+/* ---------- 模試の結果記録と志望校までの距離（おすすめ13） ---------- */
+const MOCK_SUBJECTS = ["英語", "数学", "化学", "物理", "生物", "国語"];
+const mockGet = () => lsGet("ghMockResults.v1", []);
+function mockFullTotals(r) {
+  let t = 0, m = 0, any = false;
+  MOCK_SUBJECTS.forEach((s) => { const v = (r.subjects || {})[s]; if (v && typeof v.score === "number" && v.max > 0) { t += v.score; m += v.max; any = true; } });
+  return any ? { total: t, max: m } : null;
+}
+function mockScoreTotal(r) {
+  let t = 0, any = false;
+  MOCK_SUBJECTS.forEach((s) => { const v = (r.subjects || {})[s]; if (v && typeof v.score === "number") { t += v.score; any = true; } });
+  return any ? t : null;
+}
+function parseMinScore(pd) {
+  if (!pd || !pd.minScore) return null;
+  const m = String(pd.minScore).match(/([\d.]+)\s*点\s*／\s*([\d.]+)\s*点/);
+  return m ? { min: parseFloat(m[1]), full: parseFloat(m[2]) } : null;
+}
+function latestFullMock() {
+  const list = mockGet().filter((r) => mockFullTotals(r));
+  if (!list.length) return null;
+  return list.slice().sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.id).localeCompare(String(b.id))).slice(-1)[0];
+}
+function mockLowSubjects() {
+  const agg = {};
+  mockGet().forEach((r) => MOCK_SUBJECTS.forEach((s) => { const v = (r.subjects || {})[s]; if (v && typeof v.score === "number" && v.max > 0) { agg[s] = agg[s] || { sc: 0, mx: 0 }; agg[s].sc += v.score; agg[s].mx += v.max; } }));
+  return Object.keys(agg).filter((s) => agg[s].mx > 0 && agg[s].sc / agg[s].mx < 0.6).map((s) => ({ subject: s, rate: agg[s].sc / agg[s].mx }));
+}
+function drawMock() {
+  const host = $("#mock-view"); if (!host) return;
+  const list = mockGet().slice().sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id)));
+  let html = "";
+  /* 距離表示 */
+  const latest = latestFullMock();
+  html += `<h3 class="group-title">🎯 志望校までの距離（目安）</h3>`;
+  if (!latest) {
+    html += `<p class="muted">科目ごとの得点と<b>満点</b>を入力した模試を記録すると、ここに選んだ大学の合格最低点までの距離（目安）が出ます。</p>`;
+  } else {
+    const ft = mockFullTotals(latest);
+    const rate = ft.total / ft.max;
+    html += `<p class="muted">最新の模試「${esc(latest.name)}」（${esc(latest.date)}、満点を入れた科目の合計 ${ft.total}／${ft.max} 点＝得点率 ${Math.round(rate * 100)}%）をもとに、本番の合格最低点へ単純換算した目安です。模試と本番は難しさも配点も違うので、ピッタリの予測ではありません。</p>`;
+    ALL_UNIS.filter(uniOn).forEach((uni) => {
+      const pd = (F.passData || {})[uni];
+      const parsed = parseMinScore(pd);
+      if (parsed) {
+        const equiv = Math.round(rate * parsed.full);
+        const diff = equiv - parsed.min;
+        html += `<div class="mock-dist"><b>${esc(uni)}</b>：合格最低点 ${parsed.min}点／${parsed.full}点（${esc(pd.year || "")}・大学公式）に対して、換算すると約 <b>${equiv} 点</b> 相当 → ${diff >= 0 ? `<b>約${diff}点 上回っている</b>（目安）` : `<b>あと約${-diff}点</b>（目安）`}</div>`;
+      } else if (pd) {
+        html += `<div class="mock-dist"><b>${esc(uni)}</b>：合格最低点が点数形式で公表されていないため、距離は表示できません（大学まとめに公式の公表内容があります）。</div>`;
+      } else {
+        html += `<div class="mock-dist"><b>${esc(uni)}</b>：合格最低点データがありません。</div>`;
+      }
+    });
+  }
+  /* 推移グラフ（得点率） */
+  const gpts = mockGet().filter((r) => mockFullTotals(r)).sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.id).localeCompare(String(b.id)));
+  if (gpts.length >= 2) {
+    const W = 640, H = 200, P = 34;
+    const xs = (i) => P + (W - 2 * P) * i / (gpts.length - 1);
+    const ys = (v) => H - P - (H - 2 * P) * v / 100;
+    const line = gpts.map((r, i) => { const t = mockFullTotals(r); return `${xs(i)},${ys(Math.round(t.total / t.max * 100))}`; }).join(" ");
+    html += `<h3 class="group-title">📈 模試の得点率の推移</h3><div class="graph-wrap"><svg width="${W}" height="${H}" style="max-width:100%">
+      ${[0, 50, 100].map((v) => `<line x1="${P}" y1="${ys(v)}" x2="${W - P}" y2="${ys(v)}" stroke="#f0e3cd" stroke-width="1.5"/><text x="2" y="${ys(v) + 4}" font-size="11" fill="#7a7264">${v}%</text>`).join("")}
+      <polyline points="${line}" fill="none" stroke="#33526b" stroke-width="2.5"/>
+      ${gpts.map((r, i) => { const t = mockFullTotals(r); const pct = Math.round(t.total / t.max * 100); return `<circle cx="${xs(i)}" cy="${ys(pct)}" r="4" fill="#a8503c"><title>${esc(r.date)} ${esc(r.name)} ${pct}%</title></circle>`; }).join("")}
+      <text x="${P}" y="${H - 8}" font-size="11" fill="#7a7264">${esc(gpts[0].date)}</text>
+      <text x="${W - P - 70}" y="${H - 8}" font-size="11" fill="#7a7264">${esc(gpts[gpts.length - 1].date)}</text></svg></div>`;
+  }
+  /* 記録フォーム */
+  html += `<h3 class="group-title">✏️ 模試の結果を記録する</h3>
+  <div class="mock-form">
+    <div class="filters" style="margin:0">
+      <label>日付 <input type="date" id="mock-date" value="${todayStr()}"></label>
+      <label>模試名 <input type="text" id="mock-name" placeholder="例：第3回 全統共通テスト模試"></label>
+      <label>偏差値（任意） <input type="number" id="mock-dev" step="0.1" min="0" max="100" style="width:90px"></label>
+      <label>志望校判定（任意） <select id="mock-judge"><option value="">未入力</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></label>
+    </div>
+    <div class="mock-subj-grid">
+      ${MOCK_SUBJECTS.map((s) => `<div class="mock-subj"><b>${s}</b><div class="row"><input type="number" min="0" data-mock-score="${s}" placeholder="得点"> ／ <input type="number" min="0" data-mock-max="${s}" placeholder="満点"> 点</div></div>`).join("")}
+    </div>
+    <div class="btn-row"><button class="big-btn" id="mock-save">模試の結果を保存</button></div>
+    <p class="muted">科目は受けた分だけでOKです。距離の目安を出すには満点も入れてください。</p>
+  </div>`;
+  /* 記録一覧 */
+  html += `<h3 class="group-title">🗂 これまでの模試（${list.length}件）</h3>`;
+  if (!list.length) html += `<p class="muted">まだ記録がありません。</p>`;
+  html += list.map((r) => {
+    const ft = mockFullTotals(r), st = mockScoreTotal(r);
+    const subs = MOCK_SUBJECTS.filter((s) => r.subjects && r.subjects[s] && typeof r.subjects[s].score === "number")
+      .map((s) => `${s} ${r.subjects[s].score}${r.subjects[s].max ? "／" + r.subjects[s].max : ""}`).join(" ・ ");
+    return `<div class="mock-row"><span class="grow"><b>${esc(r.date)} ${esc(r.name)}</b><br><span class="muted">${esc(subs)}${st != null ? ` ／ 合計 ${st} 点` : ""}${ft ? `（満点つき科目 ${ft.total}／${ft.max}＝${Math.round(ft.total / ft.max * 100)}%）` : ""}${r.deviation != null ? ` ／ 偏差値 ${r.deviation}` : ""}${r.judge ? ` ／ 判定 ${esc(r.judge)}` : ""}</span></span><button class="chip-btn" data-mockdel="${esc(r.id)}">削除</button></div>`;
+  }).join("");
+  host.innerHTML = html;
+  const save = $("#mock-save");
+  if (save) save.addEventListener("click", () => {
+    const subjects = {};
+    let any = false;
+    MOCK_SUBJECTS.forEach((s) => {
+      const scEl = $(`[data-mock-score="${s}"]`, host), mxEl = $(`[data-mock-max="${s}"]`, host);
+      const sc = scEl && scEl.value !== "" ? parseFloat(scEl.value) : null;
+      const mx = mxEl && mxEl.value !== "" ? parseFloat(mxEl.value) : null;
+      if (sc != null && !isNaN(sc)) { subjects[s] = { score: sc, max: mx != null && !isNaN(mx) && mx > 0 ? mx : null }; any = true; }
+    });
+    if (!any) { alert("少なくとも1科目の得点を入力してください"); return; }
+    const dev = parseFloat($("#mock-dev").value);
+    const rec = { id: "mk" + Date.now(), date: $("#mock-date").value || todayStr(), name: $("#mock-name").value.trim() || "模試", subjects, deviation: isNaN(dev) ? null : dev, judge: $("#mock-judge").value || null };
+    const all = mockGet(); all.push(rec); lsSet("ghMockResults.v1", all);
+    drawMock(); drawWeakDrillInfo();
+  });
+  $$("[data-mockdel]", host).forEach((b) => b.addEventListener("click", () => { lsSet("ghMockResults.v1", mockGet().filter((r) => r.id !== b.dataset.mockdel)); drawMock(); drawWeakDrillInfo(); }));
+}
+
+/* ---------- 弱点ドリルの自動生成（おすすめ14） ---------- */
+const weakDrillsGet = () => lsGet("ghWeakDrills.v1", []);
+const CALC_BY_TOPIC = {
+  "数と式": ["因数分解", "二次方程式（整数解）"], "因数分解": ["因数分解"], "二次関数": ["二次方程式（整数解）"],
+  "数列": ["等差数列の和"], "ベクトル": ["ベクトルの内積"], "指数・対数": ["対数計算"], "指数対数": ["対数計算"],
+  "物質量": ["物質量（質量→mol）"], "濃度": ["質量パーセント濃度", "モル濃度"], "酸と塩基": ["pH（強酸）", "中和滴定"],
+};
+function weakTopicRows() {
+  const st = statsGet(); const agg = {};
+  Object.keys(st).forEach((k) => { const [, subject, topic] = k.split("|"); if (!subject || !topic) return; const key = subject + "|" + topic; agg[key] = agg[key] || { c: 0, t: 0, subject, topic }; agg[key].c += st[k].c; agg[key].t += st[k].t; });
+  return Object.values(agg).filter((r) => r.t >= 2).sort((a, b) => (a.c / a.t) - (b.c / b.t) || b.t - a.t);
+}
+/* レジューム時などに読み込めない問題（自動生成ドリル等）は静かに外す */
+const _origResolveQItem = resolveQItem;
+resolveQItem = async function (desc) { try { return await _origResolveQItem(desc); } catch (e) { return null; } };
+function drawWeakDrillInfo() {
+  const view = $("#weakdrill-view"); if (!view) return;
+  const weak = weakTopicRows().filter((r) => r.c / r.t < 0.8).slice(0, 5);
+  const low = mockLowSubjects();
+  const res = vtResults(); let wrongWords = 0;
+  Object.values(res).forEach((r) => { wrongWords += Object.keys((r && r.wrong) || {}).length; });
+  const unk = unknownCards().length;
+  let html = "";
+  if (weak.length) html += `<p>いまの弱点（正答率が低い順）：${weak.map((w) => `<b>${esc(w.subject)}「${esc(w.topic)}」${Math.round(w.c / w.t * 100)}%</b>（${w.c}/${w.t}問）`).join(" ／ ")}</p>`;
+  else html += `<p class="muted">弱点データはまだ少ないです。ドリルやチェッカーを解くと、単元ごとの正答率から弱点ドリルを作れるようになります。</p>`;
+  const extras = [];
+  if (low.length) extras.push(`模試で低かった科目：${low.map((l) => `${esc(l.subject)} ${Math.round(l.rate * 100)}%`).join("・")}`);
+  if (wrongWords) extras.push(`単語テストで覚えていない単語：${wrongWords}語`);
+  if (unk) extras.push(`カードの「まだ」：${unk}件`);
+  if (extras.length) html += `<p class="muted">${extras.join(" ／ ")} も材料に入ります。</p>`;
+  view.innerHTML = html;
+  const hist = $("#weakdrill-history");
+  if (hist) {
+    const h = weakDrillsGet().slice(-5).reverse();
+    hist.innerHTML = h.length ? `<p class="muted">生成履歴：${h.map((x) => `${esc(x.date)} ${x.count}問（${x.topics.map(esc).join("・") || "弱点全般"}）`).join(" ／ ")}</p>` : "";
+  }
+}
+async function makeWeakDrill() {
+  const view = $("#weakdrill-view");
+  if (view) view.innerHTML = `<p class="muted">弱点ドリルを作成中…</p>`;
+  const weak = weakTopicRows().filter((r) => r.c / r.t < 0.8 && !/^大問/.test(r.topic)).slice(0, 5);
+  const lowSubjs = mockLowSubjects();
+  const used = new Set();
+  const pools = [];
+  const pushDesc = (arr, d) => { const k = d.drillId + ":" + d.idx; if (used.has(k)) return; used.add(k); arr.push(d); };
+  /* 1) 弱い単元 → 既存ドリルバンク（topic-drills.json の単元対応） */
+  for (const w of weak) {
+    const ids = (F.topicDrills || {})[w.topic] || [];
+    const descs = [];
+    for (const id of ids) {
+      const meta = (drillsIndex || []).find((d) => d.id === id);
+      if (!meta || meta.mode !== "quiz") continue;
+      let data; try { data = await getDrill(id); } catch (e) { continue; }
+      (data.items || data.drills || []).forEach((it, idx) => { if (it && it.topic === w.topic) pushDesc(descs, { src: "drill", drillId: id, idx, uni: meta.uni || "両方", subject: w.subject, topic: w.topic }); });
+    }
+    if (descs.length) { descs.sort(() => Math.random() - 0.5); pools.push({ subject: w.subject, topic: w.topic, descs }); }
+  }
+  /* 2) 模試で低かった科目（単元データでカバーできていない科目は科目全体から） */
+  for (const ls of lowSubjs) {
+    if (pools.some((p) => p.subject === ls.subject)) continue;
+    const descs = [];
+    for (const meta of (drillsIndex || []).filter((d) => d.subject === ls.subject && d.mode === "quiz")) {
+      let data; try { data = await getDrill(meta.id); } catch (e) { continue; }
+      (data.items || data.drills || []).forEach((it, idx) => { if (it) pushDesc(descs, { src: "drill", drillId: meta.id, idx, uni: meta.uni || "両方", subject: ls.subject, topic: it.topic || ls.subject }); });
+    }
+    if (descs.length) { descs.sort(() => Math.random() - 0.5); pools.push({ subject: ls.subject, topic: "科目全体", descs }); }
+  }
+  /* ラウンドロビンで最大10問 */
+  const picked = [];
+  let progressed = true;
+  while (picked.length < 10 && progressed) {
+    progressed = false;
+    for (const p of pools) { if (picked.length >= 10) break; if (p.descs.length) { picked.push(p.descs.shift()); progressed = true; } }
+  }
+  const covered = new Set(pools.map((p) => p.subject + "|" + p.topic));
+  /* 3) バンクに問題がない弱点単元は、計算ドリル自動生成で作れる分だけ補う */
+  const genItems = [], genDescs = [];
+  for (const w of weak) {
+    if (covered.has(w.subject + "|" + w.topic)) continue;
+    const kinds = CALC_BY_TOPIC[w.topic];
+    if (!kinds) continue;
+    let made = 0;
+    for (const kind of kinds) {
+      if (made >= 2 || picked.length + genDescs.length >= 10) break;
+      const g = calcGen(w.subject, kind);
+      if (g) { genItems.push({ question: g.q, answer: g.a, explanation: "自動生成の計算問題です（答えは生成時に検算しています）。", topic: w.topic }); genDescs.push({ src: "drill", drillId: "自動生成ドリル", idx: genItems.length - 1, uni: "両方", subject: w.subject, topic: w.topic }); made++; }
+    }
+    if (made) covered.add(w.subject + "|" + w.topic);
+  }
+  if (genItems.length) { drillCache["自動生成ドリル"] = { items: genItems }; picked.push(...genDescs); }
+  /* 4) 足りない分は「まだ」のカード（単語テストの覚えていない単語を含む）で補う */
+  let cardCount = 0;
+  if (picked.length < 10 && unknownCards().length) {
+    await preloadCardDecks();
+    const cards = unknownCardDescriptors(Math.min(3, 10 - picked.length));
+    cardCount = cards.length;
+    picked.push(...cards);
+    if (cardCount) covered.add("英語|単語テスト");
+  }
+  const uncovered = weak.filter((w) => !covered.has(w.subject + "|" + w.topic)).map((w) => `${w.subject}「${w.topic}」`);
+  const histRec = { id: "wd" + Date.now(), date: todayStr(), topics: [...covered].map((k) => k.split("|")[1]), count: picked.length, uncovered };
+  const histAll = weakDrillsGet(); histAll.push(histRec); lsSet("ghWeakDrills.v1", histAll.slice(-20));
+  drawWeakDrillInfo();
+  if (view && uncovered.length) view.innerHTML += `<p class="muted">※ ${uncovered.map(esc).join("、")} は、収録ドリルにも自動生成にも材料がないため、今回のドリルには入れられませんでした。</p>`;
+  if (!picked.length) {
+    if (view) view.innerHTML += `<p class="muted">作れるドリルがありませんでした。まず通常のドリルやチェッカーを解いて記録をためると、弱点ドリルを作れます。</p>`;
+    return;
+  }
+  startSession(picked.slice(0, 10), "🎯 弱点ドリル");
+}
+
+/* ---------- 過去問 消化率マップ（おすすめ34） ---------- */
+function ckHistBySet() {
+  let hist = []; try { hist = JSON.parse(localStorage.getItem("ghCkHistory.v1") || "[]"); } catch (e) {}
+  const bySet = {};
+  hist.forEach((h) => { if (!h || !h.setId) return; const cur = bySet[h.setId]; if (!cur) bySet[h.setId] = { count: 1, pct: h.pct, date: h.date }; else { cur.count++; cur.pct = h.pct; cur.date = h.date; } });
+  return bySet;
+}
+const XMAP_SUBJ_ORDER = ["英語", "数学", "化学", "物理", "生物", "国語"];
+function drawExamMap() {
+  const host = $("#exammap-view"); if (!host || !catalog) return;
+  const bySet = ckHistBySet();
+  const unis = ALL_UNIS.filter(uniOn);
+  if (!unis.length) { host.innerHTML = `<p class="muted">大学が選ばれていません。「大学を選ぶ」でチェックしてください。</p>`; return; }
+  let totalAll = 0, doneAll = 0, html = "";
+  unis.forEach((uni) => {
+    const sets = catalog.filter((c) => c.uni === uni);
+    if (!sets.length) return;
+    const done = sets.filter((c) => bySet[c.id]).length;
+    totalAll += sets.length; doneAll += done;
+    const rate = Math.round(done / sets.length * 100);
+    const years = [...new Set(sets.map((c) => c.year))].sort((a, b) => b - a);
+    const subjs = XMAP_SUBJ_ORDER.filter((s) => sets.some((c) => c.subject === s))
+      .concat([...new Set(sets.map((c) => c.subject))].filter((s) => !XMAP_SUBJ_ORDER.includes(s)));
+    html += `<h3 class="group-title">${esc(uni)} <span class="xmap-rate">${done} / ${sets.length} セット消化（${rate}%）</span></h3><div class="xmap-wrap"><table class="xmap"><tr><th>年度</th>${subjs.map((s) => `<th>${esc(s)}</th>`).join("")}</tr>`;
+    years.forEach((y) => {
+      html += `<tr><th>${y}</th>` + subjs.map((s) => {
+        const cell = sets.filter((c) => c.year === y && c.subject === s);
+        if (!cell.length) return `<td></td>`;
+        return `<td>` + cell.map((c) => {
+          const h = bySet[c.id];
+          const label = esc((c.examType || "過去問") + (c.examDate ? " " + String(c.examDate).slice(5) : "") + (c.selfMade ? "（自作）" : ""));
+          if (h) return `<button class="xmap-chip done${h.pct >= 80 ? "" : " mid"}" data-xset="${c.id}">✓ ${label}<small>最新 ${h.pct}% ・ ${h.count}回 ・ ${esc(h.date || "")}</small></button>`;
+          return `<button class="xmap-chip" data-xset="${c.id}">${label}<small>未着手 ・ ${c.count}問</small></button>`;
+        }).join("") + `</td>`;
+      }).join("") + `</tr>`;
+    });
+    html += `</table></div>`;
+  });
+  const allRate = totalAll ? Math.round(doneAll / totalAll * 100) : 0;
+  host.innerHTML = `<p><b>全体の消化率：${doneAll} / ${totalAll} セット（${allRate}%）</b>（選んだ大学のみ）</p>` + html;
+  $$("[data-xset]", host).forEach((b) => b.addEventListener("click", () => { gotoTab("checker"); openSet(b.dataset.xset); }));
+}
+/* ---------- おすすめ13・14・34 の初期化と大学チェック連動 ---------- */
+const _origRefresh3414 = refreshUniDependent;
+refreshUniDependent = function () { _origRefresh3414(); drawMock(); drawWeakDrillInfo(); drawExamMap(); drawExamKit(); };
+(() => {
+  const mb = $("#weakdrill-make"); if (mb) mb.addEventListener("click", makeWeakDrill);
+  const jump = $("#examkit-jump"); if (jump) jump.addEventListener("click", () => { const c = $("#examkit-card"); if (c) c.scrollIntoView({ behavior: "smooth" }); });
+  const wait2 = setInterval(() => {
+    if (catalog && drillsIndex && $("#mock-view")) {
+      clearInterval(wait2);
+      drawMock(); drawWeakDrillInfo(); drawExamMap(); drawExamKit();
+      setTimeout(() => drawMock(), 2500);
+    }
+  }, 400);
+  setTimeout(() => clearInterval(wait2), 20000);
+})();
+
+/* ---------- 入試当日の持ち物・交通チェックリスト（おすすめ47） ---------- */
+const EXAMKIT_ITEMS = ["受験票", "筆記用具（鉛筆・シャープペン・消しゴム）", "時計（腕時計）", "学生証・身分証", "昼食", "飲み物", "防寒具・上着", "交通費・ICカード", "ハンカチ・ティッシュ", "現金（少し）", "マスク"];
+function examKitState() {
+  const s = lsGet("ghExamKit.v1", null);
+  if (!s || s.date !== todayStr()) return { date: todayStr(), checks: {} };
+  return s;
+}
+function drawExamKit() {
+  const host = $("#examkit-view"); if (!host || !schedulesData) return;
+  const unis = ALL_UNIS.filter(uniOn);
+  if (!unis.length) { host.innerHTML = `<p class="muted">大学が選ばれていません。「大学を選ぶ」でチェックしてください。</p>`; return; }
+  const st = examKitState();
+  host.innerHTML = unis.map((uni) => {
+    const u = schedulesData.universities.find((x) => x.name === uni);
+    let next = null;
+    if (u) u.rounds.forEach((r) => (r.exams || []).forEach((e) => { const d = daysToStr(e); if (d >= 0 && (!next || d < next.days)) next = { round: r.name, date: e, days: d }; }));
+    const checks = st.checks[uni] || {};
+    const srcUrl = u && /^https?:\/\//.test(u.source || "") ? u.source : null;
+    const ocUrl = !srcUrl && F.uniInfo && F.uniInfo[uni] && F.uniInfo[uni].openCampus ? F.uniInfo[uni].openCampus.url : null;
+    return `<div class="item"><span class="term">${esc(uni)}</span>
+      <div class="muted">${next ? `次の試験：${esc(next.round)}（${fmtDate(next.date)}）あと ${next.days} 日` : "今後の試験日程は収録データにありません"}</div>
+      <div><b>持ち物</b>（今日の分だけチェックできます。日が変わると自動でリセットされます）</div>
+      ${EXAMKIT_ITEMS.map((label, i) => `<label class="check-row"><input type="checkbox" data-kit="${esc(uni)}:${i}"${checks[i] ? " checked" : ""}><span>${esc(label)}</span></label>`).join("")}
+      <div style="margin-top:6px"><b>交通</b>：会場までのアクセス（最寄り駅・行き方）は、このアプリに確認済みの情報を収録していません。${srcUrl ? `<a href="${esc(srcUrl)}" target="_blank" rel="noopener">大学公式の入試情報ページ</a>と受験票の案内で確認してね。` : ocUrl ? `<a href="${esc(ocUrl)}" target="_blank" rel="noopener">大学公式ページ</a>と受験票の案内で確認してね。` : "大学公式サイトのアクセス案内と受験票の案内で確認してね。"}</div>
+    </div>`;
+  }).join("");
+  $$("[data-kit]", host).forEach((cb) => cb.addEventListener("change", () => {
+    const [uni, i] = cb.dataset.kit.split(":");
+    const s = examKitState(); s.checks[uni] = s.checks[uni] || {}; s.checks[uni][i] = cb.checked; lsSet("ghExamKit.v1", s);
+  }));
+}

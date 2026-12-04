@@ -114,9 +114,9 @@
         <h2>📖 使い方ガイド</h2>
         <ul class="guide">
           <li><b>学習</b>：科目別ドリル（数学・英語・化学・国語）、単語カード、大学別単語テスト、大学別 暗記カード、頻出クイズ、音声・計算ドリル</li>
-          <li><b>復習</b>：間違えた問題の自動再出題（復習キュー）、弱点レーダー、あとで解くブックマーク、マイカード</li>
+          <li><b>復習</b>：間違えた問題の自動再出題（復習キュー）、弱点レーダー、弱点ドリル（自動生成）、あとで解くブックマーク、マイカード</li>
           <li><b>過去問</b>：過去問チェッカー（507セット・本番モードつき）と問題ごとの解説（465セット）</li>
-          <li><b>記録</b>：勉強タイマー・ポモドーロ、スコア推移グラフ、週間レポート</li>
+          <li><b>記録</b>：勉強タイマー・ポモドーロ、スコア推移グラフ、模試の結果と志望校までの距離、週間レポート</li>
           <li><b>計画</b>：逆算プラン、出願チェックリスト、併願カレンダー、受験料シミュレーター、目標点プランナー</li>
           <li><b>大学</b>：大学まとめ（合格最低点・学費・OC情報つき）と大学別の頻出まとめ</li>
           <li><b>プリント</b>：印刷用PDF、参考資料（公式集・慣用句集など）、直前まとめ冊子</li>
@@ -232,6 +232,14 @@
       </div>
 
             <div class="card">
+        <h2>🎯 弱点ドリル（自動生成）</h2>
+        <p class="muted">弱点レーダーの正答率・単語テストの「覚えていない単語」・カードの「まだ」・模試で低かった科目から、いま一番弱い単元を集めて約10問のドリルを自動で作ります。問題は収録済みのドリルから集めるので、新しい問題を勝手に作ることはしません（計算問題だけは検算済みの自動生成を使います）。</p>
+        <div id="weakdrill-view"></div>
+        <div class="btn-row"><button class="big-btn" id="weakdrill-make">🎯 弱点ドリルを作る</button></div>
+        <div id="weakdrill-history"></div>
+      </div>
+
+            <div class="card">
         <h2>🔖 あとで解く（ブックマーク）</h2>
         <div id="bookmark-list"></div>
       </div>
@@ -289,6 +297,11 @@
         <div id="graph-view"></div>
       </div>
       <div class="card">
+        <h2>📝 模試の結果と志望校までの距離</h2>
+        <p class="muted">模試の結果を記録すると、選んだ大学の合格最低点（大学公式）と比べて「あと何点くらいか」の目安を表示します。模試と本番では問題の難しさも配点も違うので、距離は得点率で単純換算した<b>目安</b>です（満点も入力した模試だけが対象）。</p>
+        <div id="mock-view"></div>
+      </div>
+      <div class="card">
         <h2>📊 今週のレポート</h2>
         <div id="weekly-view"></div>
       </div>
@@ -335,10 +348,21 @@
 
     <!-- チェッカー -->
     <section class="pane hidden" id="pane-checker">
+      <div class="card accent-top">
+        <h2>🗺 過去問 消化率マップ（年度別）</h2>
+        <p class="muted">収録している過去問セットを大学×年度×科目で並べました。採点したことがあるセットは消化済み（最新の正答率つき）、まだのセットは「未着手」と表示します。セルをタップするとそのセットをすぐ開けます。消化済みの判定はチェッカーの採点履歴（最新100件）に基づきます。</p>
+        <div id="exammap-view"></div>
+      </div>
       <div class="card">
         <h2>🎒 試験当日モード</h2>
         <p class="muted">前日〜当日の持ち物・会場・集合時間のチェックリストです。会場と集合時間は自分の分を入力してね（この端末に保存）。</p>
         <div id="examday-view"></div>
+        <div class="btn-row"><button class="big-btn sub" id="examkit-jump">🎒 大学別の持ち物・交通チェックへ</button></div>
+      </div>
+      <div class="card" id="examkit-card">
+        <h2>🎒 入試当日の持ち物・交通チェック（大学別）</h2>
+        <p class="muted">選んだ大学ごとに、当日の持ち物チェックと交通の確認先をまとめました。持ち物は全大学共通の基本セットです（大学固有の注意事項は、確認済みの情報がないため作っていません）。会場・集合時間の入力と最終確認は上の「試験当日モード」でどうぞ。</p>
+        <div id="examkit-view"></div>
       </div>
       <div class="card">
         <h2>✅ 過去問チェッカー</h2>
@@ -484,7 +508,7 @@
   <footer class="site">
     <p><a class="app-link" href="https://muse.ai/s/shou-yan-mian-qiang-sapoto-jin-da-da-xjo6ytuxchxx3h/7JMlKk-O6ajJCZHeX6oYSN_2-d3DAm2Tn8CIya78Z5M">📱 Muse版アプリ（正本）はこちら</a></p>
     <p>受験勉強サポート Web版（GitHub Pages）</p>
-    <p class="ver">バージョン v1.7</p>
+    <p class="ver">バージョン v1.9</p>
   </footer>
 </div>
 <script src="app.js"></script>
