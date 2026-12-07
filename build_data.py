@@ -231,6 +231,7 @@ add_drill(f"{SD}/daily-2026-12-04-chem-equilibrium.json", "毎日の問題シー
 add_drill(f"{SD}/daily-2026-12-05-math-sequence-standard.json", "毎日の問題シート 12/5 数学・数列", "数学", "毎日の問題シート")
 add_drill(f"{ED}/daily-2026-12-06-eng-tense.json", "毎日の問題シート 12/6 英語・時制", "英語", "毎日の問題シート")
 add_drill(f"{SD}/daily-2026-12-07-chem-redox.json", "毎日の問題シート 12/7 化学・酸化還元", "化学", "毎日の問題シート")
+add_drill(f"{SD}/daily-2026-12-08-math-calculus-advanced.json", "毎日の問題シート 12/8 数学・微分・積分", "数学", "毎日の問題シート")
 # 英語：年度別ドリル（穴埋め・並べ替え・長文）は drills[] 形式
 for f in sorted(glob.glob(f"{ED}/cloze-drills*.json")) + sorted(glob.glob(f"{ED}/order-drills*.json")) + sorted(glob.glob(f"{ED}/reading-drills*.json")):
     stem = os.path.basename(f)[:-5]
