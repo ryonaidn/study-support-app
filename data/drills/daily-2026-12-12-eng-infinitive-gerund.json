@@ -1,0 +1,196 @@
+{
+ "items": [
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I decided ( ) harder for the entrance exam.",
+   "choices": [
+    "studying",
+    "to study",
+    "studied",
+    "study"
+   ],
+   "answer": "to study",
+   "explanation": "decide は後ろに to不定詞を取る動詞です。decide to do で「〜することに決める」という意味になります。enjoy など動名詞を取る動詞とは区別しましょう。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 My brother enjoys ( ) soccer after school.",
+   "choices": [
+    "play",
+    "played",
+    "to play",
+    "playing"
+   ],
+   "answer": "playing",
+   "explanation": "enjoy は後ろに動名詞（-ing形）を取る動詞です。enjoy doing で「〜して楽しむ」という意味になります。enjoy to do とは言いません。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She wants ( ) a pharmacist in the future.",
+   "choices": [
+    "to become",
+    "become",
+    "became",
+    "becoming"
+   ],
+   "answer": "to become",
+   "explanation": "want は後ろに to不定詞を取る動詞です。want to do で「〜したい」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Have you finished ( ) the report yet?",
+   "choices": [
+    "to read",
+    "reads",
+    "reading",
+    "read"
+   ],
+   "answer": "reading",
+   "explanation": "finish は後ろに動名詞を取る動詞です。finish doing で「〜し終える」という意味になります。finish to do とは言いません。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He promised ( ) me with my homework.",
+   "choices": [
+    "helping",
+    "helped",
+    "help",
+    "to help"
+   ],
+   "answer": "to help",
+   "explanation": "promise は後ろに to不定詞を取る動詞です。promise to do で「〜することを約束する」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 You should avoid ( ) the same mistake again.",
+   "choices": [
+    "made",
+    "making",
+    "to make",
+    "make"
+   ],
+   "answer": "making",
+   "explanation": "avoid は後ろに動名詞を取る動詞です。avoid doing で「〜するのを避ける」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 We hope ( ) the exam next February.",
+   "choices": [
+    "passing",
+    "pass",
+    "to pass",
+    "passed"
+   ],
+   "answer": "to pass",
+   "explanation": "hope は後ろに to不定詞を取る動詞です。hope to do で「〜することを望む」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She practices ( ) English every morning.",
+   "choices": [
+    "speaking",
+    "to speak",
+    "speak",
+    "spoke"
+   ],
+   "answer": "speaking",
+   "explanation": "practice は後ろに動名詞を取る動詞です。practice doing で「〜する練習をする」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I would like ( ) a cup of tea.",
+   "choices": [
+    "drinking",
+    "drink",
+    "to drink",
+    "drank"
+   ],
+   "answer": "to drink",
+   "explanation": "would like は後ろに to不定詞を取ります。would like to do で「〜したいのですが」という丁寧な希望を表します。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Please keep ( ) until you reach the goal.",
+   "choices": [
+    "trying",
+    "tried",
+    "try",
+    "to try"
+   ],
+   "answer": "trying",
+   "explanation": "keep は後ろに動名詞を取る動詞です。keep doing で「〜し続ける」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 They plan ( ) Kyoto next spring.",
+   "choices": [
+    "visited",
+    "visit",
+    "visiting",
+    "to visit"
+   ],
+   "answer": "to visit",
+   "explanation": "plan は後ろに to不定詞を取る動詞です。plan to do で「〜する計画である」という意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Do you mind ( ) the window? It is a little hot here.",
+   "choices": [
+    "opened",
+    "opening",
+    "to open",
+    "open"
+   ],
+   "answer": "opening",
+   "explanation": "mind は後ろに動名詞を取る動詞です。Do you mind doing? で「〜してもらえますか」と丁寧に頼む表現になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 This box is too heavy for me ( ).",
+   "choices": [
+    "to carry",
+    "carry",
+    "carried",
+    "carrying"
+   ],
+   "answer": "to carry",
+   "explanation": "too 〜 to do で「〜すぎて…できない」という意味になります。ここでは「重すぎて私には運べない」となります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He stopped ( ) last year for his health.",
+   "choices": [
+    "smoked",
+    "smoke",
+    "smoking",
+    "to smoke"
+   ],
+   "answer": "smoking",
+   "explanation": "stop doing は「〜するのをやめる」という意味です。stop to do は「〜するために立ち止まる」という別の意味になるので注意しましょう。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Remember ( ) the door when you leave the house.",
+   "choices": [
+    "locking",
+    "to lock",
+    "locked",
+    "lock"
+   ],
+   "answer": "to lock",
+   "explanation": "remember to do は「（これから）〜するのを忘れない」という意味です。remember doing は「〜したことを覚えている」という過去の意味になります。"
+  },
+  {
+   "topic": "不定詞と動名詞",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She is interested in ( ) chemistry at university.",
+   "choices": [
+    "to learn",
+    "learned",
+    "learn",
+    "learning"
+   ],
+   "answer": "learning",
+   "explanation": "前置詞 in の後ろには動名詞（-ing形）が来ます。be interested in doing で「〜することに興味がある」という意味になります。"
+  }
+ ]
+}
