@@ -1,0 +1,196 @@
+{
+ "items": [
+  {
+   "answer": "can",
+   "choices": [
+    "cans",
+    "musts",
+    "can",
+    "is can"
+   ],
+   "explanation": "「〜できる」という能力は can＋動詞の原形で表します。助動詞の後ろは原形 swim です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 My little sister ( ) swim very well.",
+   "topic": "助動詞（can・能力）"
+  },
+  {
+   "answer": "must not",
+   "choices": [
+    "must not",
+    "don't have to",
+    "may",
+    "would like to"
+   ],
+   "explanation": "規則で禁止されていることは must not（〜してはいけない）で表します。don't have to は「〜しなくてよい」で意味が逆になります。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 You ( ) use your phone during the exam. It is against the rules.",
+   "topic": "助動詞（must not・禁止）"
+  },
+  {
+   "answer": "should",
+   "choices": [
+    "used",
+    "had",
+    "are",
+    "should"
+   ],
+   "explanation": "「〜したほうがよい」という助言は should＋原形で表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 You look tired. You ( ) go to bed early tonight.",
+   "topic": "助動詞（should・助言）"
+  },
+  {
+   "answer": "Would",
+   "choices": [
+    "Should have",
+    "Would",
+    "Used",
+    "Must"
+   ],
+   "explanation": "Would you 〜, please? で丁寧な依頼「〜していただけますか」になります。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) you open the window, please?",
+   "topic": "助動詞（Would you・依頼）"
+  },
+  {
+   "answer": "had to",
+   "choices": [
+    "should have",
+    "must",
+    "had to",
+    "have"
+   ],
+   "explanation": "must には過去形がないので、過去の義務は had to で表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Yesterday I ( ) get up at five to catch the first train.",
+   "topic": "助動詞（had to・過去の義務）"
+  },
+  {
+   "answer": "don't have to",
+   "choices": [
+    "must not",
+    "cannot",
+    "had better not",
+    "don't have to"
+   ],
+   "explanation": "休みで「行く必要がない」ので don't have to です。must not は禁止で意味が違います。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Tomorrow is a holiday, so we ( ) go to school.",
+   "topic": "助動詞（don't have to・不要）"
+  },
+  {
+   "answer": "will be able to",
+   "choices": [
+    "will be able to",
+    "will can",
+    "can to",
+    "are able"
+   ],
+   "explanation": "can の未来形は will be able to です。will can とは言いません。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 After a month of practice, you ( ) play this song on the piano.",
+   "topic": "助動詞（will be able to）"
+  },
+  {
+   "answer": "must",
+   "choices": [
+    "would rather",
+    "must",
+    "used to",
+    "may not"
+   ],
+   "explanation": "根拠があって「〜にちがいない」と推量するときは must be を使います。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He has been working since morning without a break. He ( ) be very tired now.",
+   "topic": "助動詞（must be・推量）"
+  },
+  {
+   "answer": "can't",
+   "choices": [
+    "must",
+    "should",
+    "will",
+    "can't"
+   ],
+   "explanation": "「〜のはずがない」という否定の推量は can't be で表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 She left home only five minutes ago, so she ( ) be at the station yet.",
+   "topic": "助動詞（can't be・否定の推量）"
+  },
+  {
+   "answer": "should have",
+   "choices": [
+    "can",
+    "must",
+    "should have",
+    "will"
+   ],
+   "explanation": "should have＋過去分詞で「〜すべきだったのに（しなかった）」という後悔を表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I ( ) studied harder for the test. Now I regret it.",
+   "topic": "助動詞（should have・後悔）"
+  },
+  {
+   "answer": "were",
+   "choices": [
+    "were",
+    "am",
+    "will be",
+    "have been"
+   ],
+   "explanation": "現在の事実に反する仮定は If＋主語＋過去形、主節は would＋原形です。be動詞は主語によらず were が基本です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 If I ( ) you, I would apologize to her at once.",
+   "topic": "仮定法過去（If I were you）"
+  },
+  {
+   "answer": "rains",
+   "choices": [
+    "will rain",
+    "rained",
+    "rains",
+    "would rain"
+   ],
+   "explanation": "実際に起こりうる未来の条件では、if節の中は現在形 rains を使います。will rain とはしません。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 If it ( ) tomorrow, we will cancel the picnic.",
+   "topic": "仮定法（直説法・未来の条件）"
+  },
+  {
+   "answer": "could",
+   "choices": [
+    "will",
+    "could",
+    "am able",
+    "can"
+   ],
+   "explanation": "現在の事実に反する願いは I wish＋主語＋過去形（ここでは could）で表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I wish I ( ) speak French, but I can't.",
+   "topic": "仮定法（I wish）"
+  },
+  {
+   "answer": "would like to",
+   "choices": [
+    "would like",
+    "like would",
+    "would to like",
+    "would like to"
+   ],
+   "explanation": "would like to＋原形で「〜したい」という丁寧な希望を表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I ( ) visit Kyoto next spring.",
+   "topic": "助動詞（would like to）"
+  },
+  {
+   "answer": "used to",
+   "choices": [
+    "is used",
+    "used to",
+    "would like",
+    "use to"
+   ],
+   "explanation": "used to＋原形で「以前は〜していた（今はしていない）」という過去の習慣を表します。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He ( ) play soccer every day when he was a high school student, but he doesn't now.",
+   "topic": "助動詞（used to・過去の習慣）"
+  },
+  {
+   "answer": "had better not",
+   "choices": [
+    "had better not",
+    "had not better",
+    "better had not",
+    "had better to not"
+   ],
+   "explanation": "had better not＋原形で「〜しないほうがよい」です。not の位置は better の後ろです。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 It is getting dark. We ( ) stay here too long.",
+   "topic": "助動詞（had better not）"
+  }
+ ]
+}
