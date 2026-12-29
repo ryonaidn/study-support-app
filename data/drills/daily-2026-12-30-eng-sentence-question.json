@@ -1,0 +1,196 @@
+{
+ "items": [
+  {
+   "answer": "Does",
+   "choices": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "explanation": "主語が三人称単数の she で、一般動詞 go を使う疑問文なので Does she go ...? とします。Does の後ろの動詞は原形です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) she go to school by bus?",
+   "topic": "疑問文（Does）"
+  },
+  {
+   "answer": "doesn't",
+   "choices": [
+    "don't",
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "explanation": "主語 He は三人称単数で、一般動詞 speak の否定文なので doesn't＋原形にします。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He ( ) speak French.",
+   "topic": "否定文（doesn't）"
+  },
+  {
+   "answer": "How often",
+   "choices": [
+    "How often",
+    "How long",
+    "How many",
+    "How much"
+   ],
+   "explanation": "答えが Twice a week（週2回）で頻度を答えているので、頻度を尋ねる How often を使います。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) do you play tennis? ― Twice a week.",
+   "topic": "頻度を尋ねる（How often）"
+  },
+  {
+   "answer": "Who broke the window?",
+   "choices": [
+    "Who did break the window?",
+    "Who does broke the window?",
+    "Who broke the window?",
+    "Who break the window yesterday?"
+   ],
+   "explanation": "Who が主語を尋ねるときは did を入れず、Who＋動詞の過去形の語順にします。",
+   "question": "次のうち、文法的に正しいものを選びなさい。",
+   "topic": "主語を尋ねる疑問文"
+  },
+  {
+   "answer": "does",
+   "choices": [
+    "do",
+    "is",
+    "are",
+    "does"
+   ],
+   "explanation": "主語 the train は三人称単数で、一般動詞 leave を使うので What time does the train leave? とします。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 What time ( ) the train leave?",
+   "topic": "疑問文（What time）"
+  },
+  {
+   "answer": "where he lives",
+   "choices": [
+    "where does he live",
+    "where he lives",
+    "where lives he",
+    "where he live"
+   ],
+   "explanation": "間接疑問文では疑問詞の後ろは平叙文の語順（主語＋動詞）になります。where he lives が正しい形です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 I do not know ( ).",
+   "topic": "間接疑問文（語順）"
+  },
+  {
+   "answer": "whether",
+   "choices": [
+    "what",
+    "which",
+    "whether",
+    "who"
+   ],
+   "explanation": "「〜かどうか」という意味の間接疑問文には whether を使います。後ろは you can come と平叙文の語順です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Please tell me ( ) you can come tomorrow.",
+   "topic": "間接疑問文（whether）"
+  },
+  {
+   "answer": "aren't you",
+   "choices": [
+    "aren't you",
+    "are you",
+    "do you",
+    "don't you"
+   ],
+   "explanation": "付加疑問文は前の文と肯定・否定を逆にします。You are ... という肯定文なので aren't you になります。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 You are a student, ( )?",
+   "topic": "付加疑問文（肯定文）"
+  },
+  {
+   "answer": "did he",
+   "choices": [
+    "didn't he",
+    "does he",
+    "was he",
+    "did he"
+   ],
+   "explanation": "前の文が didn't を使った否定文なので、付加疑問は肯定形の did he にします。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 He didn't call you, ( )?",
+   "topic": "付加疑問文（否定文）"
+  },
+  {
+   "answer": "are",
+   "choices": [
+    "is",
+    "are",
+    "was",
+    "be"
+   ],
+   "explanation": "There is / are は後ろの名詞に合わせます。many people は複数で、now があるので are です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 There ( ) many people in the park now.",
+   "topic": "There is / are"
+  },
+  {
+   "answer": "Don't",
+   "choices": [
+    "Not",
+    "No",
+    "Don't",
+    "Doesn't"
+   ],
+   "explanation": "「〜するな」という否定の命令文は Don't＋動詞の原形で作ります。be 動詞でも Don't be ... とします。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) be late for the meeting.",
+   "topic": "否定の命令文"
+  },
+  {
+   "answer": "shall we",
+   "choices": [
+    "will you",
+    "do we",
+    "aren't we",
+    "shall we"
+   ],
+   "explanation": "Let's ... という勧誘の文の付加疑問は shall we? が決まった形です。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 Let's go shopping, ( )?",
+   "topic": "付加疑問文（Let's）"
+  },
+  {
+   "answer": "Neither do I",
+   "choices": [
+    "Neither do I",
+    "So do I",
+    "Neither I do",
+    "So I don't"
+   ],
+   "explanation": "否定文に「私も〜ない」と同意するときは Neither＋助動詞＋主語の語順で Neither do I と言います。",
+   "question": "次の会話の（ ）に入る最も適切なものを選びなさい。 A: I don't like coffee. B: ( ).",
+   "topic": "Neither do I"
+  },
+  {
+   "answer": "So can I",
+   "choices": [
+    "Neither can I",
+    "So I can",
+    "So can I",
+    "Neither I can"
+   ],
+   "explanation": "肯定文に「私も〜できる」と同意するときは So＋助動詞＋主語の語順で So can I と言います。",
+   "question": "次の会話の（ ）に入る最も適切なものを選びなさい。 A: She can swim very well. B: ( ).",
+   "topic": "So can I"
+  },
+  {
+   "answer": "What a",
+   "choices": [
+    "How",
+    "What a",
+    "What",
+    "How a"
+   ],
+   "explanation": "後ろに形容詞＋名詞（beautiful flower）が続く感嘆文は What a＋形容詞＋名詞＋主語＋動詞の形にします。",
+   "question": "次の文の（ ）に入る最も適切なものを選びなさい。 ( ) beautiful flower this is!",
+   "topic": "感嘆文（What a）"
+  },
+  {
+   "answer": "He explained the rule to me.",
+   "choices": [
+    "He explained me the rule.",
+    "He explained to the rule me.",
+    "He explained me to the rule.",
+    "He explained the rule to me."
+   ],
+   "explanation": "explain は「explain＋もの＋to＋人」の形で使い、explain me the rule とは言いません。give などと区別しましょう。",
+   "question": "次のうち、文法的に正しいものを選びなさい。",
+   "topic": "文型（explain）"
+  }
+ ]
+}
